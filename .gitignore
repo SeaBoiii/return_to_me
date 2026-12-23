@@ -10,3 +10,5 @@ Thumbs.db
 public/assets/art/sources/
 tmp/
 voice-production/development/
+
+__pycache__/

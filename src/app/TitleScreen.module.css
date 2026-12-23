@@ -69,13 +69,20 @@
   .kicker { margin-left: 0; }
   .reflection, .summary { display: none; }
   .shore { right: 1.25rem; left: 1.25rem; width: auto; max-width: 34rem; margin-inline: auto; }
-  .actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 0.65rem; }
-  .primary, .secondary { min-width: 0; padding-inline: 0.9rem; }
+  .actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: 0.65rem; }
+  .primary, .secondary { min-width: 0; padding-inline: 0.5rem; }
   .options { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0.85rem -0.5rem 0; }
   .options button { min-width: 0; flex-direction: column; justify-content: flex-start; gap: 0.35rem; padding: 0.5rem 0.2rem; border-radius: 14px; font-size: 0.8rem; line-height: 1.2; }
   .footer { justify-content: center; margin-top: 0.5rem; font-size: 0.78rem; }
 }
-@media (orientation: portrait) and (max-height: 600px) { .kicker, .footer > span:first-child { display: none; } .sky h1 { font-size: 3.4rem; } }
+/* On squarer screens the title takes one line, above his head. */
+@media (orientation: portrait) and (min-aspect-ratio: 1/2) {
+  .sky { top: max(3.6vh, calc(env(safe-area-inset-top) + 0.5rem)); }
+  .sky h1 { font-size: clamp(3rem, min(14.4vw, 10vh), 7.5rem); }
+  .sky h1 > span { display: inline; }
+  .kicker { margin-bottom: 0.5rem; }
+}
+@media (orientation: portrait) and (max-height: 600px) { .kicker, .footer > span:first-child { display: none; } }
 @media (orientation: landscape) and (max-height: 700px) { .summary { display: none; } }
 @media (orientation: landscape) and (max-height: 520px) {
   .kicker { display: none; }

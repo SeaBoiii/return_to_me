@@ -3,10 +3,11 @@ import type { InstallAvailability } from '../pwa';
 import { story } from '../story';
 import landscapeArt from '../assets/title/river-landscape.webp';
 import portraitArt from '../assets/title/river-portrait.webp';
+import tallArt from '../assets/title/river-tall.webp';
 import { Icon } from './Icon';
 import type { Panel } from './panels';
 import { useStory } from './StoryContext';
-import { usePortrait } from './usePortrait';
+import { useMedia, usePortrait } from './usePortrait';
 import styles from './TitleScreen.module.css';
 
 /**
@@ -17,6 +18,8 @@ import styles from './TitleScreen.module.css';
 const pictures = {
   landscape: { url: landscapeArt, width: 1536, height: 1024, waterline: 0.55, focusX: 0.66 },
   portrait: { url: portraitArt, width: 1024, height: 1536, waterline: 0.58, focusX: 0.5 },
+  /** The portrait picture with more sky and water, for phones twice as tall as they are wide. */
+  tall: { url: tallArt, width: 1024, height: 2216, waterline: 0.53, focusX: 0.5 },
 } as const;
 type Picture = (typeof pictures)[keyof typeof pictures];
 
@@ -76,7 +79,9 @@ interface TitleScreenProps {
 export function TitleScreen({ unlockedChapters, canContinue, storageMessage, installState,
   onNewGame, onContinue, onOpenPanel, onInstall, onResumeReplay }: TitleScreenProps) {
   const { savedProgress, replayProgress, settings } = useStory();
-  const picture = usePortrait() ? pictures.portrait : pictures.landscape;
+  const portrait = usePortrait();
+  const tall = useMedia('(max-aspect-ratio: 1/2)');
+  const picture = tall ? pictures.tall : portrait ? pictures.portrait : pictures.landscape;
   const still = settings.reducedMotion || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const savedChapter = savedProgress.status === 'ok' ? story.chapters.find(chapter =>
     story.nodes.some(node => node.id === savedProgress.save.currentNodeId && node.chapterId === chapter.id)) : undefined;

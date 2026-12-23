@@ -1,0 +1,13 @@
+$imagegen Make exactly one image with the built-in image generation tool, using the attached pictures as references, then stop. Don't write code, don't edit files, don't make variations.
+
+Repaint a scene from a visual novel. The first attached picture is the old version: keep its composition exactly. Every person stays in the same place, at the same size, in the same pose, with the head in the same spot, and the furniture and the room stay where they are.
+
+The next 3 pictures are the finished character sheets, in this order: faris, aleem-sec, hana. Copy the faces, hair, glasses and clothes from them exactly. Where the old picture differs, the sheets are right.
+
+The shaded courtyard after a language class for students from different schools. On the right Faris, with his cloud of fluffy curly chestnut-brown hair, round gold wire glasses, butter-yellow shirt, chocolate-brown trousers and orange bag strap, talks to Hana with one palm open and a cheeky grin. Hana, in the middle, listens with an amused smile, her very long loose blue-black hair falling past her waist. Tall, thin Aleem waits behind them on the left, embarrassed, hands together. The two boys must look like two completely different people at a glance: hair, glasses, face, build and clothes.
+
+Style: a key frame from a beautiful modern animated feature film. Hand-painted, with confident dark-brown linework on the people, rich painterly backgrounds with real depth, natural, believable skin tones that are never orange, glossy hair painted in locks, lively eyes, and cinematic light that tells the mood: strong direction, soft bounce, air and glow.
+
+Portrait, 4:5, 1024 by 1280. The picture runs to every edge.
+
+Everyone is modestly dressed and shown with warmth and dignity. No text, badge, logo, watermark, border or interface. Every person is invented and drawn; nobody is based on a real person.

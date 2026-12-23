@@ -73,7 +73,7 @@ test('measures a cold mobile start without unrelated artwork or voice downloads'
   const art = [...requested].filter(url => url.includes('/assets/art/'));
   const voices = [...requested].filter(url => /\/voices\/.*\.mp3/.test(url));
   // The title painting belongs to the app shell; no chapter artwork is fetched before reading starts.
-  expect([...requested].some(url => /\/river-portrait-[^/]+\.webp$/.test(url))).toBe(true);
+  expect([...requested].some(url => /\/river-(tall|portrait)-[^/]+\.webp$/.test(url))).toBe(true);
   expect(art).toEqual([]);
   expect(voices).toEqual([]);
   const path = info.outputPath('cold-mobile-startup.json');

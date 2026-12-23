@@ -1,12 +1,15 @@
 import { useEffect, useState } from 'react';
 
-export function usePortrait() {
-  const [portrait, setPortrait] = useState(() => window.matchMedia('(orientation: portrait)').matches);
+/** Whether a media query matches, kept up to date as the screen turns or resizes. */
+export function useMedia(media: string) {
+  const [matches, setMatches] = useState(() => window.matchMedia(media).matches);
   useEffect(() => {
-    const query = window.matchMedia('(orientation: portrait)');
-    const update = () => setPortrait(query.matches);
+    const query = window.matchMedia(media);
+    const update = () => setMatches(query.matches);
     query.addEventListener('change', update);
     return () => query.removeEventListener('change', update);
-  }, []);
-  return portrait;
+  }, [media]);
+  return matches;
 }
+
+export const usePortrait = () => useMedia('(orientation: portrait)');

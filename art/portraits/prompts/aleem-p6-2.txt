@@ -1,0 +1,22 @@
+$imagegen Make exactly one image with the built-in image generation tool, using the attached pictures as references, then stop. Don't write code, don't edit files, don't make variations.
+
+A character sheet for a visual novel: the same person painted three times, side by side, ready to be cut out. Everybody in it is an invented, drawn character. Nobody is based on a real person.
+
+Young Aleem, a Malay Singaporean boy of twelve with natural medium-brown skin (a soft rosy brown in the light, plum-brown in the shade, never orange), thick straight black eyebrows, gentle dark-brown eyes, a straight nose and a shy mouth. Short, thick, soft blue-black hair, neat at the sides, with volume on top and a tousled fringe that sweeps across his forehead to one side. Slim dark RECTANGULAR glasses. Short and round, with chubby cheeks, a soft chin and big bright eyes. Exactly the same face, hair, body and clothes in every figure.
+
+Clothes: a light-blue short-sleeved primary-school shirt with one chest pocket, tucked into navy long trousers. No badge, no tie.
+
+The 3 figures, from left to right:
+1. Eyes wide, mouth a small o, both hands coming up.
+2. Fingers fiddling together in front of him, a wobbly smile.
+3. Looking aside, thoughtful, one hand at his chin.
+
+Layout: landscape, 1536 by 1024. 3 separate figures in one row, all at exactly the same scale, with their eyes on the same level. A clear, empty gap between them: nobody touches or overlaps, and every hand and elbow stays inside its own column. Each one stands in a relaxed three-quarter view, turned slightly towards the right-hand side of the picture. There is a small gap above the hair. The figure fills the height, and the bottom edge of the picture cuts it off at the knees, at the same place on every figure.
+
+Background: perfectly flat, plain pure green, RGB 0, 255, 0, edge to edge. No shadow, floor, gradient, outline or glow, and none of that colour on the figure.
+
+Style: hand-painted characters like key frames from a beautiful modern animated feature film, in the drawing style of the attached pictures but richer. Confident, clean dark-brown linework that varies in weight; soft painterly cel shading with gentle gradients; natural, believable skin tones, never orange or yellow; glossy hair painted in locks with soft highlights; lively, detailed eyes with catchlights; real folds and stitching in the cloth. Natural, appealing proportions. One light for everyone: soft and warm from the upper left, muted plum shadows, a thin pale rim on the right side.
+
+The first attached picture shows this person's finished design. Match it exactly: the same face, hair, colours, clothes and scale. The second shows somebody else from the same story, only for the drawing style.
+
+Everyone is modestly dressed and shown with warmth and dignity. No text, badge, logo, watermark, border or scenery.

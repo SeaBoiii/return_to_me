@@ -1,0 +1,13 @@
+$imagegen Make exactly one image with the built-in image generation tool, using the attached pictures as references, then stop. Don't write code, don't edit files, don't make variations.
+
+Repaint a scene from a visual novel. The first attached picture is the old version: keep its composition exactly. Every person stays in the same place, at the same size, in the same pose, with the head in the same spot, and the furniture and the room stay where they are.
+
+The next 2 pictures are the finished character sheets, in this order: aleem-uni, jia-wen. Copy the faces, hair, glasses and clothes from them exactly. Where the old picture differs, the sheets are right.
+
+A bright university canteen. On the left Aleem stops, one hand on his backpack strap, as he sees Jia Wen on the right, laughing with her boyfriend, a tall Chinese student with soft side-parted brown hair, no glasses, and a slate-blue shirt. She and her boyfriend hold hands.
+
+Style: a key frame from a beautiful modern animated feature film. Hand-painted, with confident dark-brown linework on the people, rich painterly backgrounds with real depth, natural, believable skin tones that are never orange, glossy hair painted in locks, lively eyes, and cinematic light that tells the mood: strong direction, soft bounce, air and glow.
+
+Landscape, 16:9, 1536 by 864. The picture runs to every edge.
+
+Everyone is modestly dressed and shown with warmth and dignity. No text, badge, logo, watermark, border or interface. Every person is invented and drawn; nobody is based on a real person.

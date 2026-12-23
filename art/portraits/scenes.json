@@ -1,0 +1,249 @@
+{
+  "cg-first-confession": {
+    "old": "cg/cg-first-confession.webp",
+    "sheets": [
+      "aleem-p6-1.avif",
+      "alya-1.avif"
+    ]
+  },
+  "cg-first-confession-portrait": {
+    "old": "portrait/cg-first-confession.webp",
+    "sheets": [
+      "aleem-p6-1.avif",
+      "alya-1.avif"
+    ]
+  },
+  "cg-graduation-promise": {
+    "old": "cg/cg-graduation-promise.webp",
+    "sheets": [
+      "aleem-p6-1.avif",
+      "alya-1.avif"
+    ]
+  },
+  "cg-wrong-message": {
+    "old": "cg/cg-wrong-message.webp",
+    "sheets": [
+      "aleem-young-home-1.avif"
+    ]
+  },
+  "cg-faris-wingman": {
+    "old": "cg/cg-faris-wingman.webp",
+    "sheets": [
+      "faris-1.avif",
+      "aleem-sec-1.avif",
+      "hana-1.avif"
+    ]
+  },
+  "cg-faris-wingman-portrait": {
+    "old": "portrait/cg-faris-wingman.webp",
+    "sheets": [
+      "faris-1.avif",
+      "aleem-sec-1.avif",
+      "hana-1.avif"
+    ]
+  },
+  "cg-server-night": {
+    "old": "cg/cg-server-night.webp",
+    "sheets": [
+      "aleem-home-1.avif"
+    ]
+  },
+  "cg-hana-breakup": {
+    "old": "cg/cg-hana-breakup.webp",
+    "sheets": [
+      "aleem-sec-1.avif",
+      "hana-1.avif"
+    ]
+  },
+  "cg-hana-breakup-portrait": {
+    "old": "portrait/cg-hana-breakup.webp",
+    "sheets": [
+      "aleem-sec-1.avif",
+      "hana-1.avif"
+    ]
+  },
+  "cg-o-level-exam": {
+    "old": "cg/cg-o-level-exam.webp",
+    "sheets": [
+      "aleem-sec-1.avif"
+    ]
+  },
+  "cg-results": {
+    "old": "cg/cg-results.webp",
+    "sheets": [
+      "aleem-sec-1.avif"
+    ]
+  },
+  "cg-syafiqa-sighting": {
+    "old": "cg/cg-syafiqa-sighting.webp",
+    "sheets": [
+      "aleem-jc-1.avif",
+      "syafiqa-1.avif"
+    ]
+  },
+  "cg-syafiqa-sighting-portrait": {
+    "old": "portrait/cg-syafiqa-sighting.webp",
+    "sheets": [
+      "aleem-jc-1.avif",
+      "syafiqa-1.avif"
+    ]
+  },
+  "cg-shared-earpiece": {
+    "old": "cg/cg-shared-earpiece.webp",
+    "sheets": [
+      "aleem-jc-1.avif",
+      "syafiqa-1.avif"
+    ]
+  },
+  "cg-zoo-distance": {
+    "old": "cg/cg-zoo-distance.webp",
+    "sheets": [
+      "aleem-casual-1.avif",
+      "mei-lin-casual-1.avif"
+    ]
+  },
+  "cg-zoo-distance-portrait": {
+    "old": "portrait/cg-zoo-distance.webp",
+    "sheets": [
+      "aleem-casual-1.avif",
+      "mei-lin-casual-1.avif"
+    ]
+  },
+  "cg-raya-first-sight": {
+    "old": "cg/cg-raya-first-sight.webp",
+    "sheets": [
+      "aleem-raya-1.avif",
+      "nadiah-1.avif"
+    ]
+  },
+  "cg-raya-first-sight-portrait": {
+    "old": "portrait/cg-raya-first-sight.webp",
+    "sheets": [
+      "aleem-raya-1.avif",
+      "nadiah-1.avif"
+    ]
+  },
+  "cg-relationship-montage": {
+    "old": "cg/cg-relationship-montage.webp",
+    "sheets": [
+      "aleem-ns-1.avif",
+      "nadiah-1.avif"
+    ]
+  },
+  "cg-relationship-montage-portrait": {
+    "old": "portrait/cg-relationship-montage.webp",
+    "sheets": [
+      "aleem-ns-1.avif",
+      "nadiah-1.avif"
+    ]
+  },
+  "cg-close-friends-reveal": {
+    "old": "cg/cg-close-friends-reveal.webp",
+    "sheets": [
+      "aleem-ns-1.avif"
+    ]
+  },
+  "cg-close-friends-reveal-portrait": {
+    "old": "portrait/cg-close-friends-reveal.webp",
+    "sheets": [
+      "aleem-ns-1.avif"
+    ]
+  },
+  "cg-uss-confession": {
+    "old": "cg/cg-uss-confession.webp",
+    "sheets": [
+      "aleem-uni-1.avif",
+      "jia-wen-1.avif"
+    ]
+  },
+  "cg-jia-wen-boyfriend": {
+    "old": "cg/cg-jia-wen-boyfriend.webp",
+    "sheets": [
+      "aleem-uni-1.avif",
+      "jia-wen-1.avif"
+    ]
+  },
+  "cg-jia-wen-boyfriend-portrait": {
+    "old": "portrait/cg-jia-wen-boyfriend.webp",
+    "sheets": [
+      "aleem-uni-1.avif",
+      "jia-wen-1.avif"
+    ]
+  },
+  "cg-umrah-jabal-nur": {
+    "old": "cg/cg-umrah-jabal-nur.webp",
+    "sheets": [
+      "aleem-umrah-1.avif",
+      "nadiah-umrah-1.avif"
+    ]
+  },
+  "cg-umrah-jabal-rahmah": {
+    "old": "cg/cg-umrah-jabal-rahmah.webp",
+    "sheets": [
+      "aleem-umrah-1.avif",
+      "nadiah-umrah-1.avif"
+    ]
+  },
+  "cg-nabawi-release": {
+    "old": "cg/cg-nabawi-release.webp",
+    "sheets": [
+      "aleem-umrah-1.avif"
+    ]
+  },
+  "cg-parents-meeting": {
+    "old": "cg/cg-parents-meeting.webp",
+    "sheets": [
+      "aleem-work-1.avif",
+      "nurulain-1.avif"
+    ]
+  },
+  "cg-parents-meeting-portrait": {
+    "old": "portrait/cg-parents-meeting.webp",
+    "sheets": [
+      "aleem-work-1.avif",
+      "nurulain-1.avif"
+    ]
+  },
+  "cg-kallang-confession": {
+    "old": "cg/cg-kallang-confession.webp",
+    "sheets": [
+      "aleem-umrah-1.avif",
+      "nurulain-1.avif"
+    ]
+  },
+  "cg-kallang-confession-portrait": {
+    "old": "portrait/cg-kallang-confession.webp",
+    "sheets": [
+      "aleem-umrah-1.avif",
+      "nurulain-1.avif"
+    ]
+  },
+  "cg-wedding-planning": {
+    "old": "cg/cg-wedding-planning.webp",
+    "sheets": [
+      "aleem-umrah-1.avif",
+      "nurulain-1.avif"
+    ]
+  },
+  "cg-wedding-planning-portrait": {
+    "old": "portrait/cg-wedding-planning.webp",
+    "sheets": [
+      "aleem-umrah-1.avif",
+      "nurulain-1.avif"
+    ]
+  },
+  "title-landscape": {
+    "old": null,
+    "sheets": [
+      "aleem-umrah-1.avif",
+      "aleem-p6-1.avif"
+    ]
+  },
+  "title-portrait": {
+    "old": null,
+    "sheets": [
+      "aleem-umrah-1.avif",
+      "aleem-p6-1.avif"
+    ]
+  }
+}
