@@ -1,0 +1,11 @@
+$imagegen Make exactly one image with the built-in image generation tool, using the attached pictures as references, then stop. Don't write code, don't edit files, don't make variations.
+
+The title picture of a visual novel called Return to Me, WITHOUT any lettering. The first attached picture is the book cover: paint the same scene and the same idea again, with no words anywhere. The other two are the finished character sheets of the man and of the boy he used to be: they set the drawing style, the hair, the builds and the clothes.
+
+Sunset over the Kallang River in Singapore: a violet and coral sky, housing blocks and a low bridge on the far bank, lamps coming on, trees at the edges. A grown man, Aleem, seen from behind, stands at the edge of the water on a low stone ledge: tall and lean, short black hair, cream shirt with rolled sleeves, dark-navy trousers, pale shoes. Directly beneath him, still water mirrors everything upside down, but his reflection is the boy he used to be: small and round, seen from behind, in a light-blue school shirt, with a navy school backpack. Far off on the right-hand path stands a small figure of a woman in a dusty-rose hijab, cream tunic and long brown skirt, waiting.
+
+Landscape, 3:2, 1536 by 1024. The stone ledge runs straight across the whole picture, perfectly level, a little below the middle: at 55 percent of the height. The left half is open sky above and open water below, calm and uncluttered, because the title will be set there. He stands in the right third, his feet on the ledge, his head well below the top edge.
+
+Style: a key frame from a beautiful modern animated feature film. Hand-painted, with confident dark-brown linework on the people, rich painterly backgrounds with real depth, natural, believable skin tones that are never orange, glossy hair painted in locks, lively eyes, and cinematic light that tells the mood: strong direction, soft bounce, air and glow. Vast, quiet and hopeful.
+
+Everyone is modestly dressed and shown with warmth and dignity. No text, badge, logo, watermark, border or interface. Every person is invented and drawn; nobody is based on a real person.

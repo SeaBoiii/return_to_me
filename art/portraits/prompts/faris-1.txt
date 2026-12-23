@@ -1,0 +1,21 @@
+$imagegen Make exactly one image with the built-in image generation tool, using the attached pictures as references, then stop. Don't write code, don't edit files, don't make variations.
+
+A character sheet for a visual novel: the same person painted twice, side by side, ready to be cut out. Everybody in it is an invented, drawn character. Nobody is based on a real person.
+
+Faris, a cheerful Malay schoolboy of fifteen. Short and round, with full cheeks, dimples and a wide, easy grin. A big soft cloud of fluffy, curly dark-CHESTNUT-brown hair that puffs out above his ears and tumbles over his forehead. Large perfectly ROUND glasses with thin gold wire rims. Light honey-tan skin, a round button nose, bushy brows that move with every joke. He must look nothing like the other boy in the attached pictures, who has short straight black hair and rectangular dark glasses. Exactly the same face, hair, body and clothes in every figure.
+
+Clothes: the uniform of a different school from everyone else's: a pale butter-yellow short-sleeved shirt, untucked, top button open over a white T-shirt, plain chocolate-brown long trousers, an orange digital watch, and the wide rust-orange strap of a canvas messenger bag across his chest, the bag resting at his hip.
+
+The 2 figures, from left to right:
+1. One hand holding the bag strap, eyebrows up, a small knowing smile.
+2. One palm turned up towards somebody beside him, one eyebrow raised, a mischievous sideways grin.
+
+Layout: landscape, 1536 by 1024. 2 separate figures in one row, all at exactly the same scale, with their eyes on the same level. A clear, empty gap between them: nobody touches or overlaps, and every hand and elbow stays inside its own column. Each one stands in a relaxed three-quarter view, turned slightly towards the right-hand side of the picture. There is a small gap above the hair. The figure fills the height, and the bottom edge of the picture cuts it off at the knees, at the same place on every figure.
+
+Background: perfectly flat, plain pure magenta, RGB 255, 0, 255, edge to edge. No shadow, floor, gradient, outline or glow, and none of that colour on the figure.
+
+Style: hand-painted characters like key frames from a beautiful modern animated feature film, in the drawing style of the attached pictures but richer. Confident, clean dark-brown linework that varies in weight; soft painterly cel shading with gentle gradients; natural, believable skin tones, never orange or yellow; glossy hair painted in locks with soft highlights; lively, detailed eyes with catchlights; real folds and stitching in the cloth. Natural, appealing proportions. One light for everyone: soft and warm from the upper left, muted plum shadows, a thin pale rim on the right side.
+
+The first attached picture shows this person in the old artwork: use it only for who they are, and follow the words above wherever they differ. Don't copy its drawing or its colours. The other attached picture is a finished sheet of somebody else from the same story. Match its drawing exactly: the same linework, the same painterly shading in skin, hair and cloth, the same warm light and pale rim. But this is a different person, with a different face.
+
+Everyone is modestly dressed and shown with warmth and dignity. No text, badge, logo, watermark, border or scenery.

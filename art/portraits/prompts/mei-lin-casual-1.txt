@@ -1,0 +1,21 @@
+$imagegen Make exactly one image with the built-in image generation tool, using the attached pictures as references, then stop. Don't write code, don't edit files, don't make variations.
+
+A character sheet for a visual novel: the same person painted twice, side by side, ready to be cut out. Everybody in it is an invented, drawn character. Nobody is based on a real person.
+
+Mei Lin, a very short, cute Chinese Singaporean young woman of nineteen with fair skin, a small round face, a tiny nose and bright brown eyes. Dark-brown hair in two low, loose bunches over her shoulders with a straight blunt fringe. Big ROUND glasses with thick tortoiseshell frames. Exactly the same face, hair, body and clothes in every figure.
+
+Clothes: a roomy pale-lemon short-sleeved blouse worn untucked over the hips, loose, wide, straight-legged dark-navy trousers with no curves showing, and a small canvas daypack.
+
+The 2 figures, from left to right:
+1. Hands on the daypack straps, calm.
+2. A relaxed, sweet smile.
+
+Layout: landscape, 1536 by 1024. 2 separate figures in one row, all at exactly the same scale, with their eyes on the same level. A clear, empty gap between them: nobody touches or overlaps, and every hand and elbow stays inside its own column. Each one stands in a relaxed three-quarter view, turned slightly towards the right-hand side of the picture. There is a small gap above the hair. The figure fills the height, and the bottom edge of the picture cuts it off at the knees, at the same place on every figure.
+
+Background: perfectly flat, plain pure magenta, RGB 255, 0, 255, edge to edge. No shadow, floor, gradient, outline or glow, and none of that colour on the figure.
+
+Style: hand-painted characters like key frames from a beautiful modern animated feature film, in the drawing style of the attached pictures but richer. Confident, clean dark-brown linework that varies in weight; soft painterly cel shading with gentle gradients; natural, believable skin tones, never orange or yellow; glossy hair painted in locks with soft highlights; lively, detailed eyes with catchlights; real folds and stitching in the cloth. Natural, appealing proportions. One light for everyone: soft and warm from the upper left, muted plum shadows, a thin pale rim on the right side.
+
+The first attached picture is the old artwork. Use it only for the clothes; don't copy its face, its drawing or its colours. The second is this same person's finished design, perhaps at another age or in other clothes. Match the face, the hair, the glasses if there are any, the skin and the drawing exactly, changed only as far as the age and the words above ask.
+
+Everyone is modestly dressed and shown with warmth and dignity. No text, badge, logo, watermark, border or scenery.

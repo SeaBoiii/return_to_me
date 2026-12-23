@@ -33,8 +33,9 @@ test('reviews every background inside the portrait scene with protected landmark
       if (!image.complete || !image.naturalWidth || !bounds) return false;
       const scale = style.objectFit === 'cover' ? Math.max(rect.width / selected.width, rect.height / selected.height)
         : Math.min(rect.width / selected.width, rect.height / selected.height);
-      const left = (rect.width - selected.width * scale) * selected.focalPoint.x;
-      const top = (rect.height - selected.height * scale) * selected.focalPoint.y;
+      const [x = 50, y = 50] = style.objectPosition.split(' ').map(parseFloat);
+      const left = (rect.width - selected.width * scale) * x / 100;
+      const top = (rect.height - selected.height * scale) * y / 100;
       return left + bounds.x * selected.width * scale >= -2 && top + bounds.y * selected.height * scale >= -2
         && left + (bounds.x + bounds.width) * selected.width * scale <= rect.width + 2
         && top + (bounds.y + bounds.height) * selected.height * scale <= rect.height + 2;
@@ -43,7 +44,7 @@ test('reviews every background inside the portrait scene with protected landmark
     const panel = await page.getByRole('region', { name: /^(Dialogue|Choice|The End)$/ }).boundingBox();
     if (!stage || !panel) throw new Error(`Missing reader area for ${asset.id}`);
     expect(stage.y + stage.height).toBeLessThanOrEqual(panel.y + 1);
-    report.push({ id: asset.id, node: node.id, stage, fit: await image.evaluate(element => getComputedStyle(element).objectFit) });
+    report.push({ id: asset.id, node: node.id, stage, gap: await image.getAttribute('data-gap') });
   }
   expect(report).toHaveLength(57);
   await info.attach('background-framing.json', { body: JSON.stringify(report, null, 2), contentType: 'application/json' });
@@ -72,8 +73,9 @@ test('measures a cold mobile start without unrelated artwork or voice downloads'
   }));
   const art = [...requested].filter(url => url.includes('/assets/art/'));
   const voices = [...requested].filter(url => /\/voices\/.*\.mp3/.test(url));
-  expect(art.length).toBeGreaterThan(0);
-  expect(art.every(url => url.includes('/bg-dawn-window.webp?art='))).toBe(true);
+  // The title painting belongs to the app shell; no chapter artwork is fetched before reading starts.
+  expect([...requested].some(url => /\/river-(tall|portrait)-[^/]+\.webp$/.test(url))).toBe(true);
+  expect(art).toEqual([]);
   expect(voices).toEqual([]);
   const path = info.outputPath('cold-mobile-startup.json');
   await writeFile(path, JSON.stringify({

@@ -1,0 +1,557 @@
+{
+  "families": {
+    "faris": {
+      "height": 850,
+      "sheets": [
+        {
+          "file": "faris-1.avif",
+          "expressions": [
+            "neutral",
+            "teasing"
+          ]
+        },
+        {
+          "file": "faris-2.avif",
+          "expressions": [
+            "encouraging",
+            "confident"
+          ]
+        }
+      ]
+    },
+    "aleem-sec": {
+      "height": 1019,
+      "sheets": [
+        {
+          "file": "aleem-sec-1.avif",
+          "expressions": [
+            "neutral",
+            "smile",
+            "nervous"
+          ]
+        },
+        {
+          "file": "aleem-sec-2.avif",
+          "expressions": [
+            "embarrassed",
+            "confused",
+            "defensive"
+          ]
+        },
+        {
+          "file": "aleem-sec-3.avif",
+          "expressions": [
+            "guilty",
+            "tired",
+            "devastated"
+          ]
+        }
+      ]
+    },
+    "aleem-p6": {
+      "height": 900,
+      "sheets": [
+        {
+          "file": "aleem-p6-1.avif",
+          "expressions": [
+            "neutral",
+            "smile",
+            "cheerful"
+          ]
+        },
+        {
+          "file": "aleem-p6-2.avif",
+          "expressions": [
+            "surprised",
+            "nervous",
+            "reflective"
+          ]
+        }
+      ]
+    },
+    "aleem-young-home": {
+      "height": 900,
+      "sheets": [
+        {
+          "file": "aleem-young-home-1.avif",
+          "expressions": [
+            "neutral",
+            "smile",
+            "waiting"
+          ]
+        },
+        {
+          "file": "aleem-young-home-2.avif",
+          "expressions": [
+            "startled",
+            "hurt"
+          ]
+        }
+      ]
+    },
+    "aleem-home": {
+      "height": 1019,
+      "sheets": [
+        {
+          "file": "aleem-home-1.avif",
+          "expressions": [
+            "focused",
+            "proud",
+            "distracted"
+          ]
+        },
+        {
+          "file": "aleem-home-2.avif",
+          "expressions": [
+            "overwhelmed",
+            "regretful",
+            "numb"
+          ]
+        }
+      ]
+    },
+    "aleem-jc": {
+      "height": 1050,
+      "sheets": [
+        {
+          "file": "aleem-jc-1.avif",
+          "expressions": [
+            "neutral",
+            "smile",
+            "nervous"
+          ]
+        },
+        {
+          "file": "aleem-jc-2.avif",
+          "expressions": [
+            "uncertain",
+            "hurt",
+            "focused"
+          ]
+        },
+        {
+          "file": "aleem-jc-3.avif",
+          "expressions": [
+            "tired",
+            "relieved"
+          ]
+        }
+      ]
+    },
+    "aleem-casual": {
+      "height": 1050,
+      "sheets": [
+        {
+          "file": "aleem-casual-1.avif",
+          "expressions": [
+            "neutral",
+            "smile"
+          ]
+        },
+        {
+          "file": "aleem-casual-2.avif",
+          "expressions": [
+            "patient",
+            "frustrated"
+          ]
+        }
+      ]
+    },
+    "aleem-ns": {
+      "height": 1049,
+      "sheets": [
+        {
+          "file": "aleem-ns-1.avif",
+          "expressions": [
+            "neutral",
+            "proud",
+            "warm"
+          ]
+        },
+        {
+          "file": "aleem-ns-2.avif",
+          "expressions": [
+            "stunned",
+            "hurt",
+            "numb"
+          ]
+        }
+      ]
+    },
+    "aleem-raya": {
+      "height": 1049,
+      "sheets": [
+        {
+          "file": "aleem-raya-1.avif",
+          "expressions": [
+            "shy-smile",
+            "awed"
+          ]
+        }
+      ]
+    },
+    "aleem-uni-arrival": {
+      "height": 1049,
+      "sheets": [
+        {
+          "file": "aleem-uni-arrival-1.avif",
+          "expressions": [
+            "neutral",
+            "guarded",
+            "overwhelmed"
+          ]
+        },
+        {
+          "file": "aleem-uni-arrival-2.avif",
+          "expressions": [
+            "frozen",
+            "breathless"
+          ]
+        }
+      ]
+    },
+    "aleem-uni": {
+      "height": 1049,
+      "sheets": [
+        {
+          "file": "aleem-uni-1.avif",
+          "expressions": [
+            "neutral",
+            "smile",
+            "amused"
+          ]
+        },
+        {
+          "file": "aleem-uni-2.avif",
+          "expressions": [
+            "nervous",
+            "jealous",
+            "hurt"
+          ]
+        }
+      ]
+    },
+    "aleem-work": {
+      "height": 1049,
+      "sheets": [
+        {
+          "file": "aleem-work-1.avif",
+          "expressions": [
+            "neutral",
+            "smile",
+            "nervous"
+          ]
+        },
+        {
+          "file": "aleem-work-2.avif",
+          "expressions": [
+            "hurt",
+            "drained"
+          ]
+        }
+      ]
+    },
+    "aleem-travel": {
+      "height": 1048,
+      "sheets": [
+        {
+          "file": "aleem-travel-1.avif",
+          "expressions": [
+            "tired",
+            "tentative",
+            "hopeful"
+          ]
+        }
+      ]
+    },
+    "aleem-umrah": {
+      "height": 1049,
+      "sheets": [
+        {
+          "file": "aleem-umrah-1.avif",
+          "expressions": [
+            "neutral",
+            "warm",
+            "surprised"
+          ]
+        },
+        {
+          "file": "aleem-umrah-2.avif",
+          "expressions": [
+            "reflective",
+            "relieved",
+            "resolved"
+          ]
+        }
+      ]
+    },
+    "alya": {
+      "height": 930,
+      "full": true,
+      "sheets": [
+        {
+          "file": "alya-1.avif",
+          "expressions": [
+            "neutral",
+            "smile",
+            "playful"
+          ]
+        },
+        {
+          "file": "alya-2.avif",
+          "expressions": [
+            "shy",
+            "hopeful"
+          ]
+        }
+      ]
+    },
+    "alya-young-home": {
+      "height": 930,
+      "full": true,
+      "sheets": [
+        {
+          "file": "alya-young-home-1.avif",
+          "expressions": [
+            "startled",
+            "apologetic",
+            "sad"
+          ]
+        }
+      ]
+    },
+    "hana": {
+      "height": 999,
+      "sheets": [
+        {
+          "file": "hana-1.avif",
+          "expressions": [
+            "neutral",
+            "curious",
+            "smile"
+          ]
+        },
+        {
+          "file": "hana-2.avif",
+          "expressions": [
+            "shy",
+            "supportive",
+            "concerned"
+          ]
+        },
+        {
+          "file": "hana-3.avif",
+          "expressions": [
+            "disappointed",
+            "distant",
+            "apologetic"
+          ]
+        }
+      ]
+    },
+    "syafiqa": {
+      "height": 997,
+      "sheets": [
+        {
+          "file": "syafiqa-1.avif",
+          "expressions": [
+            "neutral",
+            "smile",
+            "amused"
+          ]
+        },
+        {
+          "file": "syafiqa-2.avif",
+          "expressions": [
+            "sleepy",
+            "attentive",
+            "gentle-firm"
+          ]
+        }
+      ]
+    },
+    "mei-lin-jc": {
+      "height": 860,
+      "sheets": [
+        {
+          "file": "mei-lin-jc-1.avif",
+          "expressions": [
+            "neutral",
+            "amused",
+            "focused"
+          ]
+        },
+        {
+          "file": "mei-lin-jc-2.avif",
+          "expressions": [
+            "supportive",
+            "disappointed"
+          ]
+        }
+      ]
+    },
+    "mei-lin-casual": {
+      "height": 860,
+      "sheets": [
+        {
+          "file": "mei-lin-casual-1.avif",
+          "expressions": [
+            "neutral",
+            "smile"
+          ]
+        },
+        {
+          "file": "mei-lin-casual-2.avif",
+          "expressions": [
+            "animated",
+            "guarded"
+          ]
+        }
+      ]
+    },
+    "nadiah": {
+      "height": 1010,
+      "sheets": [
+        {
+          "file": "nadiah-1.avif",
+          "expressions": [
+            "neutral",
+            "warm",
+            "amused"
+          ]
+        },
+        {
+          "file": "nadiah-2.avif",
+          "expressions": [
+            "thoughtful",
+            "guarded"
+          ]
+        }
+      ]
+    },
+    "nadiah-umrah": {
+      "height": 977,
+      "sheets": [
+        {
+          "file": "nadiah-umrah-1.avif",
+          "expressions": [
+            "neutral",
+            "warm",
+            "amused"
+          ]
+        },
+        {
+          "file": "nadiah-umrah-2.avif",
+          "expressions": [
+            "hesitant",
+            "wistful"
+          ]
+        }
+      ]
+    },
+    "jia-wen": {
+      "height": 861,
+      "sheets": [
+        {
+          "file": "jia-wen-1.avif",
+          "expressions": [
+            "neutral",
+            "smile",
+            "amused"
+          ]
+        },
+        {
+          "file": "jia-wen-2.avif",
+          "expressions": [
+            "surprised",
+            "concerned"
+          ]
+        }
+      ]
+    },
+    "claire": {
+      "height": 977,
+      "sheets": [
+        {
+          "file": "claire-1.avif",
+          "expressions": [
+            "neutral",
+            "smile",
+            "amused"
+          ]
+        },
+        {
+          "file": "claire-2.avif",
+          "expressions": [
+            "firm",
+            "reflective"
+          ]
+        }
+      ]
+    },
+    "imran": {
+      "height": 1028,
+      "sheets": [
+        {
+          "file": "imran-1.avif",
+          "expressions": [
+            "neutral",
+            "encouraging"
+          ]
+        }
+      ]
+    },
+    "mariam": {
+      "height": 956,
+      "sheets": [
+        {
+          "file": "mariam-1.avif",
+          "expressions": [
+            "neutral",
+            "warm",
+            "encouraging"
+          ]
+        }
+      ]
+    },
+    "yusuf": {
+      "height": 1028,
+      "sheets": [
+        {
+          "file": "yusuf-1.avif",
+          "expressions": [
+            "neutral",
+            "warm"
+          ]
+        }
+      ]
+    },
+    "nurulain": {
+      "height": 947,
+      "sheets": [
+        {
+          "file": "nurulain-1.avif",
+          "expressions": [
+            "neutral",
+            "curious",
+            "amused"
+          ]
+        },
+        {
+          "file": "nurulain-2.avif",
+          "expressions": [
+            "warm",
+            "guarded"
+          ]
+        },
+        {
+          "file": "nurulain-3.avif",
+          "expressions": [
+            "anxious",
+            "moved"
+          ]
+        }
+      ]
+    }
+  }
+}

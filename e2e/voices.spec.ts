@@ -2,6 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 import { story } from '../src/story';
 import { DEFAULT_SETTINGS } from '../src/engine';
 import { offlinePackManifests, voiceEntries } from '../src/voices';
+import { VOICE_CACHE_NAME } from '../src/pwa/cacheNames';
 import { dismissNotice, openApp, revealAndAdvance, SAVE_KEY, SETTINGS_KEY, startNewGame } from './helpers';
 
 // Observe the actual browser-created audio elements; playback is never mocked.
@@ -46,9 +47,36 @@ async function saveAt(page: Page, nodeId: string): Promise<void> {
   await page.getByRole('button', { name: 'Continue', exact: true }).click();
 }
 
-test('plays imported narration under the nested base and keeps subtitles after a media error', async ({ page }) => {
-  await observeAudio(page);
-  await openApp(page);
+/** Trigger a genuine network error in the active HTMLAudioElement, unless it has failed already. */
+async function breakVoice(page: Page): Promise<boolean> {
+  return page.evaluate(() => {
+    const probe = window as Window & { __voiceTestAudio?: HTMLAudioElement[] };
+    const audio = probe.__voiceTestAudio?.at(-1);
+    if (!audio) throw new Error('Expected the active narration element.');
+    const missing = new URL('voices/unavailable-e2e-clip.mp3', location.href).href;
+    if (audio.src === missing) return false;
+    audio.src = missing;
+    audio.load();
+    return true;
+  });
+}
+
+const voiceStatus = (page: Page) => page.getByLabel('Dialogue', { exact: true }).getByRole('status');
+
+/**
+ * A clip that the offline worker kept gets one more try from its own address, so that one has to fail too.
+ * The worker keeps a clip when the browser asks for all of it at once, which differs between engines.
+ */
+async function expectVoiceUnavailable(page: Page): Promise<void> {
+  let failures = 0;
+  await expect(async () => {
+    if (!(await voiceStatus(page).isVisible()) && await breakVoice(page)) failures += 1;
+    await expect(voiceStatus(page)).toContainText('Voice unavailable; subtitles remain active.', { timeout: 1_000 });
+  }).toPass({ timeout: 15_000 });
+  expect(failures).toBeLessThanOrEqual(2);
+}
+
+async function replayThirdLine(page: Page): Promise<void> {
   await startNewGame(page);
   await revealAndAdvance(page);
   await revealAndAdvance(page);
@@ -56,19 +84,34 @@ test('plays imported narration under the nested base and keeps subtitles after a
   await expect(replay).toBeEnabled();
   await replay.click();
   await expectPlaying(page, 'prologue-003');
+}
 
-  // Trigger a genuine decoder/network error in the active HTMLAudioElement.
-  await page.evaluate(() => {
-    const probe = window as Window & { __voiceTestAudio?: HTMLAudioElement[] };
-    const audio = probe.__voiceTestAudio?.at(-1);
-    if (!audio) throw new Error('Expected the active narration element.');
-    audio.src = new URL('voices/unavailable-e2e-clip.mp3', location.href).href;
-    audio.load();
-  });
-  await expect(page.getByLabel('Dialogue', { exact: true }).getByRole('status')).toContainText('Voice unavailable; subtitles remain active.');
+test('plays imported narration under the nested base and keeps subtitles after a media error', async ({ page }) => {
+  await observeAudio(page);
+  await openApp(page);
+  await replayThirdLine(page);
+
+  await expectVoiceUnavailable(page);
   await expect(page.getByLabel('Dialogue', { exact: true })).toContainText('People like to begin a love story');
   await revealAndAdvance(page);
   await expect(page.getByLabel('Dialogue', { exact: true })).toContainText('My story with Nurul');
+});
+
+test('plays a kept clip from its own address when the kept copy fails, and tries that only once', async ({ page }, info) => {
+  test.skip(info.project.name === 'webkit' && process.platform === 'win32', 'Windows WebKit cannot decode kept clips, so the one retry is used before the test can break anything.');
+  await observeAudio(page);
+  await openApp(page);
+  const url = voiceEntries.find(voice => voice.lineId === 'prologue-003')?.url;
+  if (!url) throw new Error('Expected a voice for prologue-003.');
+  await page.evaluate(async ({ cache, clip }) => {
+    await (await caches.open(cache)).add(new URL(clip, location.href).href);
+  }, { cache: VOICE_CACHE_NAME, clip: url });
+  await replayThirdLine(page);
+
+  expect(await breakVoice(page)).toBe(true);
+  await expectPlaying(page, 'prologue-003');
+  await expect(voiceStatus(page)).toBeHidden();
+  await expectVoiceUnavailable(page);
 });
 
 test('downloads chapters independently and plays the imported voices offline', async ({ page, context }, info) => {

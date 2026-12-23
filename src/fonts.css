@@ -1,0 +1,29 @@
+/* Only the Latin files: the story uses no other script. All three are SIL OFL 1.1. */
+@font-face {
+  font-family: "Rosarivo";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/rosarivo/files/rosarivo-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Rosarivo";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/rosarivo/files/rosarivo-latin-400-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Literata Variable";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("@fontsource-variable/literata/files/literata-latin-wght-normal.woff2") format("woff2-variations");
+}
+@font-face {
+  font-family: "Figtree Variable";
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url("@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2") format("woff2-variations");
+}

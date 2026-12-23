@@ -147,6 +147,13 @@ No API keys, private provider identifiers, or runtime TTS belong in the reposito
 
 Generated masters, prompts, anchor relationships, processing notes, and provenance are recorded in [art/prompts/provenance.md](art/prompts/provenance.md). Deployed artwork lives in `public/assets/art`; the source material remains in `art/sources`.
 
+**The current characters, big scenes and title picture were painted in December 2026.**
+[art/portraits/README.md](art/portraits/README.md) has the paintings, every prompt, and how to
+make and place more. The batches below describe the drawings that came before, which are in git at
+`7380f8a`. The 57 backgrounds are still from those batches. Don't rerun the older
+`art:*:process` or `art:*:check` commands: they would put the earlier characters and scenes back.
+`python3 scripts/cut-sheet.py --check` measures the current characters. (`art:mobile:*` is up to date.)
+
 The approved JC expansion proof batch is in [art/proofs/jc-expansion](art/proofs/jc-expansion/README.md). The complete 27-sprite, nine-background, and three-CG production brief and QA record are in [art/prompts/jc-production.md](art/prompts/jc-production.md). The processed batch passed physical validation, manifest coverage, and final manual visual/tone QA on 25 August 2026 and is release-ready.
 
 The complete School Years refresh (47 sprites, 20 backgrounds, and eight CGs)
@@ -215,11 +222,12 @@ also run separately. Art processing requires Python with Pillow and NumPy.
 The isolated pipeline preserves earlier art batches and generates light/dark
 character contact sheets and a scene overview under `art/qa/finale`.
 
-The mobile redesign adds twelve independent **960×1200 portrait illustrations**
-and individual framing metadata for all 22 illustrated scenes and 57 backgrounds.
-All 220 original image files remain unchanged. The renderer crops only when the
-recorded faces, gestures, and story props stay visible; otherwise it contains
-the illustration. New portraits total 1,977,714 bytes (about 1.89 MiB).
+Twelve scenes have their own **960×1200 portrait picture**, and all 22 illustrated
+scenes and 57 backgrounds have individual framing metadata. The renderer fills the
+panel and slides the crop so that the recorded faces, gestures, and story props stay
+visible (`src/app/framing.ts`). Where a full crop can't hold them, the picture
+shrinks by only as much as it must and melts into a blurred surround. After an intended repaint, run
+`python3 scripts/mobile-art.py rebaseline`, then `process`.
 The [mobile production record](art/mobile-portrait/README.md) links native
 masters, exact prompts, approved reference hashes, provenance, protected bounds,
 and contact sheets. Run `npm run art:mobile:check` to reproduce exports and QA;

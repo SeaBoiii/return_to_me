@@ -5,6 +5,7 @@ import {
   useId,
   useRef,
 } from "react";
+import { Icon } from "./Icon";
 import styles from "./App.module.css";
 
 interface ModalProps extends PropsWithChildren {
@@ -136,7 +137,7 @@ export function Modal({
               onClick={onClose}
               aria-label={dismissLabel}
             >
-              <span aria-hidden="true">×</span>
+              <Icon name="close" />
             </button>
           )}
         </header>

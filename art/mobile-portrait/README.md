@@ -1,5 +1,10 @@
 # Mobile portrait artwork
 
+> **Changed in December 2026.** The scenes were repainted, and the game now slides or slightly
+> shrinks a picture instead of showing it between bars. The paintings and their prompts are in [art/portraits](../portraits/README.md);
+> `inventory.json`, `manifest.json` and `original-art-baseline.json` here describe the current files.
+> The text below records the first batch of twelve, whose masters are still in `sources/`.
+
 This independent batch adds twelve newly composed portrait CGs for the mobile scene-above-dialogue layout. All 220 original artwork files remain byte-for-byte unchanged, including every desktop CG, background and approved character sprite. No backgrounds were generated.
 
 The built-in `image_gen.imagegen` tool generated one scene per request, using the original scene as the primary action/style reference and approved character sprites as identity references. Every target and character reference was visually inspected before generation. Native generated PNGs are retained in `sources/`; exact prompts, reference roles, tool output paths and selection decisions are in `records/` and collected in [prompts.md](prompts.md). Thirteen calls produced twelve selected images and one retained rejected zoo attempt whose prompt named the wrong companion. The selected zoo image uses Mei Lin's correct approved casual sprite.

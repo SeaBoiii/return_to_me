@@ -1,0 +1,22 @@
+$imagegen Make exactly one image with the built-in image generation tool, using the attached pictures as references, then stop. Don't write code, don't edit files, don't make variations.
+
+A character sheet for a visual novel: the same person painted three times, side by side, ready to be cut out. Everybody in it is an invented, drawn character. Nobody is based on a real person.
+
+Syafiqa, a tall, sporty Malay student of seventeen with deep warm-brown skin, high cheekbones, bright almond eyes, full brows and an open, confident face. No glasses. Long wavy black hair pulled back in a high, swinging ponytail with a few loose strands. Exactly the same face, hair, body and clothes in every figure.
+
+Clothes: a white short-sleeved college blouse, a plain muted-teal tie and a charcoal pleated skirt that covers her knees. No badge.
+
+The 3 figures, from left to right:
+1. Heavy eyelids, a lazy smile, one hand rubbing her eye.
+2. Leaning in, eyes on somebody, listening.
+3. A kind but steady look, one palm lowered as if to say let's stop here.
+
+Layout: landscape, 1536 by 1024. 3 separate figures in one row, all at exactly the same scale, with their eyes on the same level. A clear, empty gap between them: nobody touches or overlaps, and every hand and elbow stays inside its own column. Each one stands in a relaxed three-quarter view, turned slightly towards the right-hand side of the picture. There is a small gap above the hair. The figure fills the height, and the bottom edge of the picture cuts it off at the knees, at the same place on every figure.
+
+Background: perfectly flat, plain pure magenta, RGB 255, 0, 255, edge to edge. No shadow, floor, gradient, outline or glow, and none of that colour on the figure.
+
+Style: hand-painted characters like key frames from a beautiful modern animated feature film, in the drawing style of the attached pictures but richer. Confident, clean dark-brown linework that varies in weight; soft painterly cel shading with gentle gradients; natural, believable skin tones, never orange or yellow; glossy hair painted in locks with soft highlights; lively, detailed eyes with catchlights; real folds and stitching in the cloth. Natural, appealing proportions. One light for everyone: soft and warm from the upper left, muted plum shadows, a thin pale rim on the right side.
+
+The first attached picture shows this person's finished design. Match it exactly: the same face, hair, colours, clothes and scale. The second shows somebody else from the same story, only for the drawing style.
+
+Everyone is modestly dressed and shown with warmth and dignity. No text, badge, logo, watermark, border or scenery.

@@ -1,26 +1,22 @@
-@font-face {
-  font-family: "Return Sans";
-  src: local("Aptos"), local("Inter"), local("Segoe UI");
-  font-display: swap;
-}
-
 :root {
-  --surface: #0b1423;
-  --surface-raised: #19283c;
-  --text: #f7f1e7;
-  --muted: #bcc8d3;
-  --gold: #f3cd82;
-  --gold-border: #ad8848;
-  --border: #354357;
+  --surface: #1b1225;
+  --surface-raised: #2a1c37;
+  --surface-hover: #3a2749;
+  --text: #fcf1e1;
+  --muted: #cfbfd2;
+  --border: #4c3a5b;
+  --accent: #ffc08a;
+  --accent-ink: #24131f;
+  --display: "Rosarivo", "Iowan Old Style", Georgia, serif;
+  --reading: "Literata Variable", Georgia, "Times New Roman", serif;
+  --ui: "Figtree Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
   color-scheme: dark;
-  font-family:
-    "Return Sans", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont,
-    sans-serif;
-  color: #f7f1e7;
-  background: #080d18;
+  font-family: var(--ui);
+  color: var(--text);
+  background: var(--surface);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --focus: #ffe3a5;
+  -webkit-tap-highlight-color: transparent;
 }
 
 [data-reduced-motion="true"] *,
@@ -31,76 +27,26 @@
   scroll-behavior: auto !important;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
-html,
-body,
-#root {
-  min-width: 320px;
-  min-height: 100%;
-  margin: 0;
-}
+html, body, #root { min-width: 320px; min-height: 100%; margin: 0; }
+body { min-height: 100dvh; overflow-x: hidden; }
 
-body {
-  min-height: 100dvh;
-  overflow-x: hidden;
-}
-
-button,
-input,
-select,
-textarea {
-  font: inherit;
-}
-
-button {
-  color: inherit;
-  min-width: 48px;
-  min-height: 48px;
-}
-
+button, input, select, textarea { font: inherit; }
+button { min-width: 48px; min-height: 48px; color: inherit; }
 summary { min-height: 48px; padding-block: 12px; cursor: pointer; }
-
-button,
-a,
-input,
-select {
-  outline-offset: 4px;
-}
-
-:focus-visible {
-  outline: 3px solid var(--focus);
-}
-
-::selection {
-  color: #08101f;
-  background: #ffe1a0;
-}
+button, a, input, select { outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--accent); }
+::selection { color: var(--accent-ink); background: var(--accent); }
 
 .skip-link {
-  position: fixed;
-  z-index: 1000;
-  top: 0.75rem;
-  left: 0.75rem;
-  padding: 0.7rem 1rem;
-  border-radius: 4px;
-  color: #08101f;
-  background: #ffe1a0;
-  font-weight: 750;
-  transform: translateY(-180%);
-  transition: transform 140ms ease;
+  position: fixed; z-index: 1000; top: 0.75rem; left: 0.75rem; padding: 0.7rem 1rem; border-radius: 999px;
+  color: var(--accent-ink); background: var(--accent); font-weight: 700; transform: translateY(-180%); transition: transform 140ms ease;
 }
-
-.skip-link:focus {
-  transform: translateY(0);
-}
+.skip-link:focus { transform: translateY(0); }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  *, *::before, *::after {
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;

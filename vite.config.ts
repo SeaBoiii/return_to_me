@@ -13,6 +13,8 @@ export default defineConfig(({ mode }) => {
 
   return {
     base,
+    // One page only: a missing file is a 404 locally too, as on GitHub Pages, not the page itself.
+    appType: "mpa",
     plugins: [
       react(),
       VitePWA({
@@ -27,8 +29,8 @@ export default defineConfig(({ mode }) => {
           name: "Return to Me",
           short_name: "Return to Me",
           description: "A reflective visual novel following Aleem through school, working life, Umrah, and a new beginning with Nurul.",
-          theme_color: "#101728",
-          background_color: "#090d18",
+          theme_color: "#1b1225",
+          background_color: "#1b1225",
           display: "standalone",
           orientation: "any",
           scope: base,
