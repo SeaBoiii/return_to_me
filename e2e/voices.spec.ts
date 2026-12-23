@@ -65,6 +65,12 @@ test('plays imported narration under the nested base and keeps subtitles after a
     audio.src = new URL('voices/unavailable-e2e-clip.mp3', location.href).href;
     audio.load();
   });
+  // Say what the browser itself reports, so that a failure shows whether the player or the page is at fault.
+  await expect.poll(() => page.evaluate(() => {
+    const audio = (window as Window & { __voiceTestAudio?: HTMLAudioElement[] }).__voiceTestAudio?.at(-1);
+    return audio && { missing: audio.src.endsWith('/voices/unavailable-e2e-clip.mp3'), error: audio.error?.code, message: audio.error?.message,
+      networkState: audio.networkState, readyState: audio.readyState, paused: audio.paused, ended: audio.ended };
+  })).toMatchObject({ missing: true, error: 4 });
   await expect(page.getByLabel('Dialogue', { exact: true }).getByRole('status')).toContainText('Voice unavailable; subtitles remain active.');
   await expect(page.getByLabel('Dialogue', { exact: true })).toContainText('People like to begin a love story');
   await revealAndAdvance(page);

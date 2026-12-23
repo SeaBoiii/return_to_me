@@ -13,6 +13,8 @@ export default defineConfig(({ mode }) => {
 
   return {
     base,
+    // One page only: a missing file is a 404 locally too, as on GitHub Pages, not the page itself.
+    appType: "mpa",
     plugins: [
       react(),
       VitePWA({
