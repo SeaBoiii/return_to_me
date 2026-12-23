@@ -16,7 +16,7 @@
   "original_baseline": {
     "path": "art/mobile-portrait/original-art-baseline.json",
     "bytes": 36314,
-    "sha256": "a85df682ee0baf481cb36e94664ee398d6114a59e8d884f7c4221c864a1fbf61"
+    "sha256": "4944c4656c17e709a9e8bbd9b6677d2ea11ccbad44af5aa24419181ac5c21ecc"
   },
   "canonical_snapshot": {
     "path": "art/mobile-portrait/canonical-scenes.json",
@@ -94,18 +94,18 @@
         },
         {
           "path": "public/assets/art/characters/aleem-sec/neutral.webp",
-          "bytes": 74650,
-          "sha256": "e82fd43bde7bca64bd879125552f7cfffbaa103a819ac83440aae48b04b40987"
+          "bytes": 73312,
+          "sha256": "ffab9b2bea349a48edd89f3263255a4c1763795a12271774c389bc8757e3519a"
         },
         {
           "path": "public/assets/art/characters/hana/neutral.webp",
-          "bytes": 73292,
-          "sha256": "449bb90f81e705a3d3cc239fcead5f6cd3590e46882634790bda7e2ab75c3f2f"
+          "bytes": 72138,
+          "sha256": "4e783c2b75192b50b34966145f7e1a2cd1e106b52a34e034c8c4e7ba5eb43ece"
         },
         {
           "path": "public/assets/art/characters/faris/neutral.webp",
-          "bytes": 79288,
-          "sha256": "088478ec6e756e42b2c387ccb481285debacc4fe1a4970c035e25e564255bf23"
+          "bytes": 78902,
+          "sha256": "6125e8aaab01744c829f34908831e6c51d3effbe7c2b528c331bf6913cb57656"
         }
       ]
     },
@@ -274,13 +274,13 @@
         },
         {
           "path": "public/assets/art/characters/aleem-ns/neutral.webp",
-          "bytes": 65612,
-          "sha256": "e8a60df1a1b55146b83d184098b81661e5a7535449b5ba9ce4e4595ac7388906"
+          "bytes": 63672,
+          "sha256": "0bb335da736fbdaa6354fee13ced5f9d0200182d73cba742e0738626977a52a9"
         },
         {
           "path": "public/assets/art/characters/nadiah/neutral.webp",
-          "bytes": 85294,
-          "sha256": "9bc6ada377eb41ec264c6a6e26e5bb7926d7446521a650f132b2b7ad98618e67"
+          "bytes": 85492,
+          "sha256": "fa9ed8e6617b132936397afb491781e326e8240c9ccde014e6a48192f2617104"
         }
       ]
     },
@@ -313,13 +313,13 @@
         },
         {
           "path": "public/assets/art/characters/aleem-ns/neutral.webp",
-          "bytes": 65612,
-          "sha256": "e8a60df1a1b55146b83d184098b81661e5a7535449b5ba9ce4e4595ac7388906"
+          "bytes": 63672,
+          "sha256": "0bb335da736fbdaa6354fee13ced5f9d0200182d73cba742e0738626977a52a9"
         },
         {
           "path": "public/assets/art/characters/nadiah/neutral.webp",
-          "bytes": 85294,
-          "sha256": "9bc6ada377eb41ec264c6a6e26e5bb7926d7446521a650f132b2b7ad98618e67"
+          "bytes": 85492,
+          "sha256": "fa9ed8e6617b132936397afb491781e326e8240c9ccde014e6a48192f2617104"
         }
       ]
     },
@@ -480,13 +480,13 @@
         },
         {
           "path": "public/assets/art/characters/aleem-casual/neutral.webp",
-          "bytes": 70508,
-          "sha256": "184ecb0df100d6d513aa3291a23f5ebf4fcdbe038ad2cd3e06dd550d21b557e1"
+          "bytes": 68382,
+          "sha256": "cb1c9003f17e4f82f7c9162503a1b035f47727b2b60a046ba6283cbecd29b1f9"
         },
         {
           "path": "public/assets/art/characters/syafiqa/neutral.webp",
-          "bytes": 84820,
-          "sha256": "1e351766acd1583baa9bdaa3c3640f1f3be788cb837c8d33ad2545e6505faa27"
+          "bytes": 82962,
+          "sha256": "227e54682fc2088c9c39ff65f4b89a777e8d84d4d2943de21c3bf0c5370fc282"
         }
       ]
     }

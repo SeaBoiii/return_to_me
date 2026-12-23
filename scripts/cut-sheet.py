@@ -71,18 +71,36 @@ def matte(rgb: np.ndarray) -> np.ndarray:
         lean = np.minimum(clean[..., 0], clean[..., 2]) - clean[..., 1] * (1 - 0.6 * redness * edge) + 5 * edge
     spill = np.clip((lean - allowed) / 255, 0, 0.8)[..., None]
     clean = (clean - spill * np.array([0, 255, 0] if green else [255, 0, 255])) / (1 - spill)
+    # Near the edge, nothing may lean further towards green than the paint just inside it does, so a yellow shirt or a teal
+    # tie keeps its colour. Green light on skin turns yellow, which the step above can't see; and taking magenta out of
+    # black hair can leave it green.
+    clean = np.clip(clean, 0, 255)
+    lean = clean[..., 1] - (clean[..., 0] + clean[..., 2]) / 2
+    deep = (inside > 7).astype(np.float32)
+    weight = cv2.GaussianBlur(deep, (0, 0), 7)
+    usual = np.where(weight > 1e-3, cv2.GaussianBlur((lean * deep).astype(np.float32), (0, 0), 7) / np.maximum(weight, 1e-3), 0)
+    usual = np.clip(usual, -0.06 * clean.max(axis=2) if green else 0, 40)  # dark hair and glasses beside skin stay neutral
+    extra = np.maximum(lean - usual, 0) * np.clip((9 - inside) / 4, 0, 1)
+    if green:
+        spill = np.clip(extra / 255, 0, 0.6)[..., None]
+        clean = (clean - spill * np.array([0, 255, 0])) / (1 - spill)
+    else:
+        clean[..., 1] -= extra
     if not green:
         # Black hair and charcoal cloth come back from a magenta sheet slightly purple, from a green one not at all.
         # Take most of it out of the darks, so that hair doesn't change colour when the clothes do.
         purple = np.clip(np.minimum(clean[..., 0], clean[..., 2]) - clean[..., 1] - 2, 0, None)
         dark = np.clip((110 - clean.max(axis=2)) / 40, 0, 1)
         clean = clean - (purple * dark * 0.75)[..., None] * np.array([1, 0, 0.8])
-    # The plum shadows make white shirts look lavender beside warm skin. Bring only the near-whites back.
+    # The plum shadows make white shirts look lavender beside warm skin. Bring only the near-whites back. Cream and
+    # skin have less blue than green. That is judged over the whole patch of cloth, or the folds turn blotchy.
     clean = np.clip(clean, 0, 255)
     low, high = clean.min(axis=2), clean.max(axis=2)
-    white = np.clip((low - 120) / 50, 0, 1) * np.clip((0.24 - (high - low) / np.maximum(high, 1)) / 0.06, 0, 1)
-    lilac = np.clip((clean[..., 2] - clean[..., 1] + 6) / 6, 0, 1)  # cream and skin have less blue than green
-    mix = (white * lilac * 0.8)[..., None]
+    white = np.clip((low - 110) / 50, 0, 1) * np.clip((0.30 - (high - low) / np.maximum(high, 1)) / 0.10, 0, 1) * (alpha > 0)
+    lilac = np.clip((clean[..., 2] - clean[..., 1] + 6) / 6, 0, 1)
+    white, lilac = white.astype(np.float32), lilac.astype(np.float32)
+    lilac = cv2.GaussianBlur(lilac * white, (0, 0), 16) / np.maximum(cv2.GaussianBlur(white, (0, 0), 16), 1e-3)
+    mix = (white * np.clip(lilac * 1.4 - 0.2, 0, 1) * 0.8)[..., None]
     light = clean.mean(axis=2, keepdims=True) * 1.03
     clean = clean * (1 - mix) + light * np.array([1.012, 1.0, 0.985]) * mix
     return np.dstack([np.clip(clean, 0, 255), alpha * 255]).astype(np.uint8)
