@@ -7,6 +7,8 @@ import { voiceEntries } from '../voices';
 import { getVoiceAlignment } from '../voices/alignment';
 import { usePassageReveal } from './usePassageReveal';
 import { useStory } from './StoryContext';
+import { Icon } from './Icon';
+import { chapterAccent, speakerTone } from './look';
 import { ReadingStage } from './ReadingStage';
 import { usePortrait } from './usePortrait';
 import { Modal } from './Modal';
@@ -14,6 +16,7 @@ import type { Panel } from './panels';
 import common from './App.module.css';
 import styles from './Reader.module.css';
 
+const chapterNodes = new Map(story.chapters.map(chapter => [chapter.id, story.nodes.filter(node => node.chapterId === chapter.id)]));
 const voicesByLine = new Map(voiceEntries.map(voice => [voice.lineId, voice]));
 
 /** Suspension preserves the remaining delay, including nested menu/visibility pauses. */
@@ -188,27 +191,35 @@ export function Reader({ onTitle, onOpenPanel, panelOpen, pauseRequest = 0 }: {
   const voiceLabel = needsResume || manualPaused || requestedPause ? 'Resume reading'
     : settings.muted ? 'Enable voices' : audioState === 'playing' || audioState === 'loading' ? 'Pause voice' : 'Play voice';
 
+  const inChapter = chapterNodes.get(node.chapterId) ?? [];
+  const progress = ending ? 1 : (inChapter.indexOf(node) + 1) / Math.max(1, inChapter.length);
+  const speakerId = node.type === 'line' ? node.speakerId : null;
+  const narrating = speakerTone(speakerId) === undefined;
+  const opensChapter = chapter?.startNodeId === node.id && !ending;
+
   return <main id="main-content" className={styles.reader} data-reduced-motion={reduced} data-ended={ending} data-choice={node.type === 'choice'} data-replay={sessionMode === 'replay' && !ending}
-    style={{ '--reading-size': `${(settings.textSize ?? 18) / 16}rem` } as CSSProperties}>
+    style={{ '--reading-size': `${(settings.textSize ?? 18) / 16}rem`, '--accent': chapterAccent(node.chapterId),
+      '--tone': speakerTone(speakerId) ?? 'var(--accent)', '--progress': progress } as CSSProperties}>
     <header className={styles.header}>
-      <button className={styles.headerButton} onClick={() => onOpenPanel('menu')} aria-label="Open reading menu">
-        <span aria-hidden="true">☰</span>
-      </button>
+      <button className={styles.headerButton} onClick={() => onOpenPanel('menu')} aria-label="Open reading menu"><Icon name="menu" /></button>
       <button className={styles.chapterHeading} onClick={() => onOpenPanel('chapters')} aria-label="Open chapter menu">
-        <span>{sessionMode === 'replay' ? 'Chapter replay' : chapter?.period}</span><strong>{chapter?.title}</strong>
+        <strong>{chapter?.title}</strong><span>{sessionMode === 'replay' ? 'Chapter replay' : chapter?.period}</span>
       </button>
-      {sessionMode === 'replay' && !ending && <button className={`${styles.control} ${styles.returnMain}`}
+      {sessionMode === 'replay' && !ending && <button className={`${styles.headerButton} ${styles.returnMain}`}
         onClick={() => returnToMain()} aria-label="Return to main story" title="Return to main story">
-        <span aria-hidden="true">↩</span><span>Main</span>
+        <Icon name="back" /><span>Main</span>
       </button>}
-      <button className={styles.headerButton} onClick={() => setArtOpen(true)} aria-label="View artwork" disabled={!background}>
-        <span aria-hidden="true">⛶</span>
-      </button>
+      <button className={`${styles.headerButton} ${styles.viewArt}`} onClick={() => setArtOpen(true)} aria-label="View artwork" disabled={!background}><Icon name="expand" /></button>
+      <span className={styles.progress} aria-hidden="true" />
     </header>
-    <ReadingStage node={node} reducedMotion={reduced} />
+    <ReadingStage node={node} reducedMotion={reduced} paused={paused} />
+    {/* The words are drawn by the stylesheet: the heading above already carries them. */}
+    {opensChapter && !reduced && <div key={node.id} className={styles.chapterCard} aria-hidden="true">
+      <p data-text={chapter.period} /><p data-text={chapter.title} /><p data-text={chapter.title} />
+    </div>}
     {ending ? <section className={styles.ending} aria-label={replayComplete ? 'Replay complete' : node.type === 'end' ? node.title : 'The End'}>
       <p className={styles.eyebrow}>{story.title}</p>
-      <h1>{replayComplete ? 'Chapter revisited' : node.type === 'end' ? node.title : 'The End'}</h1>
+      <h1 data-text={replayComplete ? 'Chapter revisited' : node.type === 'end' ? node.title : 'The End'}>{replayComplete ? 'Chapter revisited' : node.type === 'end' ? node.title : 'The End'}</h1>
       <p>{replayComplete ? 'Your main story is waiting exactly where you left it.' : node.type === 'end' ? node.text : ''}</p>
       <div className={styles.endActions}>
         {sessionMode === 'replay' && <button className={styles.primary} onClick={() => returnToMain()}>Return to main story</button>}
@@ -217,16 +228,16 @@ export function Reader({ onTitle, onOpenPanel, panelOpen, pauseRequest = 0 }: {
       </div>
     </section> : <section className={styles.readingPanel} aria-label={node.type === 'choice' ? 'Choice' : 'Dialogue'}>
       <div className={styles.passageHeader}>
-        <p className={styles.speaker}>{speaker ?? (node.type === 'choice' ? 'A moment to reflect' : 'Return to Me')}
-          {moreBelow && <span className={styles.scrollHint}>More below ↓</span>}</p>
+        <p className={styles.speaker} data-narrating={narrating}>{speaker ?? (node.type === 'choice' ? 'A moment to reflect' : 'Return to Me')}</p>
+        {moreBelow && <span className={styles.scrollHint}>More below ↓</span>}
         {hasVoice && <button className={styles.replayButton} disabled={panelOpen || artOpen || hidden}
-          onClick={replayVoice} aria-label="Replay voice">Replay <span aria-hidden="true">↻</span></button>}
+          onClick={replayVoice} aria-label="Replay voice"><Icon name="replay" size={18} />Replay</button>}
       </div>
       <div ref={readerRef} className={styles.passage} tabIndex={0} aria-label="Passage text"
         onScroll={() => { clearTimeout(pendingTap.current); pendingTap.current = undefined; measurePassage(); }}
         onPointerDown={pointerDown} onPointerUp={pointerUp} onPointerCancel={() => { gesture.current = undefined; }}>
         <p className={common.srOnly} aria-live="polite" aria-atomic="true">{speaker ? `${speaker}: ` : ''}{lineText}</p>
-        <p className={styles.text} aria-hidden="true" data-reveal-mode={typewriter.synchronized ? 'audio' : 'reading'}>{typewriter.text}</p>
+        <p className={styles.text} aria-hidden="true" data-narrating={narrating} data-reveal-mode={typewriter.synchronized ? 'audio' : 'reading'}>{typewriter.text}</p>
         {node.type === 'choice' && <div className={styles.choices}>
           {node.choices.map((option, index) => <button key={option.id} disabled={paused} onClick={() => {
             updateSettings({ autoMode: false, skipSeen: false });
@@ -238,15 +249,15 @@ export function Reader({ onTitle, onOpenPanel, panelOpen, pauseRequest = 0 }: {
       {needsResume && <p className={styles.feedback} role="status">Paused while you were away. Resume when you’re ready.</p>}
       {storageMessage && <p className={styles.saveWarning} role="status">{storageMessage} Your place may not survive closing this browser.</p>}
       <nav className={styles.controls} aria-label="Reading controls">
-        <button className={styles.control} onClick={() => onOpenPanel('history')}><span aria-hidden="true">≡</span><span>History</span></button>
+        <button className={styles.control} onClick={() => onOpenPanel('history')}><Icon name="history" /><span>History</span></button>
         <button className={styles.control} onClick={playPause} aria-label={voiceLabel} disabled={!hasVoice && !needsResume && !manualPaused && !requestedPause}>
-          <span aria-hidden="true">{voiceLabel.startsWith('Pause') ? 'Ⅱ' : '▷'}</span><span>{audioState === 'loading' ? 'Loading' : voiceLabel.startsWith('Pause') ? 'Pause' : needsResume || manualPaused || requestedPause ? 'Resume' : 'Play'}</span>
+          <Icon name={voiceLabel.startsWith('Pause') ? 'pause' : 'play'} /><span>{audioState === 'loading' ? 'Loading' : voiceLabel.startsWith('Pause') ? 'Pause' : needsResume || manualPaused || requestedPause ? 'Resume' : 'Play'}</span>
         </button>
         <button className={styles.control} aria-label={`Auto ${settings.autoMode ? 'on' : 'off'}`} aria-pressed={settings.autoMode}
-          onClick={() => updateSettings({ autoMode: !settings.autoMode, skipSeen: false })}><span aria-hidden="true">∞</span><span>Auto</span></button>
+          onClick={() => updateSettings({ autoMode: !settings.autoMode, skipSeen: false })}><Icon name="auto" /><span>Auto</span></button>
         <button className={styles.next} disabled={paused || node.type !== 'line'} onClick={manualAdvance}
           aria-label={node.type === 'choice' ? 'Choose a response' : typewriter.complete ? 'Advance dialogue' : 'Reveal full line'}>
-          {node.type === 'choice' ? 'Choose' : typewriter.complete ? 'Next' : 'Reveal'}<span aria-hidden="true"> →</span>
+          {node.type === 'choice' ? 'Choose' : typewriter.complete ? 'Next' : 'Reveal'}<Icon name="next" size={20} />
         </button>
       </nav>
     </section>}

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { getDialogueHistory } from "./engine";
 import {
   createInstallPromptController,
@@ -6,16 +6,20 @@ import {
   registerReturnToMeServiceWorker,
   type ServiceWorkerUpdateState,
 } from "./pwa";
-import { getArtUrl, protectActiveArt } from "./pwa/artContent";
 import { story } from "./story";
-import { getAssetEntry } from "./art/manifest";
 import { offlinePackManifests, productionVoiceManifest, voiceEntries, voiceProfiles } from "./voices";
 import { Modal } from "./app/Modal";
 import { Reader } from "./app/Reader";
 import { OfflineLibrary } from "./app/OfflineLibrary";
+import { TitleScreen } from "./app/TitleScreen";
+import { Icon, type IconName } from "./app/Icon";
+import { chapterAccent, speakerTone } from "./app/look";
 import { useStory } from "./app/StoryContext";
 import type { Panel } from "./app/panels";
 import styles from "./app/App.module.css";
+
+const chapterPictures = import.meta.glob<string>("./assets/chapters/*.webp", { eager: true, import: "default" });
+const speakerIdsByName = new Map(story.speakers.map((speaker) => [speaker.name, speaker.id]));
 
 const voicedChapterIds = new Set(
   offlinePackManifests.map((manifest) => manifest.chapterId),
@@ -68,123 +72,6 @@ function Notice({ onContinue, label = "Continue to title" }: { onContinue: () =>
   );
 }
 
-interface TitleScreenProps {
-  readonly unlockedChapters: readonly string[];
-  readonly canContinue: boolean;
-  readonly storageMessage?: string;
-  readonly installState: InstallAvailability;
-  readonly onNewGame: () => void;
-  readonly onContinue: () => void;
-  readonly onOpenPanel: (panel: Exclude<Panel, null>) => void;
-  readonly onInstall: () => void;
-  readonly onResumeReplay: () => void;
-}
-
-function TitleScreen({
-  unlockedChapters,
-  canContinue,
-  storageMessage,
-  installState,
-  onNewGame,
-  onContinue,
-  onOpenPanel,
-  onInstall,
-  onResumeReplay,
-}: TitleScreenProps) {
-  const { savedProgress, replayProgress } = useStory();
-  const savedChapter = savedProgress.status === "ok" ? story.chapters.find(chapter =>
-    story.nodes.some(node => node.id === savedProgress.save.currentNodeId && node.chapterId === chapter.id)) : undefined;
-  const dawn = getAssetEntry("bg-dawn-window");
-  useEffect(() => { if (dawn) protectActiveArt([getArtUrl(dawn.url)]); }, [dawn]);
-  return (
-    <main id="main-content" className={styles.titleScreen}>
-      {dawn !== undefined && (
-        <img
-          className={styles.titleBackground}
-          src={getArtUrl(dawn.url)}
-          alt=""
-          width={dawn.width}
-          height={dawn.height}
-          style={{
-            objectPosition: `${dawn.focalPoint.x * 100}% ${
-              dawn.focalPoint.y * 100
-            }%`,
-          }}
-        />
-      )}
-      <div className={styles.titleWash} />
-      <div className={styles.titleContent}>
-        <div className={styles.titleMark} aria-hidden="true">
-          <span />
-          <i />
-          <span />
-        </div>
-        <p className={styles.titleKicker}>A reflective visual novel</p>
-        <h1>
-          Return <em>to</em> Me
-        </h1>
-        {story.subtitle && <p className={styles.subtitle}>{story.subtitle}</p>}
-        <p className={styles.titleSummary}>
-          From school corridors to a sunset by the Kallang River. Follow Aleem
-          through love, disappointment, faith, and a new beginning with Nurul.
-        </p>
-
-        {storageMessage !== undefined && (
-          <p className={styles.warning} role="status">
-            {storageMessage} Progress will continue for this session.
-          </p>
-        )}
-
-        <div className={styles.titleActions}>
-          <button className={canContinue ? styles.primaryButton : styles.secondaryButton}
-            type="button" onClick={onContinue} disabled={!canContinue} aria-label="Continue">
-            Continue {savedChapter && <small className={styles.resumeChapter}>{savedChapter.title}</small>}
-          </button>
-          <button className={canContinue ? styles.secondaryButton : styles.primaryButton}
-            type="button" onClick={onNewGame}>New Game</button>
-        </div>
-        {replayProgress.status === "ok" && !replayProgress.replay.completed && unlockedChapters.includes(replayProgress.replay.chapterId) &&
-          <button className={styles.textButton} onClick={onResumeReplay}>Resume replay</button>}
-
-        <nav className={styles.titleNav} aria-label="Game options">
-          <button
-            type="button"
-            onClick={() => onOpenPanel("chapters")}
-            disabled={unlockedChapters.length === 0}
-          >
-            Chapters
-          </button>
-          <button type="button" onClick={() => onOpenPanel("settings")}>
-            Settings
-          </button>
-          <button type="button" onClick={() => onOpenPanel("offline")}>
-            Offline &amp; install
-          </button>
-          <button type="button" onClick={() => onOpenPanel("credits")}>
-            Credits
-          </button>
-        </nav>
-
-        {installState === "available" && (
-          <button
-            className={styles.installPill}
-            type="button"
-            onClick={onInstall}
-          >
-            Install app
-          </button>
-        )}
-        {installState === "installed" && (
-          <p className={styles.installedPill}>App installed</p>
-        )}
-      </div>
-      <p className={styles.titleFooter}>
-        Singapore · 2009–2026 <span aria-hidden="true">•</span> No analytics
-      </p>
-    </main>
-  );
-}
-
 function ChapterPanel({
   unlocked,
   onSelect,
@@ -206,24 +93,32 @@ function ChapterPanel({
       title="Chapter select"
       eyebrow={story.subtitle ?? story.title}
       onClose={onClose}
+      wide
     >
       <ol className={styles.chapterList}>
-        {story.chapters.map((chapter, index) => {
+        {story.chapters.map((chapter) => {
           const available = unlocked.includes(chapter.id);
+          const completed = completedChapters.has(chapter.id);
+          const current = savedNode?.chapterId === chapter.id && !completed;
           return (
-            <li key={chapter.id}>
+            <li key={chapter.id} style={{ "--accent": chapterAccent(chapter.id) } as CSSProperties}>
               <button
                 type="button"
                 disabled={!available}
+                data-current={current}
                 onClick={() => onSelect(chapter.id)}
               >
-                <span>{index === 0 ? "P" : chapter.id === "epilogue" ? "E" : String(index).padStart(2, "0")}</span>
-                <span>
-                  <strong>{chapter.title}</strong>
-                  <small>{chapter.period}</small>
+                <span className={styles.chapterPicture} aria-hidden="true">
+                  {available
+                    ? <img src={chapterPictures[`./assets/chapters/${chapter.id}.webp`]} alt="" width="480" height="270" loading="lazy" />
+                    : <Icon name="lock" size={24} />}
+                  {completed && <i><Icon name="check" size={16} /></i>}
                 </span>
-                <i>{!available ? "Locked" : savedNode?.chapterId === chapter.id && !completedChapters.has(chapter.id)
-                  ? "Current · Replay" : completedChapters.has(chapter.id) ? "Completed · Replay" : "Replay"}</i>
+                <span className={styles.chapterWords}>
+                  <small>{chapter.period}</small>
+                  <strong>{chapter.title}</strong>
+                  <em>{!available ? "Locked" : current ? "Current · Replay" : completed ? "Completed · Replay" : "Replay"}</em>
+                </span>
               </button>
             </li>
           );
@@ -243,7 +138,8 @@ function HistoryPanel({ onClose }: { readonly onClose: () => void }) {
   const { state } = useStory();
   const history = getDialogueHistory(story, state.history);
   const endRef = useRef<HTMLDivElement>(null);
-  useEffect(() => endRef.current?.scrollIntoView({ block: "end" }), []);
+  // Current Chrome returns a promise from scrollIntoView, which React would call as a clean-up.
+  useEffect(() => { void endRef.current?.scrollIntoView({ block: "end" }); }, []);
 
   return (
     <Modal title="Dialogue history" onClose={onClose} wide>
@@ -252,7 +148,8 @@ function HistoryPanel({ onClose }: { readonly onClose: () => void }) {
       ) : (
         <div className={styles.historyList}>
           {history.map((item) => (
-            <article key={item.id} data-kind={item.kind}>
+            <article key={item.id} data-kind={item.kind}
+              style={{ "--tone": speakerTone(speakerIdsByName.get(item.speaker ?? "")) ?? "var(--accent)" } as CSSProperties}>
               <p>{item.speaker ?? (item.kind === "choice" ? "You chose" : "Narration")}</p>
               <blockquote>{item.text}</blockquote>
             </article>
@@ -528,7 +425,9 @@ function CreditsPanel({ onClose }: { readonly onClose: () => void }) {
         <section>
           <p className={styles.eyebrow}>Technology</p>
           <p>
-            React, TypeScript, Vite, Workbox, and vite-plugin-pwa. Progress and
+            React, TypeScript, Vite, Workbox, and vite-plugin-pwa. The typefaces
+            are Rosarivo, Literata, and Figtree, under the SIL Open Font
+            License. Progress and
             preferences stay in this browser. There is no backend, account, or
             analytics.
           </p>
@@ -568,6 +467,20 @@ function HelpPanel({ onClose }: { readonly onClose: () => void }) {
         indicators remain visible for keyboard navigation.
       </p>
     </Modal>
+  );
+}
+
+function MenuButton({ icon, primary = false, pressed, onClick, children }: {
+  readonly icon: IconName;
+  readonly primary?: boolean;
+  readonly pressed?: boolean;
+  readonly onClick: () => void;
+  readonly children: ReactNode;
+}) {
+  return (
+    <button type="button" data-primary={primary} aria-pressed={pressed} onClick={onClick}>
+      <Icon name={icon} /><span>{children}</span>
+    </button>
   );
 }
 
@@ -734,19 +647,19 @@ export default function App() {
 
       {panel === "menu" && <Modal title="Reading menu" onClose={() => setPanel(null)}>
         <div className={styles.readingMenu}>
-          <button onClick={() => { setPauseRequest(value => value + 1); setPanel(null); }}>Pause reading</button>
-          {sessionMode === "replay" && <button className={styles.primaryButton} onClick={() => {
+          {sessionMode === "replay" && <MenuButton icon="back" primary onClick={() => {
             if (returnToMain()) { setReaderSession(value => value + 1); setPanel(null); }
-          }}>Return to main story</button>}
-          <button onClick={() => setPanel("chapters")}>Chapters &amp; replay</button>
-          <button onClick={() => setPanel("settings")}>Settings</button>
-          <button onClick={() => setPanel("offline")}>Offline &amp; install</button>
-          <button aria-pressed={settings.skipSeen} onClick={() => updateSettings({ skipSeen: !settings.skipSeen, autoMode: false })}>
-            Skip seen text · {settings.skipSeen ? "on" : "off"}</button>
-          <button onClick={() => setPanel("help")}>How to play &amp; keyboard controls</button>
-          <button onClick={() => setPanel("notice")}>About this story &amp; content note</button>
-          <button onClick={() => setPanel("credits")}>Credits</button>
-          <button onClick={() => { setPanel(null); setScreen("title"); }}>Return to title</button>
+          }}>Return to main story</MenuButton>}
+          <MenuButton icon="pause" onClick={() => { setPauseRequest(value => value + 1); setPanel(null); }}>Pause reading</MenuButton>
+          <MenuButton icon="chapters" onClick={() => setPanel("chapters")}>Chapters &amp; replay</MenuButton>
+          <MenuButton icon="settings" onClick={() => setPanel("settings")}>Settings</MenuButton>
+          <MenuButton icon="offline" onClick={() => setPanel("offline")}>Offline &amp; install</MenuButton>
+          <MenuButton icon="skip" pressed={settings.skipSeen} onClick={() => updateSettings({ skipSeen: !settings.skipSeen, autoMode: false })}>
+            Skip seen text · {settings.skipSeen ? "on" : "off"}</MenuButton>
+          <MenuButton icon="help" onClick={() => setPanel("help")}>How to play &amp; keyboard controls</MenuButton>
+          <MenuButton icon="note" onClick={() => setPanel("notice")}>About this story &amp; content note</MenuButton>
+          <MenuButton icon="credits" onClick={() => setPanel("credits")}>Credits</MenuButton>
+          <MenuButton icon="home" onClick={() => { setPanel(null); setScreen("title"); }}>Return to title</MenuButton>
         </div>
       </Modal>}
 

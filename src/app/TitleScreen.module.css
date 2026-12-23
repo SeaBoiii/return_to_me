@@ -1,0 +1,88 @@
+.screen {
+  position: relative;
+  height: 100dvh;
+  min-height: 360px;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--text);
+  background: #3d2549;
+}
+.picture { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: arrive 1600ms ease-out both; }
+.water { position: absolute; z-index: -2; top: var(--waterline); left: 0; width: 100%; height: calc(100% - var(--waterline)); }
+.wash {
+  position: absolute; z-index: -1; inset: 0;
+  background:
+    linear-gradient(90deg, rgb(37 18 48 / 74%) 0%, rgb(37 18 48 / 40%) 36%, transparent 62%),
+    linear-gradient(0deg, rgb(27 14 38 / 88%) 0%, rgb(27 14 38 / 46%) 26%, transparent 45%);
+}
+
+/* The title stands on the waterline, and the water gives it back. */
+.sky { position: absolute; bottom: calc(100% - var(--waterline)); left: clamp(1.5rem, 7.5vw, 9rem); animation: rise 1100ms 200ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.kicker { margin: 0 0 clamp(0.6rem, 2vh, 1.25rem) 0.3em; font-size: clamp(0.85rem, 1.1vw, 1rem); font-weight: 600; letter-spacing: 0.01em; text-shadow: 0 1px 12px rgb(37 18 48 / 70%); }
+.sky h1, .reflection {
+  margin: 0;
+  color: #fff3dc;
+  font: 400 clamp(4.5rem, min(12vw, 22vh), 12rem) / 0.84 var(--display);
+  letter-spacing: -0.025em;
+}
+.sky h1 { padding-bottom: 0.06em; text-shadow: 0 0.02em 0.35em rgb(58 22 66 / 45%); }
+.sky h1 > span { display: block; white-space: nowrap; }
+.sky h1 em { padding-right: 0.06em; color: #ffd9ab; }
+/* Drawn by the stylesheet, so the words are in the page only once. */
+.reflection {
+  position: absolute; top: 100%; left: 0; padding-bottom: 0.06em; white-space: pre;
+  transform: scaleY(-0.78); transform-origin: 50% 0; opacity: 0.5; filter: blur(1.2px); pointer-events: none; margin-top: 0.62em;
+  -webkit-mask-image: linear-gradient(0deg, #000 0%, transparent 86%); mask-image: linear-gradient(0deg, #000 0%, transparent 86%);
+}
+.reflection::before { content: attr(data-small); font-style: italic; padding-right: 0.06em; }
+.reflection::after { content: ' ' attr(data-last); }
+
+.shore {
+  position: absolute; bottom: max(1.25rem, env(safe-area-inset-bottom)); left: clamp(1.5rem, 7.5vw, 9rem);
+  width: min(35rem, calc(100% - 3rem)); animation: rise 1000ms 480ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.summary { max-width: 30rem; margin: 0 0 1.4rem; font: 400 1.05rem/1.6 var(--reading); text-shadow: 0 1px 10px rgb(27 14 38 / 80%); text-wrap: pretty; }
+.warning { max-width: 34rem; margin: 0 0 1rem; padding: 0.75rem 1rem; border-radius: 14px; color: #ffeccd; background: rgb(74 34 44 / 90%); font-size: 0.9rem; line-height: 1.45; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.primary, .secondary {
+  min-width: 10.5rem; min-height: 58px; padding: 0.55rem 1.7rem; border-radius: 999px; font-size: 1.05rem; font-weight: 700; line-height: 1.2; cursor: pointer;
+  transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+}
+.primary { border: 0; color: var(--accent-ink); background: var(--accent); box-shadow: 0 10px 34px color-mix(in srgb, var(--accent) 30%, transparent), inset 0 1px 0 rgb(255 255 255 / 50%); }
+.primary small { display: block; margin-top: 2px; font-size: 0.8rem; font-weight: 500; }
+.secondary { border: 1px solid rgb(255 240 220 / 45%); color: #fff3dc; background: rgb(48 26 62 / 62%); backdrop-filter: blur(10px); }
+@media (hover: hover) { .primary:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 14px 40px color-mix(in srgb, var(--accent) 44%, transparent), inset 0 1px 0 rgb(255 255 255 / 50%); } }
+@media (hover: hover) { .secondary:hover:not(:disabled) { transform: translateY(-2px); background: rgb(78 44 96 / 80%); } }
+.actions button:disabled, .options button:disabled { cursor: not-allowed; opacity: 0.5; }
+.options { display: flex; flex-wrap: wrap; margin: 1.1rem 0 0 -0.8rem; }
+.options button { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.8rem; border: 0; border-radius: 999px; color: #fbeedd; background: transparent; font-size: 0.95rem; font-weight: 500; cursor: pointer; }
+@media (hover: hover) { .options button:hover:not(:disabled) { background: rgb(255 240 220 / 12%); } }
+.options svg { color: var(--accent); }
+.footer { display: flex; min-height: 1.5rem; flex-wrap: wrap; align-items: center; gap: 0.25rem 1rem; margin: 0.7rem 0 0; color: #dccbdc; font-size: 0.82rem; }
+.footer button { padding: 0.4rem 1rem; border: 1px solid rgb(255 240 220 / 45%); border-radius: 999px; background: rgb(48 26 62 / 72%); font-size: 0.85rem; cursor: pointer; }
+.installed { color: var(--accent); }
+
+@media (orientation: portrait) {
+  .wash { background: linear-gradient(0deg, rgb(27 14 38 / 94%) 0%, rgb(27 14 38 / 70%) 21%, transparent 38%), linear-gradient(180deg, rgb(58 26 78 / 42%) 0%, transparent 30%); }
+  .sky { top: max(5.5vh, calc(env(safe-area-inset-top) + 1rem)); right: 1rem; bottom: auto; left: 1rem; text-align: center; }
+  .sky h1 { font-size: clamp(3.6rem, min(21vw, 12.5vh), 9rem); }
+  .kicker { margin-left: 0; }
+  .reflection, .summary { display: none; }
+  .shore { right: 1.25rem; left: 1.25rem; width: auto; max-width: 34rem; margin-inline: auto; }
+  .actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 0.65rem; }
+  .primary, .secondary { min-width: 0; padding-inline: 0.9rem; }
+  .options { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0.85rem -0.5rem 0; }
+  .options button { min-width: 0; flex-direction: column; justify-content: flex-start; gap: 0.35rem; padding: 0.5rem 0.2rem; border-radius: 14px; font-size: 0.8rem; line-height: 1.2; }
+  .footer { justify-content: center; margin-top: 0.5rem; font-size: 0.78rem; }
+}
+@media (orientation: portrait) and (max-height: 600px) { .kicker, .footer > span:first-child { display: none; } .sky h1 { font-size: 3.4rem; } }
+@media (orientation: landscape) and (max-height: 700px) { .summary { display: none; } }
+@media (orientation: landscape) and (max-height: 520px) {
+  .kicker { display: none; }
+  .primary, .secondary { min-height: 48px; padding-block: 0.35rem; }
+  .options { margin-top: 0.35rem; }
+  .footer { display: none; }
+  .shore { bottom: max(0.6rem, env(safe-area-inset-bottom)); width: min(42rem, calc(100% - 3rem)); }
+}
+@keyframes arrive { from { opacity: 0; transform: scale(1.03); } }
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } }
