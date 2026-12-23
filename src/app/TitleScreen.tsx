@@ -11,15 +11,16 @@ import { useMedia, usePortrait } from './usePortrait';
 import styles from './TitleScreen.module.css';
 
 /**
- * Where the ledge meets the water in each picture, as a fraction of its height.
- * Positioning the picture by that same fraction keeps the waterline there on
- * every screen, however the edges are cropped, so the title can sit on it.
+ * `waterline` is where the ledge meets the water, as a fraction of the height.
+ * The stylesheet keeps it at that same fraction of the screen, so the title can
+ * stand on it. `headroom` is how much of the top may be cropped before Aleem's
+ * head is, as a fraction of the width: on wide screens the waterline sinks instead.
  */
 const pictures = {
-  landscape: { url: landscapeArt, width: 1536, height: 1024, waterline: 0.55, focusX: 0.66 },
-  portrait: { url: portraitArt, width: 1024, height: 1536, waterline: 0.58, focusX: 0.5 },
+  landscape: { url: landscapeArt, width: 1536, height: 1024, waterline: 0.566, headroom: 0.06, focusX: 0.72 },
+  portrait: { url: portraitArt, width: 1024, height: 1536, waterline: 0.58, headroom: 0.29, focusX: 0.5 },
   /** The portrait picture with more sky and water, for phones twice as tall as they are wide. */
-  tall: { url: tallArt, width: 1024, height: 2216, waterline: 0.53, focusX: 0.5 },
+  tall: { url: tallArt, width: 1024, height: 2216, waterline: 0.53, headroom: 0.55, focusX: 0.5 },
 } as const;
 type Picture = (typeof pictures)[keyof typeof pictures];
 
@@ -43,7 +44,7 @@ function Water({ picture }: { readonly picture: Picture }) {
       const pixelWidth = Math.round(width * ratio), pixelHeight = Math.round(height * ratio);
       if (!pixelWidth || !pixelHeight) return;
       if (canvas.width !== pixelWidth || canvas.height !== pixelHeight) { canvas.width = pixelWidth; canvas.height = pixelHeight; }
-      const viewHeight = height / (1 - picture.waterline);
+      const viewHeight = canvas.parentElement?.clientHeight ?? window.innerHeight;
       const scale = Math.max(width / image.naturalWidth, viewHeight / image.naturalHeight);
       const sourceX = (image.naturalWidth - width / scale) * picture.focusX;
       const sourceY = picture.waterline * image.naturalHeight;
@@ -89,9 +90,9 @@ export function TitleScreen({ unlockedChapters, canContinue, storageMessage, ins
     && unlockedChapters.includes(replayProgress.replay.chapterId);
 
   return <main id="main-content" className={styles.screen}
-    style={{ '--waterline': `${picture.waterline * 100}%` } as CSSProperties}>
-    <img className={styles.picture} src={picture.url} alt="" width={picture.width} height={picture.height}
-      style={{ objectPosition: `${picture.focusX * 100}% ${picture.waterline * 100}%` }} />
+    style={{ '--ratio': picture.height / picture.width, '--line': picture.waterline, '--headroom': picture.headroom,
+      '--focus': `${picture.focusX * 100}%` } as CSSProperties}>
+    <img className={styles.picture} src={picture.url} alt="" width={picture.width} height={picture.height} />
     {!still && <Water picture={picture} />}
     <div className={styles.wash} />
 

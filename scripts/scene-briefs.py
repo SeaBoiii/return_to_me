@@ -1,4 +1,4 @@
-"""Write the painting briefs for the story's 22 big scenes, 12 of which also have a portrait version, and for the title.
+"""Write the painting briefs for the story's big scenes and the title, and for the tall versions that phones show.
 
     python3 scripts/scene-briefs.py
 
@@ -64,6 +64,41 @@ def brief(cast: list[str], words: str, shape: str) -> str:
     ]) + "\n"
 
 
+# These had no tall version, and on a phone they sat between two blurred bars. A tall one is recomposed from the
+# wide picture: the new painting for a scene, the earlier background for a place.
+TALL_SCENES = {
+    "cg-server-night": "He fills the middle of the picture, seen from the side, his face lit blue. The whole monitor, his hands on the keyboard and the open homework under the lamp stay in view. Above: the shelf and the dark window with a few lit flats. Below: the edge of the desk and the dark floor.",
+    "cg-shared-earpiece": "The two of them sit side by side in the middle, each upright in their own seat, heads apart, with the white earphone lead running between them down to the phone. Above: the bus ceiling, handrails and sunlit windows. Below: their laps, the seats and the aisle floor. She wears a long, loose, knee-covering charcoal skirt.",
+    "cg-umrah-jabal-nur": "The two of them sit on separate rocks in the middle, clearly apart, both faces and all four hands in view. Above: a wide early sky with thin cloud. Below: the rocks they sit on and the slope falling away to the city.",
+    "cg-umrah-jabal-rahmah": "The two of them stand in the middle, clearly apart, with the white pillar on the hilltop between their heads in the distance. Above: a wide clear sky. Below: the stone steps and rocks.",
+}
+TALL_PLACES = {
+    "bg-dawn-window": "A small bedroom at first light. The louvred window with the sunrise behind the housing blocks is in the upper middle, and its light falls across the bed below it. The desk with the dark computer is at the left edge, partly out of view.",
+    "bg-bus-stop": "A quiet bus stop by a park after rain. The shelter with its blank white panel and the blue bench stands on the left, and the wet path curves away under the rain trees towards soft morning light and housing blocks.",
+    "bg-alya-bedroom-2010": "A girl's bedroom at night in 2010. The glowing bedside lamp and the small old phone on the bedside table are on the left, a little below the middle, beside the lilac bed. The tall window with sheer lilac curtains and deep blue night is on the right.",
+    "bg-uni-dorm": "A bright university hostel room. The big window with trees and city buildings is in the upper middle; part of the coral bed is on the left, the desk with its lamp and chair is on the right, and sunlight lies on the floor.",
+    "bg-office-pantry": "A modern office pantry in the morning. The counter with the coffee machine and kettle runs back on the left under a lit shelf, towards the tall window table with its hanging lamps and the city outside. Clean, sunlit floor in front.",
+}
+
+
+def tall_brief(name: str) -> str:
+    place = name in TALL_PLACES
+    if place:
+        about = "It is an empty place: no people."
+    else:
+        cast = SCENES[name][0]
+        about = "The other pictures are the finished character sheets, in this order: " + ", ".join(cast) + ". Copy the faces, hair, glasses and clothes exactly."
+    return "\n\n".join([
+        FIRST,
+        "Paint a tall version of the first attached picture, for the phone version of a visual novel. It is the same place at the same moment, in the same light and the same hand, recomposed for a tall frame: not a crop, not stretched, no bars. " + about,
+        TALL_PLACES[name] if place else TALL_SCENES[name],
+        "Characters will be drawn standing in front of it, so keep the lower half simple." if place else "Keep every face, hand and important thing between 10 and 90 percent of the width, and between 18 and 82 percent of the height.",
+        STYLE,
+        f"{SHAPES['portrait']} The picture runs to every edge.",
+        "No people, text, badge, logo, watermark, border or interface." if place else LAST,
+    ]) + "\n"
+
+
 TITLE = {
     "landscape": "Landscape, 3:2, 1536 by 1024. The stone ledge runs straight across the whole picture, perfectly level, a little below the middle: at 55 percent of the height. The left half is open sky above and open water below, calm and uncluttered, because the title will be set there. He stands in the right third, his feet on the ledge, his head well below the top edge.",
     "portrait": "Portrait, 2:3, 1024 by 1536. The stone ledge runs straight across the whole picture, perfectly level, at 58 percent of the height. The top quarter is open sky, calm and uncluttered, because the title will be set there. He stands in the centre, his feet on the ledge, his head below the top quarter.",
@@ -87,11 +122,15 @@ def main() -> None:
     folder.mkdir(parents=True, exist_ok=True)
     listing = {}
     for name, (cast, words) in SCENES.items():
-        for shape in SHAPES if (PORTRAIT / f"{name}.webp").exists() else ("landscape",):
+        for shape in SHAPES if (PORTRAIT / f"{name}.webp").exists() and name not in TALL_SCENES else ("landscape",):
             slug = name if shape == "landscape" else f"{name}-portrait"
             (folder / f"{slug}.txt").write_text(brief(cast, words, shape))
-            old = f"{'cg' if shape == 'landscape' else 'portrait'}/{name}.webp"
+            old = f"public/assets/art/{'cg' if shape == 'landscape' else 'portrait'}/{name}.webp (as it was in git at 7380f8a)"
             listing[slug] = {"old": old, "sheets": [f"{person}-1.avif" for person in cast]}
+    for name in (*TALL_SCENES, *TALL_PLACES):
+        (folder / f"{name}-portrait.txt").write_text(tall_brief(name))
+        old = f"art/portraits/scenes/{name}.avif" if name in TALL_SCENES else f"public/assets/art/backgrounds/{name}.webp"
+        listing[f"{name}-portrait"] = {"old": old, "sheets": [f"{person}-1.avif" for person in SCENES[name][0]] if name in TALL_SCENES else []}
     for shape in TITLE:
         (folder / f"title-{shape}.txt").write_text(title(shape))
         listing[f"title-{shape}"] = {"old": None, "sheets": ["aleem-umrah-1.avif", "aleem-p6-1.avif"]}

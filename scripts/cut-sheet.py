@@ -71,6 +71,20 @@ def matte(rgb: np.ndarray) -> np.ndarray:
         lean = np.minimum(clean[..., 0], clean[..., 2]) - clean[..., 1] * (1 - 0.6 * redness * edge) + 5 * edge
     spill = np.clip((lean - allowed) / 255, 0, 0.8)[..., None]
     clean = (clean - spill * np.array([0, 255, 0] if green else [255, 0, 255])) / (1 - spill)
+    if not green:
+        # Black hair and charcoal cloth come back from a magenta sheet slightly purple, from a green one not at all.
+        # Take most of it out of the darks, so that hair doesn't change colour when the clothes do.
+        purple = np.clip(np.minimum(clean[..., 0], clean[..., 2]) - clean[..., 1] - 2, 0, None)
+        dark = np.clip((110 - clean.max(axis=2)) / 40, 0, 1)
+        clean = clean - (purple * dark * 0.75)[..., None] * np.array([1, 0, 0.8])
+    # The plum shadows make white shirts look lavender beside warm skin. Bring only the near-whites back.
+    clean = np.clip(clean, 0, 255)
+    low, high = clean.min(axis=2), clean.max(axis=2)
+    white = np.clip((low - 120) / 50, 0, 1) * np.clip((0.24 - (high - low) / np.maximum(high, 1)) / 0.06, 0, 1)
+    lilac = np.clip((clean[..., 2] - clean[..., 1] + 6) / 6, 0, 1)  # cream and skin have less blue than green
+    mix = (white * lilac * 0.8)[..., None]
+    light = clean.mean(axis=2, keepdims=True) * 1.03
+    clean = clean * (1 - mix) + light * np.array([1.012, 1.0, 0.985]) * mix
     return np.dstack([np.clip(clean, 0, 255), alpha * 255]).astype(np.uint8)
 
 

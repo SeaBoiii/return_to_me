@@ -1,33 +1,33 @@
 {
   "cg-first-confession": {
-    "old": "cg/cg-first-confession.webp",
+    "old": "public/assets/art/cg/cg-first-confession.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-p6-1.avif",
       "alya-1.avif"
     ]
   },
   "cg-first-confession-portrait": {
-    "old": "portrait/cg-first-confession.webp",
+    "old": "public/assets/art/portrait/cg-first-confession.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-p6-1.avif",
       "alya-1.avif"
     ]
   },
   "cg-graduation-promise": {
-    "old": "cg/cg-graduation-promise.webp",
+    "old": "public/assets/art/cg/cg-graduation-promise.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-p6-1.avif",
       "alya-1.avif"
     ]
   },
   "cg-wrong-message": {
-    "old": "cg/cg-wrong-message.webp",
+    "old": "public/assets/art/cg/cg-wrong-message.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-young-home-1.avif"
     ]
   },
   "cg-faris-wingman": {
-    "old": "cg/cg-faris-wingman.webp",
+    "old": "public/assets/art/cg/cg-faris-wingman.webp (as it was in git at 7380f8a)",
     "sheets": [
       "faris-1.avif",
       "aleem-sec-1.avif",
@@ -35,7 +35,7 @@
     ]
   },
   "cg-faris-wingman-portrait": {
-    "old": "portrait/cg-faris-wingman.webp",
+    "old": "public/assets/art/portrait/cg-faris-wingman.webp (as it was in git at 7380f8a)",
     "sheets": [
       "faris-1.avif",
       "aleem-sec-1.avif",
@@ -43,194 +43,241 @@
     ]
   },
   "cg-server-night": {
-    "old": "cg/cg-server-night.webp",
+    "old": "public/assets/art/cg/cg-server-night.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-home-1.avif"
     ]
   },
   "cg-hana-breakup": {
-    "old": "cg/cg-hana-breakup.webp",
+    "old": "public/assets/art/cg/cg-hana-breakup.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-sec-1.avif",
       "hana-1.avif"
     ]
   },
   "cg-hana-breakup-portrait": {
-    "old": "portrait/cg-hana-breakup.webp",
+    "old": "public/assets/art/portrait/cg-hana-breakup.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-sec-1.avif",
       "hana-1.avif"
     ]
   },
   "cg-o-level-exam": {
-    "old": "cg/cg-o-level-exam.webp",
+    "old": "public/assets/art/cg/cg-o-level-exam.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-sec-1.avif"
     ]
   },
   "cg-results": {
-    "old": "cg/cg-results.webp",
+    "old": "public/assets/art/cg/cg-results.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-sec-1.avif"
     ]
   },
   "cg-syafiqa-sighting": {
-    "old": "cg/cg-syafiqa-sighting.webp",
+    "old": "public/assets/art/cg/cg-syafiqa-sighting.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-jc-1.avif",
       "syafiqa-1.avif"
     ]
   },
   "cg-syafiqa-sighting-portrait": {
-    "old": "portrait/cg-syafiqa-sighting.webp",
+    "old": "public/assets/art/portrait/cg-syafiqa-sighting.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-jc-1.avif",
       "syafiqa-1.avif"
     ]
   },
   "cg-shared-earpiece": {
-    "old": "cg/cg-shared-earpiece.webp",
+    "old": "public/assets/art/cg/cg-shared-earpiece.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-jc-1.avif",
       "syafiqa-1.avif"
     ]
   },
   "cg-zoo-distance": {
-    "old": "cg/cg-zoo-distance.webp",
+    "old": "public/assets/art/cg/cg-zoo-distance.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-casual-1.avif",
       "mei-lin-casual-1.avif"
     ]
   },
   "cg-zoo-distance-portrait": {
-    "old": "portrait/cg-zoo-distance.webp",
+    "old": "public/assets/art/portrait/cg-zoo-distance.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-casual-1.avif",
       "mei-lin-casual-1.avif"
     ]
   },
   "cg-raya-first-sight": {
-    "old": "cg/cg-raya-first-sight.webp",
+    "old": "public/assets/art/cg/cg-raya-first-sight.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-raya-1.avif",
       "nadiah-1.avif"
     ]
   },
   "cg-raya-first-sight-portrait": {
-    "old": "portrait/cg-raya-first-sight.webp",
+    "old": "public/assets/art/portrait/cg-raya-first-sight.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-raya-1.avif",
       "nadiah-1.avif"
     ]
   },
   "cg-relationship-montage": {
-    "old": "cg/cg-relationship-montage.webp",
+    "old": "public/assets/art/cg/cg-relationship-montage.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-ns-1.avif",
       "nadiah-1.avif"
     ]
   },
   "cg-relationship-montage-portrait": {
-    "old": "portrait/cg-relationship-montage.webp",
+    "old": "public/assets/art/portrait/cg-relationship-montage.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-ns-1.avif",
       "nadiah-1.avif"
     ]
   },
   "cg-close-friends-reveal": {
-    "old": "cg/cg-close-friends-reveal.webp",
+    "old": "public/assets/art/cg/cg-close-friends-reveal.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-ns-1.avif"
     ]
   },
   "cg-close-friends-reveal-portrait": {
-    "old": "portrait/cg-close-friends-reveal.webp",
+    "old": "public/assets/art/portrait/cg-close-friends-reveal.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-ns-1.avif"
     ]
   },
   "cg-uss-confession": {
-    "old": "cg/cg-uss-confession.webp",
+    "old": "public/assets/art/cg/cg-uss-confession.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-uni-1.avif",
       "jia-wen-1.avif"
     ]
   },
   "cg-jia-wen-boyfriend": {
-    "old": "cg/cg-jia-wen-boyfriend.webp",
+    "old": "public/assets/art/cg/cg-jia-wen-boyfriend.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-uni-1.avif",
       "jia-wen-1.avif"
     ]
   },
   "cg-jia-wen-boyfriend-portrait": {
-    "old": "portrait/cg-jia-wen-boyfriend.webp",
+    "old": "public/assets/art/portrait/cg-jia-wen-boyfriend.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-uni-1.avif",
       "jia-wen-1.avif"
     ]
   },
   "cg-umrah-jabal-nur": {
-    "old": "cg/cg-umrah-jabal-nur.webp",
+    "old": "public/assets/art/cg/cg-umrah-jabal-nur.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-umrah-1.avif",
       "nadiah-umrah-1.avif"
     ]
   },
   "cg-umrah-jabal-rahmah": {
-    "old": "cg/cg-umrah-jabal-rahmah.webp",
+    "old": "public/assets/art/cg/cg-umrah-jabal-rahmah.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-umrah-1.avif",
       "nadiah-umrah-1.avif"
     ]
   },
   "cg-nabawi-release": {
-    "old": "cg/cg-nabawi-release.webp",
+    "old": "public/assets/art/cg/cg-nabawi-release.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-umrah-1.avif"
     ]
   },
   "cg-parents-meeting": {
-    "old": "cg/cg-parents-meeting.webp",
+    "old": "public/assets/art/cg/cg-parents-meeting.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-work-1.avif",
       "nurulain-1.avif"
     ]
   },
   "cg-parents-meeting-portrait": {
-    "old": "portrait/cg-parents-meeting.webp",
+    "old": "public/assets/art/portrait/cg-parents-meeting.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-work-1.avif",
       "nurulain-1.avif"
     ]
   },
   "cg-kallang-confession": {
-    "old": "cg/cg-kallang-confession.webp",
+    "old": "public/assets/art/cg/cg-kallang-confession.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-umrah-1.avif",
       "nurulain-1.avif"
     ]
   },
   "cg-kallang-confession-portrait": {
-    "old": "portrait/cg-kallang-confession.webp",
+    "old": "public/assets/art/portrait/cg-kallang-confession.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-umrah-1.avif",
       "nurulain-1.avif"
     ]
   },
   "cg-wedding-planning": {
-    "old": "cg/cg-wedding-planning.webp",
+    "old": "public/assets/art/cg/cg-wedding-planning.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-umrah-1.avif",
       "nurulain-1.avif"
     ]
   },
   "cg-wedding-planning-portrait": {
-    "old": "portrait/cg-wedding-planning.webp",
+    "old": "public/assets/art/portrait/cg-wedding-planning.webp (as it was in git at 7380f8a)",
     "sheets": [
       "aleem-umrah-1.avif",
       "nurulain-1.avif"
     ]
+  },
+  "cg-server-night-portrait": {
+    "old": "art/portraits/scenes/cg-server-night.avif",
+    "sheets": [
+      "aleem-home-1.avif"
+    ]
+  },
+  "cg-shared-earpiece-portrait": {
+    "old": "art/portraits/scenes/cg-shared-earpiece.avif",
+    "sheets": [
+      "aleem-jc-1.avif",
+      "syafiqa-1.avif"
+    ]
+  },
+  "cg-umrah-jabal-nur-portrait": {
+    "old": "art/portraits/scenes/cg-umrah-jabal-nur.avif",
+    "sheets": [
+      "aleem-umrah-1.avif",
+      "nadiah-umrah-1.avif"
+    ]
+  },
+  "cg-umrah-jabal-rahmah-portrait": {
+    "old": "art/portraits/scenes/cg-umrah-jabal-rahmah.avif",
+    "sheets": [
+      "aleem-umrah-1.avif",
+      "nadiah-umrah-1.avif"
+    ]
+  },
+  "bg-dawn-window-portrait": {
+    "old": "public/assets/art/backgrounds/bg-dawn-window.webp",
+    "sheets": []
+  },
+  "bg-bus-stop-portrait": {
+    "old": "public/assets/art/backgrounds/bg-bus-stop.webp",
+    "sheets": []
+  },
+  "bg-alya-bedroom-2010-portrait": {
+    "old": "public/assets/art/backgrounds/bg-alya-bedroom-2010.webp",
+    "sheets": []
+  },
+  "bg-uni-dorm-portrait": {
+    "old": "public/assets/art/backgrounds/bg-uni-dorm.webp",
+    "sheets": []
+  },
+  "bg-office-pantry-portrait": {
+    "old": "public/assets/art/backgrounds/bg-office-pantry.webp",
+    "sheets": []
   },
   "title-landscape": {
     "old": null,

@@ -217,7 +217,7 @@ FAMILIES: dict[str, dict] = {
         "height": 860, "key": "magenta",
         "who": "Mei Lin, a very short, cute Chinese Singaporean young woman of nineteen with fair skin, a small round face, a tiny nose and bright brown eyes. "
                "Dark-brown hair in two low, loose bunches over her shoulders with a straight blunt fringe. Big ROUND glasses with thick tortoiseshell frames.",
-        "wears": "a pale-lemon short-sleeved blouse, dark-navy jeans and a small canvas daypack.",
+        "wears": "a roomy pale-lemon short-sleeved blouse worn untucked over the hips, loose, wide, straight-legged dark-navy trousers with no curves showing, and a small canvas daypack.",
         "poses": {
             "neutral": "hands on the daypack straps, calm", "smile": "a relaxed, sweet smile", "animated": "talking happily, both hands drawing something in the air",
             "guarded": "one arm across herself holding her elbow, a careful, polite look",
