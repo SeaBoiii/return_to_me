@@ -302,18 +302,18 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/cg/cg-graduation-promise.webp",
-    "sha256": "ce60c7b1d618df6a4a38f6a6c62cf01c6eeaf1ca69bae4ddec2986784dd927de",
-    "bytes": 241628
+    "sha256": "fa0176adcf7ea2337393306a472b0d6db751493f6512134fc34c736046afb8b9",
+    "bytes": 300380
   },
   {
     "url": "assets/art/cg/cg-hana-breakup.webp",
-    "sha256": "046726666a03ca982e73e7fe15a6fff9320397d24c91988faa00b70347bcecc2",
-    "bytes": 109864
+    "sha256": "aac5671fe456796c83d0f39089b300f97c6d89f66a3ef62defa6fa5db50df5fa",
+    "bytes": 139708
   },
   {
     "url": "assets/art/cg/cg-jia-wen-boyfriend.webp",
-    "sha256": "f4b89defd40f7c08602e6b5cb33a90c91ce2e308286cbc1ed923f28a406becc3",
-    "bytes": 172326
+    "sha256": "1105f3ae467077f0bdd6a6b75e38c0c3b8267292faad7cd0fdad6f80c919e92c",
+    "bytes": 223388
   },
   {
     "url": "assets/art/cg/cg-kallang-confession.webp",
@@ -322,8 +322,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/cg/cg-nabawi-release.webp",
-    "sha256": "b93abe31a86c3bf440ed1be2f3dd1e6e4c0f6ee536fd92b678d25412af094159",
-    "bytes": 189952
+    "sha256": "5178f27f532372295a03c8a518bd49f1bf23446144d759f856f1bf9ac06b2aac",
+    "bytes": 223652
   },
   {
     "url": "assets/art/cg/cg-o-level-exam.webp",
@@ -337,8 +337,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/cg/cg-raya-first-sight.webp",
-    "sha256": "680848cd4d91a9f1f88d07309f487e9474b28896869200a17f54d415536b9062",
-    "bytes": 177844
+    "sha256": "343abedb823f54eeb19659e29577057420408ba85d4268b06f30a7b22850cf74",
+    "bytes": 229116
   },
   {
     "url": "assets/art/cg/cg-relationship-montage.webp",
@@ -362,8 +362,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/cg/cg-syafiqa-sighting.webp",
-    "sha256": "5c63d2d2c337cb86db122132e3dcab09d1ea26f445f36e8b9858e360c5850279",
-    "bytes": 185526
+    "sha256": "622d09c711d019800d6631fb6836b593dce8e3899b8d91caf304c1a87de817b5",
+    "bytes": 253920
   },
   {
     "url": "assets/art/cg/cg-umrah-jabal-nur.webp",
@@ -372,28 +372,28 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/cg/cg-umrah-jabal-rahmah.webp",
-    "sha256": "62e9cecdbeb2693212855b2eb25bbea12ec427e9f19cf4c4d1a27891dd91757d",
-    "bytes": 233614
+    "sha256": "0855c334a66c658c7fa9d2523173757c04a5afbf9edb9564108a1a0277bd9475",
+    "bytes": 229754
   },
   {
     "url": "assets/art/cg/cg-uss-confession.webp",
-    "sha256": "bc21fcf27850e33ed06fd7a069803e51e2b06990b16f1d4a1887694d3c124634",
-    "bytes": 230438
+    "sha256": "7bf7401889d5dd98e299171ae2aada9360545c68c65afab9b09162ca01350002",
+    "bytes": 270838
   },
   {
     "url": "assets/art/cg/cg-wedding-planning.webp",
-    "sha256": "3f4d74f04356c111cd33c2bd27c8d127bce2b792057ef730764d8ea7ff4b494b",
-    "bytes": 153380
+    "sha256": "7219020432639b25770de9b0ac0c151a9debb0fa9eab3b6957e3a1d125b56cd3",
+    "bytes": 181292
   },
   {
     "url": "assets/art/cg/cg-wrong-message.webp",
-    "sha256": "cdcd7a1aee24c2117c6ef46de74771da192eccc94c5c47922a99f913f8b19daa",
-    "bytes": 70172
+    "sha256": "f35e28fce58c0ecc026f7d464752b8ca2ef26c0c69142c31b0739fb94eadbaad",
+    "bytes": 106050
   },
   {
     "url": "assets/art/cg/cg-zoo-distance.webp",
-    "sha256": "140a85d6e93c14770b14c670101d3c55ab54f1331115286ffb763bdd9055ed81",
-    "bytes": 207010
+    "sha256": "a7f45ce3e277a6fc7f2b73b1abc1d68af04d666720644f80ea501abda2c6fbf1",
+    "bytes": 279498
   },
   {
     "url": "assets/art/characters/aleem-casual/frustrated.webp",
@@ -492,67 +492,67 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/characters/aleem-ns/neutral.webp",
-    "sha256": "215ab5b3e7824216e379cfa58c696f0358c4a93070fecdc6f42532255cdea167",
-    "bytes": 65734
+    "sha256": "e8a60df1a1b55146b83d184098b81661e5a7535449b5ba9ce4e4595ac7388906",
+    "bytes": 65612
   },
   {
     "url": "assets/art/characters/aleem-ns/numb.webp",
-    "sha256": "5b05964ffdb9bf48f435152ce7403cc59d01a317eaea7525541ae04b18652bad",
-    "bytes": 66132
+    "sha256": "6125054a44dd00a1303e303c3669aec5037ca249c93c26958f40ddf072cdcae3",
+    "bytes": 66122
   },
   {
     "url": "assets/art/characters/aleem-ns/proud.webp",
-    "sha256": "624db243f8eef68f717b952c9fa441da7ba63b3e0865d944cfc1411cc7eb57f8",
-    "bytes": 66508
+    "sha256": "06a045d8d35eb3425d539fecb677bbb87ac5e377a0da5c29d3b67d3f9335e463",
+    "bytes": 66540
   },
   {
     "url": "assets/art/characters/aleem-ns/stunned.webp",
-    "sha256": "16b5ed267ff23566abd04fe1d6a59c173a5f7c834602f06506e9156a5ffb2bfb",
-    "bytes": 65728
+    "sha256": "e77b9ae89bcac014b3e81f31938a617589ce25a8d09c5dd168bee9751a1587b3",
+    "bytes": 65846
   },
   {
     "url": "assets/art/characters/aleem-ns/warm.webp",
-    "sha256": "386df26fa6a4ee89d14b16f7185e5d0e995ae886946e222fcf4d1a83b45dd65f",
-    "bytes": 66362
+    "sha256": "0aabb2c0cc886928273ff14df06b3d8ee8a83f74146ef1a45a4b9319f5b6be6c",
+    "bytes": 66326
   },
   {
     "url": "assets/art/characters/aleem-p6/cheerful.webp",
-    "sha256": "d53ce33e20e30c954debd7f381dd1b944c1b34b0e0e2a9b783ca60e62c771560",
-    "bytes": 60012
+    "sha256": "75755e841c9419ba2a802d90668fc27b7334a43eee71529dfcbd9d8852f82a39",
+    "bytes": 60314
   },
   {
     "url": "assets/art/characters/aleem-p6/nervous.webp",
-    "sha256": "a064d6d8f303b9102fb7d4459b5f08f21a96d1efaf4e1554a21fcc96e243eb49",
-    "bytes": 55454
+    "sha256": "76d17663433dfc53ae31888425089b7f781b52ba610c1b462d4ff0d655b3ec0e",
+    "bytes": 56172
   },
   {
     "url": "assets/art/characters/aleem-p6/neutral.webp",
-    "sha256": "cff9703345704cecec23dea061107ac2c443772a1196e82c0881a6d86cdb17c3",
-    "bytes": 58166
+    "sha256": "f4de9232fd228ad228543ce3206a320bddac1ece9e868f2ae2616239fb891ccb",
+    "bytes": 59032
   },
   {
     "url": "assets/art/characters/aleem-p6/reflective.webp",
-    "sha256": "01789e5731d44524969abd2a71dbf38354f1ddfaf6a053c81913caa1c7d22085",
-    "bytes": 57464
+    "sha256": "6b9e253c081fc2d9e89fc4966b8b02139cc9e0492ba527fc432e11dc3072ae42",
+    "bytes": 57644
   },
   {
     "url": "assets/art/characters/aleem-p6/smile.webp",
-    "sha256": "38f1f6cd5976f4d6e4ddd64e825f66ed28d42a27b90652eca8fee92ceb9a9417",
-    "bytes": 57666
+    "sha256": "abc650468759488c7680565af53cb142ef41dd14e42764dd4bcd656d2b257cb0",
+    "bytes": 58544
   },
   {
     "url": "assets/art/characters/aleem-p6/surprised.webp",
-    "sha256": "aad746805556c77ff66b08fa43871c1e9638180f2fb969d2b68115f131196bb9",
-    "bytes": 60548
+    "sha256": "3bad04aea5c0884cf43f8432db738bb6996408ed59419d002eb92e543b71851d",
+    "bytes": 61454
   },
   {
     "url": "assets/art/characters/aleem-raya/awed.webp",
-    "sha256": "911d4ceb264c27471f807ffd0e1ae466f9c184c08a2e7e817f57d079ae492104",
-    "bytes": 91794
+    "sha256": "731d92ad35675882612bb92664858637377d3b08f3d20e070b126d784301b2b7",
+    "bytes": 91782
   },
   {
     "url": "assets/art/characters/aleem-raya/shy-smile.webp",
-    "sha256": "b5ac1b3c5e802fc09b5f4b05562a133708b816d49470d07b4daf642cbc2c2b76",
+    "sha256": "b00c78be4e520d9755802d6f675e6ca5b603fcfacb5561ff9a2ad5f64ca9ac0b",
     "bytes": 74652
   },
   {
@@ -617,13 +617,13 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/characters/aleem-umrah/neutral.webp",
-    "sha256": "65f8434b4fc4d2f4b21d1bd51d5c991ae03921ea4b3e7c31875dcf0f15d560f5",
-    "bytes": 77340
+    "sha256": "3904f209971c6ff3538f3b6b4ba102a942c9cdf5edf9800bb4970fbd6aa11cef",
+    "bytes": 77318
   },
   {
     "url": "assets/art/characters/aleem-umrah/reflective.webp",
-    "sha256": "ee712f532c831d02ceaeeff1166c22e7f0617639f6f3f16fc5ef05d71e4adc6e",
-    "bytes": 71592
+    "sha256": "8ddc808595be384a5aa8cfc5d35bd409dcf8f00c95186b96bf76f2a8837eaad7",
+    "bytes": 71540
   },
   {
     "url": "assets/art/characters/aleem-umrah/relieved.webp",
@@ -632,18 +632,18 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/characters/aleem-umrah/resolved.webp",
-    "sha256": "68a2c630c331567b437705bb6984828c4d96ca691a7a0b3a799995ea31318d47",
-    "bytes": 75148
+    "sha256": "fcda890f55b8d284fa6b50063fe64ef3132532178899e546ac1c4f007a5453f3",
+    "bytes": 75106
   },
   {
     "url": "assets/art/characters/aleem-umrah/surprised.webp",
-    "sha256": "470b34aa6e473c2c0c7eefb7e88bb820cf94ba1444862c2cb142f2e0a1c534e3",
-    "bytes": 80552
+    "sha256": "7406e9770ec1d3a8f2c8e6986d910bbac7ba7d1d29f5550aff77cd637bccbfee",
+    "bytes": 80538
   },
   {
     "url": "assets/art/characters/aleem-umrah/warm.webp",
-    "sha256": "41deaaa0877d5d4d3eb1e1a304f86b4441bbe446e0083282806c556a1698aa9c",
-    "bytes": 76762
+    "sha256": "bd08f7d7b11730be84f0d4a0550a40c06b691d0088337a2dc6cdf2c54041a904",
+    "bytes": 76720
   },
   {
     "url": "assets/art/characters/aleem-uni-arrival/breathless.webp",
@@ -682,8 +682,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/characters/aleem-uni/jealous.webp",
-    "sha256": "40359d2b7aa23a98aea8ac22855ff285c5410daaed6f519ff33a3304dd91d747",
-    "bytes": 70732
+    "sha256": "1b37a743066d0e11166b34ef1f786ed89cdd5e3cd0ff1409396d668590ba762c",
+    "bytes": 70666
   },
   {
     "url": "assets/art/characters/aleem-uni/nervous.webp",
@@ -692,23 +692,23 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/characters/aleem-uni/neutral.webp",
-    "sha256": "8d05f0d39a1b60d6fac9610ec275f5b06734446a0e99877f90569b864a9a0760",
-    "bytes": 72618
+    "sha256": "e7e86f110ad0e80412e8b43dcb4382feaa86246b243b6ae89a3b0fe13075a250",
+    "bytes": 72640
   },
   {
     "url": "assets/art/characters/aleem-uni/smile.webp",
-    "sha256": "2374f8f0912a9c328ca29d82f7ea30028972084d5b66aa7e3488789b31a79fd9",
-    "bytes": 72152
+    "sha256": "0a881872a5b674c408781ab67cd47f2e996542ae5459cb1441756adbf63f3c64",
+    "bytes": 72108
   },
   {
     "url": "assets/art/characters/aleem-work/drained.webp",
-    "sha256": "0f9b65108d3423f4622c7e2ca3be92de730ca20371b548235a70682768bdf5e9",
-    "bytes": 73420
+    "sha256": "b5741b9129613ebaa9deba5d82c98b3c727e5c0e85b0de12b6f3cd30e25285a8",
+    "bytes": 73416
   },
   {
     "url": "assets/art/characters/aleem-work/hurt.webp",
-    "sha256": "e5baed827f9085a138bd7aee63392849e93e6f9dcc6029c7f3eb11ec170f0dc4",
-    "bytes": 76948
+    "sha256": "1a3809c77dae017d511ee4068df6d1a6f2800b96227dc5468a0820732b4a7807",
+    "bytes": 77042
   },
   {
     "url": "assets/art/characters/aleem-work/nervous.webp",
@@ -717,38 +717,38 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/characters/aleem-work/neutral.webp",
-    "sha256": "388b66efc7da7ec807bbc8118fd3b43543250faac421e73d59dbdc0ee70f43df",
-    "bytes": 76124
+    "sha256": "9e4fa372aaaa16626add34bc3f19af351cf8d9a7d67793b4aa032eee21549729",
+    "bytes": 76174
   },
   {
     "url": "assets/art/characters/aleem-work/smile.webp",
-    "sha256": "b654428aa2104f876f652de1fb158739f35f7f0e2f612812aa861805cff5d3ee",
+    "sha256": "dd5d9d7e35d522c1416909bad95b9cad64e9dddcab5c9c39fca1c3c8c71a7acb",
     "bytes": 75620
   },
   {
     "url": "assets/art/characters/aleem-young-home/hurt.webp",
-    "sha256": "5c41269c54affdbf8984a605a0b71c8301361f62af83cf8247ea73b72d823720",
-    "bytes": 54048
+    "sha256": "5e827f6d28a413ce70cc7a56c7f8e286cdb9fbfb3401c9f42578d9167c782997",
+    "bytes": 54096
   },
   {
     "url": "assets/art/characters/aleem-young-home/neutral.webp",
-    "sha256": "be3786df17b635cf81225b0e8eed6e78c0cbeb1f8342c69b692124258897c20a",
-    "bytes": 56406
+    "sha256": "c94eef82321629cb2e3988b0515cf6b9ce8212e3cbef8d8f0822f7b6059f692f",
+    "bytes": 56382
   },
   {
     "url": "assets/art/characters/aleem-young-home/smile.webp",
-    "sha256": "976c7506c57bafd429f1f69aaf8719d9bc3734371963e9aeb185f69ee0a31d51",
-    "bytes": 58944
+    "sha256": "50f1b75f17857d613f8a0f8ba2c281c7c924e588753285280c4947b407ec19c3",
+    "bytes": 58896
   },
   {
     "url": "assets/art/characters/aleem-young-home/startled.webp",
-    "sha256": "a97338558e6282f4172a1f56581546e1ac27834623f209a375023237c542acb0",
-    "bytes": 59400
+    "sha256": "e6403deaadd77011fad22b24f6a003638e2cc8085ad114ddd6d07f14d70eb66d",
+    "bytes": 59414
   },
   {
     "url": "assets/art/characters/aleem-young-home/waiting.webp",
-    "sha256": "81d86091389b6ce399fbcc0f4088c8e2632f1fe5ebbd0ca49dd7f7358aeda7ff",
-    "bytes": 61016
+    "sha256": "8120d4c662bb674da080c16c8aeb9f954c24de2657b747603158b201de7d5eda",
+    "bytes": 61006
   },
   {
     "url": "assets/art/characters/alya-young-home/apologetic.webp",
@@ -767,73 +767,73 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/characters/alya/hopeful.webp",
-    "sha256": "3d619af6b5d8b594d0732fc386f98822bfcd743d9d19f0a98b1219cd12806a58",
-    "bytes": 49552
+    "sha256": "25d36353cf21a64c41600de213415bf516c6a3f10095a1e680cae0de16ced7b8",
+    "bytes": 49692
   },
   {
     "url": "assets/art/characters/alya/neutral.webp",
-    "sha256": "163e470be757879c9dec73454108715f3455e66036fed65f4e57b310573934e3",
-    "bytes": 49790
+    "sha256": "27041147dd5f363ff96abb83bb7cb3205b3851fec5fa071cf0184cb6b5353104",
+    "bytes": 50044
   },
   {
     "url": "assets/art/characters/alya/playful.webp",
-    "sha256": "d935708fa9830545b23a4fd86df95559b954994a182da5caf1a4d847efd45d13",
-    "bytes": 53136
+    "sha256": "0261222619b0756b37c675d4175aa7f41e74a9140b4ad17d86b0c6dc53dc6e68",
+    "bytes": 53504
   },
   {
     "url": "assets/art/characters/alya/shy.webp",
-    "sha256": "6a4d57d6eb36efb3e1a881ba314ab9a5ff439198696e0db383d713018cf468a7",
-    "bytes": 50930
+    "sha256": "e54ff915a40a9daa68360ef423ddcf71a61fc3b3fbf9a7353666d96edd0e7ee5",
+    "bytes": 51468
   },
   {
     "url": "assets/art/characters/alya/smile.webp",
-    "sha256": "322da1fe5286d5f0124f050d457f0ac58170c400d0dc251af23855cfc525e6d5",
-    "bytes": 49934
+    "sha256": "853fcda542e58d3c321e6cbed5f5aa87beb25895357b1e854938449c09aebde7",
+    "bytes": 50066
   },
   {
     "url": "assets/art/characters/claire/amused.webp",
-    "sha256": "b503f38001bed4e637caef1d64c8492d4e9945923ad3ddcea1d31ca94e20234c",
-    "bytes": 75796
+    "sha256": "da89b51db92f66c1212a2ee2941a61ee3b5c4f42e84fff59a0910623e5df7061",
+    "bytes": 77110
   },
   {
     "url": "assets/art/characters/claire/firm.webp",
-    "sha256": "b791121c48e2ac7ce23cd7a4e81441291dff7db3f39e7dec9f882a59110ed75c",
-    "bytes": 72452
+    "sha256": "ecd45524b9dc60e936a765281fdbdf91c73b8c668858e99b1e695d3f05735801",
+    "bytes": 73716
   },
   {
     "url": "assets/art/characters/claire/neutral.webp",
-    "sha256": "dae1495540652e7677363bab053b825e9b9322f776550994390e63acadb94111",
-    "bytes": 72058
+    "sha256": "d1767bf35f63589d15b03b4d7a563941583704267b5e7c839a7e24e805b1c4fa",
+    "bytes": 73256
   },
   {
     "url": "assets/art/characters/claire/reflective.webp",
-    "sha256": "9325109875a282fcbc26a50be97383bd39b6ef53b83795adea272b9a3fdd3088",
-    "bytes": 75090
+    "sha256": "edf475a9c534d63b4bf1ea343f1c4313aae77e178814a552e5472f8b32a6e118",
+    "bytes": 76100
   },
   {
     "url": "assets/art/characters/claire/smile.webp",
-    "sha256": "9850466ae5f7f79cf6bf10330d095aa52151f25248608b154d6832c0320b2359",
-    "bytes": 77818
+    "sha256": "d4f674c05a4d7ce241b043cbf23160c94cabde5a5f73255103990d7399670759",
+    "bytes": 79564
   },
   {
     "url": "assets/art/characters/faris/confident.webp",
-    "sha256": "a7c37df9f847dd6bfb23b730e7e98d5c364e3a3ea47bdf9f606fda90c6b09f6b",
-    "bytes": 74828
+    "sha256": "e5f10219460d2a499dced50ad7e1e784ab0c8db6cc8fb12e5e517805925b465e",
+    "bytes": 74964
   },
   {
     "url": "assets/art/characters/faris/encouraging.webp",
-    "sha256": "630995df13d4f1e9f259348c1c0c534586f4ef371f3086aa2fe40092a15e4dfb",
-    "bytes": 76980
+    "sha256": "f64a37698cf40951ba7eceac1c93eaa2124885ea103e5e3ac590d12c5864edd8",
+    "bytes": 77032
   },
   {
     "url": "assets/art/characters/faris/neutral.webp",
-    "sha256": "61e59af360c04644835998e55186532e76a5aafc8d2f0f93870f3510361dd887",
-    "bytes": 79258
+    "sha256": "088478ec6e756e42b2c387ccb481285debacc4fe1a4970c035e25e564255bf23",
+    "bytes": 79288
   },
   {
     "url": "assets/art/characters/faris/teasing.webp",
-    "sha256": "3cfc7c9ffac9626f2ff79e4ec7bc1ad8d63f9d21633ec8ecaf70ada9c2473ce7",
-    "bytes": 84818
+    "sha256": "969ad63a2c955f988ada2ee75cdff4fc56b23c8271877d6a20899ec7a309cb6a",
+    "bytes": 85024
   },
   {
     "url": "assets/art/characters/hana/apologetic.webp",
@@ -882,73 +882,73 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/characters/imran/encouraging.webp",
-    "sha256": "81367594011eaeb9bc7004daadfc14672b693f32a401885c2ce239a47e0bf089",
-    "bytes": 104814
+    "sha256": "41bcf643344d1e122a23ac18d4479e466b5c939d813465ddd6f98a34a9e52a79",
+    "bytes": 104816
   },
   {
     "url": "assets/art/characters/imran/neutral.webp",
-    "sha256": "e3b1945e5cf19db76584c6a79768f6313a7efe27d10fe705caceeb0d60c343eb",
-    "bytes": 102218
+    "sha256": "af1e1cad161dfe09933c2c7b9f5d057def4af54eeec80b8d7e1903d11cbb653f",
+    "bytes": 102214
   },
   {
     "url": "assets/art/characters/jia-wen/amused.webp",
-    "sha256": "443d7b44e40794cead5cd3059e3a27732cd07850d79e968c39a4c6fe9b244f7a",
-    "bytes": 66296
+    "sha256": "464590fa9a4eaf41291df99b53f300fd1ed929d09f501cc49d991de8f4dd20cb",
+    "bytes": 66298
   },
   {
     "url": "assets/art/characters/jia-wen/concerned.webp",
-    "sha256": "128be8d6c88b851640adf08fe8285c218925b3772da9c3920d5b34879904a55c",
-    "bytes": 76396
+    "sha256": "f505d208ad30d47845e8ce483effe5031a0f5d3add232b16a21ef528d88132c2",
+    "bytes": 76442
   },
   {
     "url": "assets/art/characters/jia-wen/neutral.webp",
-    "sha256": "6ca49f6804c86ac294fcdb486a5c13df47655c8bdf2f227fa18f4338bdb80b56",
-    "bytes": 69066
+    "sha256": "b6a2e02ada43de7d3d35cacd2e9009458b5c57157adf62425b3970c3b34840a6",
+    "bytes": 69128
   },
   {
     "url": "assets/art/characters/jia-wen/smile.webp",
-    "sha256": "2a7f27c08a12324b23efc30d12fe35097fb222dd19f4361fb909c30b6082a24a",
-    "bytes": 71624
+    "sha256": "d730826b941cdf7b5fd1b105ec611e89afef8c03b82d2ae1a78277b7397b03c1",
+    "bytes": 71646
   },
   {
     "url": "assets/art/characters/jia-wen/surprised.webp",
-    "sha256": "f278e5e7a60aa7606203abe0480bbe5e8c185bdb846f5d052b54a779699236fd",
-    "bytes": 78186
+    "sha256": "4e75bc28ba7e2d3a126000e95490c5894b724e63d481c60ceb5b2f32d6a5f4cb",
+    "bytes": 78226
   },
   {
     "url": "assets/art/characters/mariam/encouraging.webp",
-    "sha256": "9040931f95cdfd5bb8a71851d4613971d86b234140261eb97540e68f36508b81",
-    "bytes": 65396
+    "sha256": "17c292cd77866c652a9c7d0eb503b1dcde0745e2993e0246495161c03d0714be",
+    "bytes": 65338
   },
   {
     "url": "assets/art/characters/mariam/neutral.webp",
-    "sha256": "a337570fdf4b37aa76067a77da618cd0e10f10d1a7f80483b11463c7a11eaf05",
-    "bytes": 61790
+    "sha256": "3606d67ecf16ec9161679ba931bea08867f792e2517b21da51268f4ae2b2c421",
+    "bytes": 61742
   },
   {
     "url": "assets/art/characters/mariam/warm.webp",
-    "sha256": "370e19a636aa18c5524c46d455f943e4ec24245bf3618446b8e8f686e778e6ef",
-    "bytes": 61698
+    "sha256": "caf6e97973d9fa1db05f5793a65ce3506ae506eb240d383da9522f2d6b254789",
+    "bytes": 61674
   },
   {
     "url": "assets/art/characters/mei-lin-casual/animated.webp",
-    "sha256": "60855f6a7e25dc0286187da50ec14ad8d174f4bef271f8ce3e863200dba1c1b7",
-    "bytes": 53598
+    "sha256": "e264af6af909cf9c1e71f476a3813b2bb050d74630fec0961a610cb5d11a1b6b",
+    "bytes": 67154
   },
   {
     "url": "assets/art/characters/mei-lin-casual/guarded.webp",
-    "sha256": "ba3b701ac2871794d16ce3351852c23dcc0c39935f393dde914f2cc0506e3efd",
-    "bytes": 47892
+    "sha256": "b8bdd6282f91f0c4af54c4898bead32975246e3cad0da02daf0662530d9cee2c",
+    "bytes": 64732
   },
   {
     "url": "assets/art/characters/mei-lin-casual/neutral.webp",
-    "sha256": "b81a7872be5e7da98581086325f01e1b6044f62314a2a2ec11cd2aeb51fbc887",
-    "bytes": 46826
+    "sha256": "6ee1737bc2edbdd5b01fc6b47f4fbb7f5e18609ae99044d9d1413b2d7f64bb50",
+    "bytes": 64282
   },
   {
     "url": "assets/art/characters/mei-lin-casual/smile.webp",
-    "sha256": "055736e54d44ac970d65a5040acb7d6e40c02329fdaca7b36bf7186671f61579",
-    "bytes": 59878
+    "sha256": "403e70d3e3220d58b93fba7cfdd40ffaaa90f8a5c5cd47c2358c38ed320003fd",
+    "bytes": 65980
   },
   {
     "url": "assets/art/characters/mei-lin-jc/amused.webp",
@@ -977,53 +977,53 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/characters/nadiah-umrah/amused.webp",
-    "sha256": "3fcd82e670c86d614607aa1e08777cf376bfe83d318e7cba36f52d6f59d1d9e2",
-    "bytes": 59004
+    "sha256": "9b86b33ae34f2805d183b5adb38891e5b00350a89cac063d7dcb8241f4c00e30",
+    "bytes": 59234
   },
   {
     "url": "assets/art/characters/nadiah-umrah/hesitant.webp",
-    "sha256": "5ec44f7f5a4748ab0cc453935f28f3cdc88b82bc08583ae38bbb54747c056631",
-    "bytes": 59776
+    "sha256": "f96b35a4045eb725389d270766292631cd5868a30d2402345662d70c92917858",
+    "bytes": 60234
   },
   {
     "url": "assets/art/characters/nadiah-umrah/neutral.webp",
-    "sha256": "0ea9ac5bb12e1583249a710325ccd57e99128f091d80ebb35596e0f0fbabe13b",
-    "bytes": 57458
+    "sha256": "34fd0bfe2d28402ec6845658d2905bd08a79a79860cdd021fef4958e70ff713f",
+    "bytes": 57866
   },
   {
     "url": "assets/art/characters/nadiah-umrah/warm.webp",
-    "sha256": "ddb228944c28e6b7462a0e0552ee56b7150ca0ea697408a26f6e7dbd3756eed8",
-    "bytes": 54306
+    "sha256": "78aa14fd7574a2f76c18f80eba1fb90114ddc595c1f02c77b4cb4eb4ff8b3843",
+    "bytes": 54680
   },
   {
     "url": "assets/art/characters/nadiah-umrah/wistful.webp",
-    "sha256": "f1f42375e7cbf6a4743a89e3a721a93b0f6d184c9cfda9811c6b19bb22ce23eb",
-    "bytes": 52194
+    "sha256": "a8a24d0aa0acac8ec48bbbacb0d9739ea3f7ba32f7c92b33b0840bd141d0afa9",
+    "bytes": 52784
   },
   {
     "url": "assets/art/characters/nadiah/amused.webp",
-    "sha256": "2aac5e2ff54c87380e614b5384d2acd786c332e34adae6178feec10fb48cf32a",
-    "bytes": 85444
+    "sha256": "3c4c6a9bbfe48e135c2357685cff43c369da252964581d3e9471c743ce60aec7",
+    "bytes": 85554
   },
   {
     "url": "assets/art/characters/nadiah/guarded.webp",
-    "sha256": "8e60926bb1c72fc8e8fda8528495cbbf87702987c1ef25c8217ea0abd3857da5",
-    "bytes": 83040
+    "sha256": "842853c18bed41f9d37190f2cadc3dc96e66b11797440bbcbd7b7fb9a9c708e6",
+    "bytes": 83182
   },
   {
     "url": "assets/art/characters/nadiah/neutral.webp",
-    "sha256": "ceea3f3a8234a7fec100a810cf6f589c3aedeeeea261a6380269e6187ca659fd",
-    "bytes": 85100
+    "sha256": "9bc6ada377eb41ec264c6a6e26e5bb7926d7446521a650f132b2b7ad98618e67",
+    "bytes": 85294
   },
   {
     "url": "assets/art/characters/nadiah/thoughtful.webp",
-    "sha256": "626d2b32b6479e411fede022719faf7c7044ca0e7ab9b38efac0af8eb4dfa4d4",
-    "bytes": 83698
+    "sha256": "289f53a4557d41df3b8a4ad88e341942580d37b596663e5957b45c74fe94b64a",
+    "bytes": 83974
   },
   {
     "url": "assets/art/characters/nadiah/warm.webp",
-    "sha256": "baa0e9d191107ccbd0b71307d72f01852745a06718b91328815bbc64cebb3a73",
-    "bytes": 84658
+    "sha256": "0a620d3841df62a1f17b33705e3ff6b15abcb93654b9bc45357a631000ae0071",
+    "bytes": 84846
   },
   {
     "url": "assets/art/characters/nurulain/amused.webp",
@@ -1092,13 +1092,13 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/characters/yusuf/neutral.webp",
-    "sha256": "ea1b50df1ce79d3808869d5d0d1418ab8580505a130ef0c8c693a67bac12d25f",
-    "bytes": 70532
+    "sha256": "54f0a68167fa76e81ed20b57729150de4c690e9216834ea3f1df99243c1f36a5",
+    "bytes": 71938
   },
   {
     "url": "assets/art/characters/yusuf/warm.webp",
-    "sha256": "c34663d7dd0c13b2fb74dc216a68310387c8ca568bb9a6e3eba6ac52e203d81d",
-    "bytes": 74472
+    "sha256": "51669e0c830e6d63d7cfa16cbc4624ded42bf35d54642430bb37599309b88ad6",
+    "bytes": 75498
   },
   {
     "url": "assets/art/portrait/cg-close-friends-reveal.webp",
@@ -1107,8 +1107,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/portrait/cg-faris-wingman.webp",
-    "sha256": "f8e8fe0a937c08f2ae958737a7ade454d6b692c6b1d4e7acb63e87affc20065e",
-    "bytes": 122040
+    "sha256": "288e6034b6de3c77ec8463e37dfd30d32ec111a44c49dcff9c0ad2241cb1e07a",
+    "bytes": 208148
   },
   {
     "url": "assets/art/portrait/cg-first-confession.webp",
@@ -1117,13 +1117,13 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/portrait/cg-hana-breakup.webp",
-    "sha256": "f7f025e3cb6caaada816b9b8080cd3483291073808a7fa22332e9eeb0af9116c",
-    "bytes": 117276
+    "sha256": "7fdeda159aedf11762f71c0b79dd53595971baa927e46c835543a832a36fe8d7",
+    "bytes": 135858
   },
   {
     "url": "assets/art/portrait/cg-jia-wen-boyfriend.webp",
-    "sha256": "447bbf6f5f923d34a1f72f24294e589193186a91592cb24c4ce5d07ac094f679",
-    "bytes": 154962
+    "sha256": "41039b42a0ee4af17bb3ff121c0b52daae9a6e94fb57bc39977e0eddfd0f7fb5",
+    "bytes": 163230
   },
   {
     "url": "assets/art/portrait/cg-kallang-confession.webp",
@@ -1137,8 +1137,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/portrait/cg-raya-first-sight.webp",
-    "sha256": "b25de8ee6e16f9da90f954bcc4f0360ab0e623be37092ea90df5cbbac16a59f1",
-    "bytes": 162714
+    "sha256": "7233ffff30b745521aa85b4962c15121d75912b25a91aa06e366c88b73d9740a",
+    "bytes": 186392
   },
   {
     "url": "assets/art/portrait/cg-relationship-montage.webp",
@@ -1147,8 +1147,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/portrait/cg-syafiqa-sighting.webp",
-    "sha256": "08406a47bbf68bb6e35c1a634196ab27a088bda3dd23f1ab5341f8c1e59cdd03",
-    "bytes": 162070
+    "sha256": "848e59278bad6d96e1d9c42f3c8f1312a49849e0607c409b6727011dcc47d78c",
+    "bytes": 188802
   },
   {
     "url": "assets/art/portrait/cg-wedding-planning.webp",
@@ -1157,8 +1157,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/portrait/cg-zoo-distance.webp",
-    "sha256": "4f782b7822bf82b5922d04f1873b605a739abaafdf34470ae450758417721e18",
-    "bytes": 249276
+    "sha256": "8ec98ad27267e1c4a9564ae5581e24427ef8f96c703f26d8d97bceee37097792",
+    "bytes": 268626
   }
 ] as const;
 
@@ -1211,8 +1211,8 @@ export const generatedArtPacks = [
       "assets/art/characters/alya/smile.webp",
       "assets/art/portrait/cg-first-confession.webp"
     ],
-    "expectedBytes": 2974198,
-    "revision": "712b5819a15143a043a9a37443427e2f61e156e808db9e270f32a4fcf27ecc3e"
+    "expectedBytes": 3074090,
+    "revision": "94779d126066b67d5741c1f52f04b228dbd15b6c4a62c6427ab8d1864174469e"
   },
   {
     "id": "art-chapter-2",
@@ -1268,8 +1268,8 @@ export const generatedArtPacks = [
       "assets/art/portrait/cg-faris-wingman.webp",
       "assets/art/portrait/cg-hana-breakup.webp"
     ],
-    "expectedBytes": 4480352,
-    "revision": "8daee84586a613010b8b74fe7131aea76ccca687ef2cfb937236c6cf21cf3bc8"
+    "expectedBytes": 4615310,
+    "revision": "3a7618b374bd739a845efb2d9b77b05ccbc2d1174371e30f5a7c9c2ab0ce421a"
   },
   {
     "id": "art-chapter-3",
@@ -1301,8 +1301,8 @@ export const generatedArtPacks = [
       "assets/art/characters/syafiqa/smile.webp",
       "assets/art/portrait/cg-syafiqa-sighting.webp"
     ],
-    "expectedBytes": 2806156,
-    "revision": "36674ed331be90eeffdfa76afca24fa8412e01d65037bd65d117d4a8a08056aa"
+    "expectedBytes": 2901282,
+    "revision": "f08204ee63618e15868e6e4731fca1a35dba58f5420f18ae726cf0935481478b"
   },
   {
     "id": "art-chapter-4",
@@ -1353,8 +1353,8 @@ export const generatedArtPacks = [
       "assets/art/characters/mei-lin-jc/disappointed.webp",
       "assets/art/portrait/cg-zoo-distance.webp"
     ],
-    "expectedBytes": 2144604,
-    "revision": "597080bd9a722e5206e4d1e637a7ac6f7e9303cb924c2e114d12af7618b207a0"
+    "expectedBytes": 2290396,
+    "revision": "b43eab0242a829491f328ab1f9dc2c6b902f567fd2941d9ac5ff66d4a1f2db29"
   },
   {
     "id": "art-chapter-ns",
@@ -1390,8 +1390,8 @@ export const generatedArtPacks = [
       "assets/art/portrait/cg-raya-first-sight.webp",
       "assets/art/portrait/cg-relationship-montage.webp"
     ],
-    "expectedBytes": 2809884,
-    "revision": "0ebc2ac820a606a56127d89acf5bbd94891be8874cdcf60c00b1ac06c511bfb7"
+    "expectedBytes": 2884992,
+    "revision": "d622aebb8315872241cd9c733a8888b88981f9b26ee64089c0a790c46db140cc"
   },
   {
     "id": "art-chapter-6",
@@ -1419,8 +1419,8 @@ export const generatedArtPacks = [
       "assets/art/characters/jia-wen/surprised.webp",
       "assets/art/portrait/cg-jia-wen-boyfriend.webp"
     ],
-    "expectedBytes": 2585178,
-    "revision": "fe62ebf8c1a7c738a2ed16c4e539ccd01dfa89a27ffe3797774365369078f145"
+    "expectedBytes": 2684992,
+    "revision": "a4c2a4d1942cf9498e6402d064dcd5583c5562fd29105498252ecca9ca8dffd6"
   },
   {
     "id": "art-chapter-7",
@@ -1442,8 +1442,8 @@ export const generatedArtPacks = [
       "assets/art/characters/claire/reflective.webp",
       "assets/art/characters/claire/smile.webp"
     ],
-    "expectedBytes": 1350212,
-    "revision": "1613d19821a74524e4cffd3cf230c6672c96bd71b8487da4802ed95734fe3fd3"
+    "expectedBytes": 1356884,
+    "revision": "1053d7f4e758c484fe08744b45e03dc3c331c1c5dd3e9743b3eed07815d28c67"
   },
   {
     "id": "art-chapter-8",
@@ -1459,8 +1459,8 @@ export const generatedArtPacks = [
       "assets/art/characters/imran/encouraging.webp",
       "assets/art/characters/imran/neutral.webp"
     ],
-    "expectedBytes": 897992,
-    "revision": "87efde659219e3f1aae9a90f5d27b08845d70b691bbbc3225a04ff4b9e31a2e8"
+    "expectedBytes": 897990,
+    "revision": "f006cf3b813ee6cda559762ed3984a845f7ff46a6504e88a5b4b4d058ab2a3b3"
   },
   {
     "id": "art-chapter-9",
@@ -1490,8 +1490,8 @@ export const generatedArtPacks = [
       "assets/art/characters/yusuf/neutral.webp",
       "assets/art/characters/yusuf/warm.webp"
     ],
-    "expectedBytes": 2759128,
-    "revision": "06fd1b46bf0b48ba7394312fc2b9ef4dd7a621bbff1e052ce21798d0b7e5e8cb"
+    "expectedBytes": 2759554,
+    "revision": "169a00488f188fd76890bf4c4fe551cc21942cecf6d971d150b1af47d18ff346"
   },
   {
     "id": "art-chapter-10",
@@ -1515,8 +1515,8 @@ export const generatedArtPacks = [
       "assets/art/characters/yusuf/neutral.webp",
       "assets/art/characters/yusuf/warm.webp"
     ],
-    "expectedBytes": 1637496,
-    "revision": "759d9f8dfd012ad840dda3e4dae7cb6d719d877acd8836a2421b22170f55c47f"
+    "expectedBytes": 1673976,
+    "revision": "358745cc2def6ea5f4784049b8bc7e5015807ff8c9f9850defa099896b547a6c"
   },
   {
     "id": "art-chapter-11",
@@ -1553,8 +1553,8 @@ export const generatedArtPacks = [
       "assets/art/portrait/cg-kallang-confession.webp",
       "assets/art/portrait/cg-parents-meeting.webp"
     ],
-    "expectedBytes": 3470932,
-    "revision": "bd043444b0c76d01aa7c50a5445387b548b8966896f105fa33f2c348fad1d1a8"
+    "expectedBytes": 3472172,
+    "revision": "40fc15038ed4108c14bb90735da362952081e6964c12d8836af795eac5901648"
   },
   {
     "id": "art-epilogue",
@@ -1567,7 +1567,7 @@ export const generatedArtPacks = [
       "assets/art/characters/nurulain/amused.webp",
       "assets/art/portrait/cg-wedding-planning.webp"
     ],
-    "expectedBytes": 674008,
-    "revision": "8b6657f0504ca02f102019ec1b2a2a6249020a384580204076003e08dd9db7cd"
+    "expectedBytes": 701878,
+    "revision": "21f64a4c8471840b980ba211c3a06947a7778818b2a29b0c0f454db48490abe7"
   }
 ] as const;

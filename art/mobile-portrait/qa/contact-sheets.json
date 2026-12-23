@@ -4,53 +4,53 @@
   "files": [
     {
       "path": "art/mobile-portrait/qa/reviewed-background-1.jpg",
-      "bytes": 618482,
-      "sha256": "20b34b16fe18b57d07548fbfd8c6b4f7bcb9c59fbaa50264e6c514f69dc30417"
+      "bytes": 620999,
+      "sha256": "4fbb98a8117b7325b831a999aa03e5ac95b195070d8cdfed85a31b29c0f1a56a"
     },
     {
       "path": "art/mobile-portrait/qa/reviewed-background-2.jpg",
-      "bytes": 620162,
-      "sha256": "8a470a253828ee8d1f40198eaa54227ebe1d3e198e8564d9fdcc52551925b630"
+      "bytes": 622437,
+      "sha256": "70e0175a0f2aa2361212fa14e3bccab28977982ecd13d40a93dc917f9bee2da6"
     },
     {
       "path": "art/mobile-portrait/qa/reviewed-background-3.jpg",
-      "bytes": 551797,
-      "sha256": "690980e3238ca13d400ddb311e10454287ad2c67b808e4227a8a26a99075b495"
+      "bytes": 554285,
+      "sha256": "5b708667d39a7fad002012af84769db4a016909f27fb1042642cb1656e0d6024"
     },
     {
       "path": "art/mobile-portrait/qa/reviewed-background-4.jpg",
-      "bytes": 510663,
-      "sha256": "de394b1bb79c20f5da093cca8e973dfb0d70a85e8df95524a3b587ae4d5ff8d8"
+      "bytes": 512783,
+      "sha256": "569821afd00fed4f3c81069f64ec417a391843b82a70ef5210b10cf6db197966"
     },
     {
       "path": "art/mobile-portrait/qa/reviewed-background-5.jpg",
-      "bytes": 425458,
-      "sha256": "ec7617509bdc80ed0ed104cf7f20c59488ee71c50000853839ad2875fad57598"
+      "bytes": 427374,
+      "sha256": "284c222e15e29cf15250bdafdcd1bc9d0cdf8be3a175f5ffad40473d1b155220"
     },
     {
       "path": "art/mobile-portrait/qa/reviewed-cg-1.jpg",
-      "bytes": 682206,
-      "sha256": "8be6ce413c33c5043edc91b4c965ff7ab037f501c28c44964797d71af67bd7f8"
+      "bytes": 754982,
+      "sha256": "9a0c94e0a21c00a6003be6f751c8db80e4167cbe62834972c2f981debe138b6f"
     },
     {
       "path": "art/mobile-portrait/qa/reviewed-cg-2.jpg",
-      "bytes": 522848,
-      "sha256": "3b71870ec803036f5c6494b2ec118d3b1530d83a5e303c3e57edf8ff118aeb30"
+      "bytes": 557058,
+      "sha256": "d79f3c82602243db16e10096b7042e921a3e3b928e022447a771581c01d57bc5"
     },
     {
       "path": "art/mobile-portrait/qa/portraits-1.jpg",
-      "bytes": 261212,
-      "sha256": "a4626eeb1d48fbf02664c3e09ca12ceca1ec4438536793a0725514abb19d2438"
+      "bytes": 279126,
+      "sha256": "8a265ea5f671100cb93e6bedec3d1f30a21abe2fb225f73ef70726c2ffa13e6d"
     },
     {
       "path": "art/mobile-portrait/qa/portraits-2.jpg",
-      "bytes": 245936,
-      "sha256": "00273531f74960833846c7fa12462bfad090ff086596e732d3b50d54bd097335"
+      "bytes": 262734,
+      "sha256": "2da6813b52de66769f1ec91a751739256d4274a8a1fe642b428fd261a879878f"
     },
     {
       "path": "art/mobile-portrait/qa/portraits-3.jpg",
-      "bytes": 246773,
-      "sha256": "a3db0f9a381314cd844cc0b5f0a42fe8151469f95e388fdee6fa8c621e5d3387"
+      "bytes": 260188,
+      "sha256": "6031f79721321a0c7184f62dd4f290346a64a8888384d2dfe52d56bc21d0933e"
     }
   ]
 }

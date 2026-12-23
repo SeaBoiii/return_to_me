@@ -168,7 +168,7 @@
 @media (max-width: 720px) {
   .overlay_social, .overlay_intrusive { right: 0.7rem; left: 0.7rem; width: auto; max-width: calc(100vw - 1.4rem); }
   .overlay_social { max-height: min(46dvh, 330px); overflow-y: auto; }
-  .stageOverlay p { padding: 0.5rem 0.8rem; }
+  .stageOverlay p { padding-block: 0.5rem; }
   .modalBackdrop { padding: 0; align-items: end; }
   .modal, .modalWide { width: 100%; max-height: 92dvh; border-width: 1px 0 0; border-radius: 28px 28px 0 0; }
   .modalHeader { padding: 1.2rem 1rem 0.7rem 1.25rem; }

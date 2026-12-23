@@ -4,7 +4,7 @@ import { getAssetEntry } from '../art/manifest';
 import { getArtUrl, protectActiveArt } from '../pwa/artContent';
 import { story } from '../story';
 import { Air } from './Air';
-import { sceneFit } from './framing';
+import { frameScene } from './framing';
 import { sceneMood } from './look';
 import { usePortrait } from './usePortrait';
 import common from './App.module.css';
@@ -60,10 +60,10 @@ export const ReadingStage = memo(function ReadingStage({ node, reducedMotion, pa
   const [failedUrl, setFailedUrl] = useState<string>();
   const url = selected ? getArtUrl(selected.url) : undefined;
   const missing = url === undefined || failedUrl === url;
-  const focus = selected?.focalPoint ?? { x: 0.5, y: 0.5 };
   const mood = sceneMood(node.stage.backgroundId);
   const { previous, ready, onReady } = usePrevious(url);
-  const fit = selected ? sceneFit(selected, frame) : 'cover';
+  const fit = selected ? frameScene(selected, frame) : { width: 1, height: 1, x: 0.5, y: 0.5 };
+  const gap = fit.width < 1 ? 'sides' : fit.height < 1 ? 'below' : undefined;
 
   useEffect(() => {
     const element = frameRef.current;
@@ -118,11 +118,13 @@ export const ReadingStage = memo(function ReadingStage({ node, reducedMotion, pa
       width={selected.width} height={selected.height} draggable={false}
       data-testid={background?.kind === 'cg' ? 'cg-composition' : 'scene-background'}
       data-variant={portrait && background?.mobile ? 'mobile' : 'original'} data-ready={ready || reducedMotion}
-      style={{ objectFit: fit, objectPosition: `${focus.x * 100}% ${focus.y * 100}%` }}
+      data-gap={gap}
+      style={{ left: `${(1 - fit.width) * 50}%`, width: `${fit.width * 100}%`, height: `${fit.height * 100}%`,
+        objectPosition: `${fit.x * 100}% ${fit.y * 100}%` }}
       onLoad={() => { onReady(); setFailedUrl(failed => failed === url ? undefined : failed); }}
       onError={() => setFailedUrl(url)} />}
     {!reducedMotion && previous && previous !== url && <img key={`last-${previous}`} className={styles.lastScene} src={previous} alt="" draggable={false} />}
-    {url && fit === 'contain' && <img className={styles.sceneSurround} src={url} alt="" draggable={false} />}
+    {url && gap && <img className={styles.sceneSurround} src={url} alt="" draggable={false} />}
     {missing && <p className={styles.missingArt} role="status">Artwork is unavailable here. Your story is still ready to read.</p>}
     <div className={styles.spriteLayer} data-count={node.stage.sprites.length} aria-hidden="true">
       {node.stage.sprites.map(sprite => {

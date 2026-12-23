@@ -37,11 +37,9 @@ This checklist records the human approvals that automation cannot infer. Keep ev
 - [ ] Every background and CG reviewed for period cues, composition, and story tone.
 - [ ] Expression variants checked for identity, age, outfit, body shape, hair, and glasses consistency.
 - [ ] Adulthood artwork reviewed: 26 sprites, 11 backgrounds, and two CGs; Jia Wen reads shorter than Aleem.
-- [ ] `npm run art:adulthood:validate` passes; light/dark contact sheets and desktop/mobile scenes reviewed.
+- [ ] `python3 scripts/cut-sheet.py --check` passes (canvas, stature and baseline of all 141 sprites); light/dark edges, desktop/mobile framing, and offline loading reviewed.
 - [ ] Umrah artwork reviewed: 16 sprites, seven backgrounds, and three CGs; adult Aleem and Nadiah retain their identities, and Mariam and Yusuf have distinct adult designs.
-- [ ] `npm run art:umrah:validate` passes; light/dark edges, stature, desktop/mobile framing, and offline loading of all 26 assets reviewed.
 - [ ] Finale artwork reviewed: seven Nurulain sprites, four backgrounds, and three CGs. Her full hijab, loose opaque clothing, bright smile, skin tone, and 165 cm stature beside 183 cm Aleem match the author’s description; her parents’ restaurant portrayal is consistent.
-- [ ] `npm run art:finale:validate` passes; light/dark contact sheets, desktop/mobile framing, and offline loading of all 14 assets reviewed.
 - [ ] Transparent edges checked on light and dark stages, especially long, braided, and fluffy hair.
 - [ ] No real badge, unit insignia, university identifier, readable generated text, watermark, trademark, copied Minecraft asset, screenshot, texture, social-media interface, logo, or handle is present.
 - [ ] The lecture-theatre art is objectively ordinary and welcoming; subjective red fragments exist only in the runtime `intrusive` overlay.
@@ -83,7 +81,7 @@ Choose one publication path and complete only its checks.
 
 ## Mobile reader regression checks
 
-- [ ] `npm run art:mobile:check` passes with twelve portrait variants, 79 individually reviewed scene bounds, and all 220 original images unchanged.
+- [ ] `npm run art:mobile:check` passes with twelve portrait variants, 79 individually reviewed scene bounds, and every other image as recorded in the baseline.
 - [ ] All 25 choices, longest passages, 18/21/24px text, 48px controls, art viewing, text selection, and scrolling work on small phones, portrait tablets, and short landscape screens.
 - [ ] Main-save bytes remain unchanged throughout replay, including reload, chapter completion, and return to the main story.
 - [ ] Menus, hidden tabs, artwork viewing, and manual pause suspend audio, typewriter, Auto, and Skip together; hidden-tab return requires Resume.

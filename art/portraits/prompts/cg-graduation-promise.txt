@@ -4,7 +4,7 @@ Repaint a scene from a visual novel. The first attached picture is the old versi
 
 The next 2 pictures are the finished character sheets, in this order: aleem-p6, alya. Copy the faces, hair, glasses and clothes from them exactly. Where the old picture differs, the sheets are right.
 
-The last day of primary school at golden hour, by the school gate. Aleem holds his backpack straps; Alya waves goodbye with a big smile. Long shadows, drifting leaves, a clear space between them.
+The last day of primary school at golden hour, by the school gate. Aleem, short, round and chubby as on his sheet, with full cheeks, a round tummy and plump arms and legs, never slim, holds his backpack straps; Alya waves goodbye with a big smile. Long shadows, drifting leaves, a clear space between them.
 
 Style: a key frame from a beautiful modern animated feature film. Hand-painted, with confident dark-brown linework on the people, rich painterly backgrounds with real depth, natural, believable skin tones that are never orange, glossy hair painted in locks, lively eyes, and cinematic light that tells the mood: strong direction, soft bounce, air and glow.
 

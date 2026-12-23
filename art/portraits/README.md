@@ -5,9 +5,6 @@ were painted again, so that everybody looks drawn by one artist, has natural ski
 tones, and can be told apart at a glance. The story, its order and its voices did
 not change. The 57 backgrounds are the earlier ones.
 
-Nine pictures had no tall version, and on a phone they sat between two blurred
-bars: four scenes and five backgrounds. They have one now.
-
 The change that started it: Faris looked exactly like Aleem. The story says that
 he is "short and round, with fluffy hair, glasses", and that the students of the
 language class kept their own schools' uniforms. So Faris now has a cloud of

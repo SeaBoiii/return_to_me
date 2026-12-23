@@ -9,6 +9,13 @@ The completed story's 23 September 2026 finale adds 14 assets. Its
 [Nurulain sprite prompts](finale-sprites.md), and
 [scene prompts](finale-scenes.md) extend the earlier edition records below.
 
+**December 2026:** every character, the 22 big scenes and the title picture were
+painted again with Codex CLI's built-in image tool, which doesn't name its model.
+The earlier pictures were attached as references for pose and composition, and
+Faris was redesigned so that he no longer looks like Aleem. The prompts and
+paintings are in [art/portraits](../portraits/README.md). What follows describes the
+earlier drawings; where a character's look differs, `scripts/portrait-briefs.py` is right.
+
 ## Generator and rights
 
 - Generated on 24 July 2026 with OpenAI's built-in image generation tool. The

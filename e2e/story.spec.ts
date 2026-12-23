@@ -695,9 +695,9 @@ for (const asset of artAssets.filter(entry => entry.kind === 'cg')) {
           : Math.min(rect.width / selected.width, rect.height / selected.height);
         const bounds = selected.protectedBounds;
         if (!bounds) throw new Error('CG has no protected subject bounds');
-        const focus = selected.focalPoint;
-        const left = (rect.width - selected.width * scale) * focus.x;
-        const top = (rect.height - selected.height * scale) * focus.y;
+        const [x = 50, y = 50] = style.objectPosition.split(' ').map(parseFloat);
+        const left = (rect.width - selected.width * scale) * x / 100;
+        const top = (rect.height - selected.height * scale) * y / 100;
         return { width: rect.width, height: rect.height, naturalWidth: image.naturalWidth, naturalHeight: image.naturalHeight,
           correctUrl: new URL(image.currentSrc).pathname.endsWith(selected.url), hashed: new URL(image.currentSrc).searchParams.has('art'),
           subject: { left: left + bounds.x * selected.width * scale, top: top + bounds.y * selected.height * scale,

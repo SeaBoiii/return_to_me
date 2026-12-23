@@ -10,13 +10,13 @@
   "reviewed_scene_count": 79,
   "inventory": {
     "path": "art/mobile-portrait/inventory.json",
-    "bytes": 58408,
-    "sha256": "ff9c01ec6b131a39c979e35dacb186a69c527b5c3f902a99192815451ac2f7ca"
+    "bytes": 56329,
+    "sha256": "489510d85b98740e4cdf74bd8f85652c7ba2c49c40a01f84e7a300948ecbb65d"
   },
   "original_baseline": {
     "path": "art/mobile-portrait/original-art-baseline.json",
-    "bytes": 37334,
-    "sha256": "d8019f23173ba67ffe1be9b59165e0d06808e5bf0ca90a7ae820cce343b55c0e"
+    "bytes": 36314,
+    "sha256": "a85df682ee0baf481cb36e94664ee398d6114a59e8d884f7c4221c864a1fbf61"
   },
   "canonical_snapshot": {
     "path": "art/mobile-portrait/canonical-scenes.json",
@@ -25,18 +25,18 @@
   },
   "mobile_module": {
     "path": "src/story/mobileArt.ts",
-    "bytes": 32625,
-    "sha256": "674e09224ac288f8b7f81e8fbc089a5513f6c68eb55d01970763c7150fcc76dd"
+    "bytes": 32615,
+    "sha256": "3392599ad97d38b88d12ae3c549312e52fcda837644a4b6d022d02ef90788e49"
   },
   "portrait_count": 12,
-  "total_portrait_bytes": 1977714,
+  "total_portrait_bytes": 2128966,
   "portraits": [
     {
       "id": "cg-first-confession",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-first-confession-master.png",
-        "bytes": 1947114,
-        "sha256": "5d9f770fec29726c9fc4bef778c100e690a710cd49fdaf76632994819c510ca2"
+        "path": "art/portraits/scenes/cg-first-confession-portrait.avif",
+        "bytes": 250923,
+        "sha256": "9c19f13479eed9cce4fea46ef4365508ac8e57a0b1232c9ecc6ec6cc393a0e40"
       },
       "source_dimensions": [
         1122,
@@ -44,29 +44,24 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-first-confession.webp",
-        "bytes": 124716,
-        "sha256": "5e187d74397524fd997dc495ace9f3f578ca03814ddf069680d0d5a1d0c5be4a"
+        "bytes": 141426,
+        "sha256": "a34c215279db2657393bfbcd04908e2ee4e6130639a59998c57119141a4299a7"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-first-confession.json",
-        "bytes": 2845,
-        "sha256": "29642db957980e04d748f59b80707cdbdde7840f808f8e0aa0b38e1746fb1090"
+        "path": "art/portraits/prompts/cg-first-confession-portrait.txt",
+        "bytes": 1494,
+        "sha256": "0a4ca78a065ca020d0f78915c53e94d91d54f1eeb0a81566f6fd3cd0f8487d40"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-first-confession.webp",
-          "bytes": 128058,
-          "sha256": "347bf8845e8cec01563b65d8196cb0085e28ee57cad30afcda81e2069632935b"
+          "path": "art/portraits/sheets/aleem-p6-1.avif",
+          "bytes": 176655,
+          "sha256": "6cb3aa79535c50670bfaa76e1fee06d7436ca8f47eb2dad303bbc7ddeda03458"
         },
         {
-          "path": "public/assets/art/characters/aleem-p6/neutral.webp",
-          "bytes": 250460,
-          "sha256": "d58dd19d1292768209c994f8aec4da138a5016dafe7ba0f54af653dbdcc6de9c"
-        },
-        {
-          "path": "public/assets/art/characters/alya/neutral.webp",
-          "bytes": 178966,
-          "sha256": "3dc1ec4cb4fdbb4f8f422b627c5554a97352542a0b095cdbbd0e59ed9b763f07"
+          "path": "art/portraits/sheets/alya-1.avif",
+          "bytes": 132318,
+          "sha256": "5075169ed73a6439d974041caea29e6c1d67c612b212409a10d97326a80695d8"
         }
       ]
     },
@@ -94,32 +89,32 @@
       "references": [
         {
           "path": "public/assets/art/cg/cg-faris-wingman.webp",
-          "bytes": 223760,
-          "sha256": "95aecf851cd2cdf448ae5a30a66cef7eb07f90840dde4367f5d19cdeb49de2ee"
+          "bytes": 150618,
+          "sha256": "95aaa26fba08f52858b998477e30df33a6a2197c4e65bf9af03afbafe06417c9"
         },
         {
           "path": "public/assets/art/characters/aleem-sec/neutral.webp",
-          "bytes": 283594,
-          "sha256": "6f2a9a794c4ff1b4f99b6d6b85b46cd155b22e5f1ffac318842cf67c8f82d741"
+          "bytes": 74650,
+          "sha256": "e82fd43bde7bca64bd879125552f7cfffbaa103a819ac83440aae48b04b40987"
         },
         {
           "path": "public/assets/art/characters/hana/neutral.webp",
-          "bytes": 226708,
-          "sha256": "fed7e996ad21ffeb25aba79cdc1537cade749808bee12ed0607971143b716cfe"
+          "bytes": 73292,
+          "sha256": "449bb90f81e705a3d3cc239fcead5f6cd3590e46882634790bda7e2ab75c3f2f"
         },
         {
           "path": "public/assets/art/characters/faris/neutral.webp",
-          "bytes": 211242,
-          "sha256": "8faaab53419b06569a80762412774a717063da85493434204de40e52444873e1"
+          "bytes": 79288,
+          "sha256": "088478ec6e756e42b2c387ccb481285debacc4fe1a4970c035e25e564255bf23"
         }
       ]
     },
     {
       "id": "cg-hana-breakup",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-hana-breakup-master.png",
-        "bytes": 1874204,
-        "sha256": "d83ae91dfd4b73137a48cec976de9746c6f7bfdcb2e403501684bd3c4181854f"
+        "path": "art/portraits/scenes/cg-hana-breakup-portrait.avif",
+        "bytes": 242793,
+        "sha256": "f601aaaf3b33c98afc31d5720c96f4572554737060d49ac17ece6795178a61c8"
       },
       "source_dimensions": [
         1122,
@@ -127,38 +122,33 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-hana-breakup.webp",
-        "bytes": 117276,
-        "sha256": "f7f025e3cb6caaada816b9b8080cd3483291073808a7fa22332e9eeb0af9116c"
+        "bytes": 135858,
+        "sha256": "7fdeda159aedf11762f71c0b79dd53595971baa927e46c835543a832a36fe8d7"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-hana-breakup.json",
-        "bytes": 2861,
-        "sha256": "ec8b801da8c659d5665cfc950c04b30c0122cb2f42b1b2faca7957969b9bee86"
+        "path": "art/portraits/prompts/cg-hana-breakup-portrait.txt",
+        "bytes": 1470,
+        "sha256": "59b4fe6bc9a95593380e29909aa4b2587b312d2ff439ad10c79f3f9387474acd"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-hana-breakup.webp",
-          "bytes": 109864,
-          "sha256": "046726666a03ca982e73e7fe15a6fff9320397d24c91988faa00b70347bcecc2"
+          "path": "art/portraits/sheets/aleem-sec-1.avif",
+          "bytes": 183712,
+          "sha256": "ade1694002d620c9f84cb9ad8d29c16b899710240f0baef3179a31b28a33e2f7"
         },
         {
-          "path": "public/assets/art/characters/aleem-sec/neutral.webp",
-          "bytes": 283594,
-          "sha256": "6f2a9a794c4ff1b4f99b6d6b85b46cd155b22e5f1ffac318842cf67c8f82d741"
-        },
-        {
-          "path": "public/assets/art/characters/hana/neutral.webp",
-          "bytes": 226708,
-          "sha256": "fed7e996ad21ffeb25aba79cdc1537cade749808bee12ed0607971143b716cfe"
+          "path": "art/portraits/sheets/hana-1.avif",
+          "bytes": 193019,
+          "sha256": "1c1cdeff2c104e686123b77e109fe1a1b30043e89eaade383e74a94d1446258f"
         }
       ]
     },
     {
       "id": "cg-syafiqa-sighting",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-syafiqa-sighting-master.png",
-        "bytes": 2163765,
-        "sha256": "a9ed6c9a8a1c4dc3cf31a2dbd2ed25f2d5ba1884fab5c7486e77e9aee915492c"
+        "path": "art/portraits/scenes/cg-syafiqa-sighting-portrait.avif",
+        "bytes": 333839,
+        "sha256": "1c218b65509f7e2ee230813785fdf57d131cba7fe4a31ef1f4b7b6e32fba5442"
       },
       "source_dimensions": [
         1122,
@@ -166,38 +156,33 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-syafiqa-sighting.webp",
-        "bytes": 162070,
-        "sha256": "08406a47bbf68bb6e35c1a634196ab27a088bda3dd23f1ab5341f8c1e59cdd03"
+        "bytes": 188802,
+        "sha256": "848e59278bad6d96e1d9c42f3c8f1312a49849e0607c409b6727011dcc47d78c"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-syafiqa-sighting.json",
-        "bytes": 2837,
-        "sha256": "a81b77d845ff7094f72addb82ee788ab7547561457586087cd8b6ae627e20495"
+        "path": "art/portraits/prompts/cg-syafiqa-sighting-portrait.txt",
+        "bytes": 1493,
+        "sha256": "5c2edfd4ac4498dd494dab2ef905bc0bf6b4385d10079fc42ea3802dfb2a738c"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-syafiqa-sighting.webp",
-          "bytes": 185526,
-          "sha256": "5c63d2d2c337cb86db122132e3dcab09d1ea26f445f36e8b9858e360c5850279"
+          "path": "art/portraits/sheets/aleem-jc-1.avif",
+          "bytes": 171964,
+          "sha256": "2ca986d973ceec8df8ac3d420c99a363f6d81df3511512497082bb35d60c9008"
         },
         {
-          "path": "public/assets/art/characters/aleem-jc/neutral.webp",
-          "bytes": 305374,
-          "sha256": "452fabdc0c55444f9199eb0e3491c6a8305a11d96929c5d76364123ee0052cd5"
-        },
-        {
-          "path": "public/assets/art/characters/syafiqa/neutral.webp",
-          "bytes": 304460,
-          "sha256": "cb5b4669ab8e44b07eb58224a1e3964d505b4e887cc2a375cc5579de80395000"
+          "path": "art/portraits/sheets/syafiqa-1.avif",
+          "bytes": 204156,
+          "sha256": "210ad62ddbfa7a8d02afe13ad27ab727daa955549dc586a9bb67bd7b8c96c105"
         }
       ]
     },
     {
       "id": "cg-zoo-distance",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-zoo-distance-master.png",
-        "bytes": 2609642,
-        "sha256": "1322af183269ef84fd62a336603904af6b6ed62f2f02a3f67252971bd1933b6c"
+        "path": "art/portraits/scenes/cg-zoo-distance-portrait.avif",
+        "bytes": 461462,
+        "sha256": "0a1d5997203f321ec410f9da1bd8cbaeffc498793d56edb101bc388d88243d0e"
       },
       "source_dimensions": [
         1122,
@@ -205,38 +190,33 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-zoo-distance.webp",
-        "bytes": 249276,
-        "sha256": "4f782b7822bf82b5922d04f1873b605a739abaafdf34470ae450758417721e18"
+        "bytes": 268626,
+        "sha256": "8ec98ad27267e1c4a9564ae5581e24427ef8f96c703f26d8d97bceee37097792"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-zoo-distance.json",
-        "bytes": 3005,
-        "sha256": "1f37f386135dc2829745a13e1cd9a14878c21409bdd4039b665854699c88d61e"
+        "path": "art/portraits/prompts/cg-zoo-distance-portrait.txt",
+        "bytes": 1548,
+        "sha256": "7b51de6e3536c613ddc202e9c02e67f88081e63cb70f2a18469b9b5a97060044"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-zoo-distance.webp",
-          "bytes": 207010,
-          "sha256": "140a85d6e93c14770b14c670101d3c55ab54f1331115286ffb763bdd9055ed81"
+          "path": "art/portraits/sheets/aleem-casual-1.avif",
+          "bytes": 129702,
+          "sha256": "9ac214573059b3239150c52d39e20edc6770c04f5496d992bce4013f4227bec6"
         },
         {
-          "path": "public/assets/art/characters/aleem-casual/neutral.webp",
-          "bytes": 339134,
-          "sha256": "49ff7d51b3d6df029eacab54ea7096f013eda4891653d2656c45b5bc3fdfa2aa"
-        },
-        {
-          "path": "public/assets/art/characters/mei-lin-casual/neutral.webp",
-          "bytes": 255796,
-          "sha256": "4b97e0c4cfd39e42a3b56c8647a1f35b69c348addd1c10b343caede3544bc51c"
+          "path": "art/portraits/sheets/mei-lin-casual-1.avif",
+          "bytes": 156417,
+          "sha256": "f6dc472c9c13ce6132c8e3b740daad5edb10ece16a15008b7c04c6057d35aa95"
         }
       ]
     },
     {
       "id": "cg-raya-first-sight",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-raya-first-sight-master.png",
-        "bytes": 2138700,
-        "sha256": "533457d9061d1d48a2596cbc25a5cd5373ab30a8cf4f661326a14c8ae6793641"
+        "path": "art/portraits/scenes/cg-raya-first-sight-portrait.avif",
+        "bytes": 313478,
+        "sha256": "e731b88e889f0665784899e3d6d750cb0e84b632e9cb4fcbae59fdd8e4bf9256"
       },
       "source_dimensions": [
         1122,
@@ -244,29 +224,24 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-raya-first-sight.webp",
-        "bytes": 162714,
-        "sha256": "b25de8ee6e16f9da90f954bcc4f0360ab0e623be37092ea90df5cbbac16a59f1"
+        "bytes": 186392,
+        "sha256": "7233ffff30b745521aa85b4962c15121d75912b25a91aa06e366c88b73d9740a"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-raya-first-sight.json",
-        "bytes": 2983,
-        "sha256": "2cffad1acf29778d33dc8937a81190fba1d0726a63393ab0d953327787984894"
+        "path": "art/portraits/prompts/cg-raya-first-sight-portrait.txt",
+        "bytes": 1560,
+        "sha256": "215e6d5df20d231c1e85ad0978910c98719ec9d998162b144b936e53e25278a1"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-raya-first-sight.webp",
-          "bytes": 177844,
-          "sha256": "680848cd4d91a9f1f88d07309f487e9474b28896869200a17f54d415536b9062"
+          "path": "art/portraits/sheets/aleem-raya-1.avif",
+          "bytes": 162228,
+          "sha256": "81db628206338970222b5da7b58602f22543d58615c71cc450bda11d0ceef97a"
         },
         {
-          "path": "public/assets/art/characters/aleem-raya/shy-smile.webp",
-          "bytes": 451330,
-          "sha256": "a9b484756395f7824923f02bc32dd11cd2eec71dd420091ed410b4f0e4285d45"
-        },
-        {
-          "path": "public/assets/art/characters/nadiah/neutral.webp",
-          "bytes": 346916,
-          "sha256": "c349898cf3b33c05428470ec5476ea5c86e1c87efaaf483826995a8e761b8267"
+          "path": "art/portraits/sheets/nadiah-1.avif",
+          "bytes": 239934,
+          "sha256": "67576c6f879b36730d1eef7507c77b8900c6333065ab9928d4e2c161c9919763"
         }
       ]
     },
@@ -299,13 +274,13 @@
         },
         {
           "path": "public/assets/art/characters/aleem-ns/neutral.webp",
-          "bytes": 345962,
-          "sha256": "5f2c1119b8023f8d3831364662840daa7c5832571db161e400b04ddd599379d9"
+          "bytes": 65612,
+          "sha256": "e8a60df1a1b55146b83d184098b81661e5a7535449b5ba9ce4e4595ac7388906"
         },
         {
           "path": "public/assets/art/characters/nadiah/neutral.webp",
-          "bytes": 346916,
-          "sha256": "c349898cf3b33c05428470ec5476ea5c86e1c87efaaf483826995a8e761b8267"
+          "bytes": 85294,
+          "sha256": "9bc6ada377eb41ec264c6a6e26e5bb7926d7446521a650f132b2b7ad98618e67"
         }
       ]
     },
@@ -338,22 +313,22 @@
         },
         {
           "path": "public/assets/art/characters/aleem-ns/neutral.webp",
-          "bytes": 345962,
-          "sha256": "5f2c1119b8023f8d3831364662840daa7c5832571db161e400b04ddd599379d9"
+          "bytes": 65612,
+          "sha256": "e8a60df1a1b55146b83d184098b81661e5a7535449b5ba9ce4e4595ac7388906"
         },
         {
           "path": "public/assets/art/characters/nadiah/neutral.webp",
-          "bytes": 346916,
-          "sha256": "c349898cf3b33c05428470ec5476ea5c86e1c87efaaf483826995a8e761b8267"
+          "bytes": 85294,
+          "sha256": "9bc6ada377eb41ec264c6a6e26e5bb7926d7446521a650f132b2b7ad98618e67"
         }
       ]
     },
     {
       "id": "cg-jia-wen-boyfriend",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-jia-wen-boyfriend-master.png",
-        "bytes": 2083529,
-        "sha256": "812925b8993017f723860ee1b45e5d77094e447ebd643a16cacc56896faad4c5"
+        "path": "art/portraits/scenes/cg-jia-wen-boyfriend-portrait.avif",
+        "bytes": 278508,
+        "sha256": "49b0c2f5e790ecc37e00292d51ac05fdfbf85d93271a13976fb8bc2e7844c59e"
       },
       "source_dimensions": [
         1122,
@@ -361,38 +336,33 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-jia-wen-boyfriend.webp",
-        "bytes": 154962,
-        "sha256": "447bbf6f5f923d34a1f72f24294e589193186a91592cb24c4ce5d07ac094f679"
+        "bytes": 163230,
+        "sha256": "41039b42a0ee4af17bb3ff121c0b52daae9a6e94fb57bc39977e0eddfd0f7fb5"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-jia-wen-boyfriend.json",
-        "bytes": 3185,
-        "sha256": "2285b4670d959ab6ffcff21c9c885a684d4cd4b9be0992a513b7343730199ca3"
+        "path": "art/portraits/prompts/cg-jia-wen-boyfriend-portrait.txt",
+        "bytes": 1550,
+        "sha256": "b9fd6170b936bd05165cf7ddee1f99e251faad8c2f04f7b31bf6e3cc9c115272"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-jia-wen-boyfriend.webp",
-          "bytes": 172326,
-          "sha256": "f4b89defd40f7c08602e6b5cb33a90c91ce2e308286cbc1ed923f28a406becc3"
+          "path": "art/portraits/sheets/aleem-uni-1.avif",
+          "bytes": 182337,
+          "sha256": "b31101f6ed3ab9d8704e83433dec172104f0711981ca726dfdf3938d5c5c1a0c"
         },
         {
-          "path": "public/assets/art/characters/aleem-uni/neutral.webp",
-          "bytes": 300504,
-          "sha256": "2c42743c45be53e192e40c0e86bb7aae4f52c88adbe3f16a666f1dac07102d90"
-        },
-        {
-          "path": "public/assets/art/characters/jia-wen/neutral.webp",
-          "bytes": 233740,
-          "sha256": "19b1a8397cd60c716cdef9ed7e93d463cf672500d10feee4b003d73d77067bad"
+          "path": "art/portraits/sheets/jia-wen-1.avif",
+          "bytes": 259278,
+          "sha256": "7c598f5e0237421b29037b84d9cfac496fb50e7ddd854dfa350c0fda40a69a95"
         }
       ]
     },
     {
       "id": "cg-parents-meeting",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-parents-meeting-master.png",
-        "bytes": 2135507,
-        "sha256": "6b5b56cb362327f6f07f1fa52441d03bdc960c94f171698d872a92d2d330f0fc"
+        "path": "art/portraits/scenes/cg-parents-meeting-portrait.avif",
+        "bytes": 314791,
+        "sha256": "4c65d486415f7854be26d1bf313dce425593686ab89406c9e3a116acc2ede98d"
       },
       "source_dimensions": [
         1122,
@@ -400,38 +370,33 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-parents-meeting.webp",
-        "bytes": 165084,
-        "sha256": "8e9ef3a0480ebb82cb992f85567960250ae88cac940ce7c251f23530ce205008"
+        "bytes": 185916,
+        "sha256": "872fbf788f50b2ebb0ae4d308c1bf3bc951b4ba3487aa6e9bb26e9732eed6072"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-parents-meeting.json",
-        "bytes": 3332,
-        "sha256": "7b6ac1921ec3b619df27646550722f125459f9fd52e3fe97ab7b5d015305bcba"
+        "path": "art/portraits/prompts/cg-parents-meeting-portrait.txt",
+        "bytes": 1695,
+        "sha256": "066681a38e5e72ee674d8770a00493ab065a060bb1906f173d712029e779bd8b"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-parents-meeting.webp",
-          "bytes": 192944,
-          "sha256": "bb6543a702f58fbc35a7317624d01177adf9fc9ab9e31a42b6ff15927a1203b2"
+          "path": "art/portraits/sheets/aleem-work-1.avif",
+          "bytes": 189886,
+          "sha256": "d55055d9ab1d886b4a2424bada27d04d6e699f57635ce513430035372109f627"
         },
         {
-          "path": "public/assets/art/characters/aleem-work/neutral.webp",
-          "bytes": 315612,
-          "sha256": "269f910b5ca9b5f45042a68ab641963b9a91d881b75e5a83afbc13e9c8250f58"
-        },
-        {
-          "path": "public/assets/art/characters/nurulain/neutral.webp",
-          "bytes": 232688,
-          "sha256": "b1e634033c7ea1fed53ac4daafe5836190ea766ac593eac292b5871ff1be4917"
+          "path": "art/portraits/sheets/nurulain-1.avif",
+          "bytes": 188437,
+          "sha256": "6c9af37ef4df69afbc94374f5727ed5b974fb72b5211c2fbb59cbb2edd739b2d"
         }
       ]
     },
     {
       "id": "cg-kallang-confession",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-kallang-confession-master.png",
-        "bytes": 2383364,
-        "sha256": "d40bdf6585eb8c79fc0d0f1963a213a5186e10d02d4eb7b5b07b60d8706b0465"
+        "path": "art/portraits/scenes/cg-kallang-confession-portrait.avif",
+        "bytes": 390750,
+        "sha256": "da4fa859056c030d8927a91b73e66c640e7b151eeb2f30549c5d6f5aa2452d08"
       },
       "source_dimensions": [
         1122,
@@ -439,38 +404,33 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-kallang-confession.webp",
-        "bytes": 229174,
-        "sha256": "a8fe7e5808715c94120ead806d526161482d088a44d126c23e94e65e4ca6ab58"
+        "bytes": 230162,
+        "sha256": "828027bb0d0f352a4e77f845fd641bbdcd8e2c9306a4ca280475d4967a52de35"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-kallang-confession.json",
-        "bytes": 3100,
-        "sha256": "9aab099b7312a883049e0ab468da92f7dd7bc934c29eb4daea86d0967415616d"
+        "path": "art/portraits/prompts/cg-kallang-confession-portrait.txt",
+        "bytes": 1491,
+        "sha256": "d30fc551a46f6e663d606d65e36babd85365c19064f91fac8aef1255f2eab7d4"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-kallang-confession.webp",
-          "bytes": 223126,
-          "sha256": "e79da0ec9a41e111175236f5ec028707594a0a4cd4c3f56772b3b68842e37bfd"
+          "path": "art/portraits/sheets/aleem-umrah-1.avif",
+          "bytes": 192585,
+          "sha256": "9cf636062e7e89d4295b9d2ed0f8e1b7a01289f5de0ce183afcb6601b9a9d577"
         },
         {
-          "path": "public/assets/art/characters/aleem-umrah/neutral.webp",
-          "bytes": 327646,
-          "sha256": "299708809f7256a0ca76eeff248375cdd58df23fcb56d45fea9f99ba8d1458c7"
-        },
-        {
-          "path": "public/assets/art/characters/nurulain/neutral.webp",
-          "bytes": 232688,
-          "sha256": "b1e634033c7ea1fed53ac4daafe5836190ea766ac593eac292b5871ff1be4917"
+          "path": "art/portraits/sheets/nurulain-1.avif",
+          "bytes": 188437,
+          "sha256": "6c9af37ef4df69afbc94374f5727ed5b974fb72b5211c2fbb59cbb2edd739b2d"
         }
       ]
     },
     {
       "id": "cg-wedding-planning",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-wedding-planning-master.png",
-        "bytes": 1988474,
-        "sha256": "5da9d6da7cfb7ff9a50b6657e60569195fd259d0c80937dff56cd5ce567dbfe3"
+        "path": "art/portraits/scenes/cg-wedding-planning-portrait.avif",
+        "bytes": 274966,
+        "sha256": "3b2b8545191a8571040969eedf9309cdb232d2d793f5ca4199cdd0eedb2a3a73"
       },
       "source_dimensions": [
         1122,
@@ -478,29 +438,24 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-wedding-planning.webp",
-        "bytes": 143770,
-        "sha256": "c69451cf2c31625766d4459bd2d9b7e96a7b74b22fad25b07e2f631103063e87"
+        "bytes": 159882,
+        "sha256": "8c7716fb75d70f29ee57088216ba2019f48a1181eecdb65a60717ffd0de8f48c"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-wedding-planning.json",
-        "bytes": 3139,
-        "sha256": "cee4c1388578cc99a4b9d48d9e88868c3d21ab6bbdfcd24c5f4b26358164de6d"
+        "path": "art/portraits/prompts/cg-wedding-planning-portrait.txt",
+        "bytes": 1515,
+        "sha256": "e115591a4f1a1d60f88bca31b1589eb248aa3bdb4c514ea219528aab90719359"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-wedding-planning.webp",
-          "bytes": 153380,
-          "sha256": "3f4d74f04356c111cd33c2bd27c8d127bce2b792057ef730764d8ea7ff4b494b"
+          "path": "art/portraits/sheets/aleem-umrah-1.avif",
+          "bytes": 192585,
+          "sha256": "9cf636062e7e89d4295b9d2ed0f8e1b7a01289f5de0ce183afcb6601b9a9d577"
         },
         {
-          "path": "public/assets/art/characters/aleem-umrah/neutral.webp",
-          "bytes": 327646,
-          "sha256": "299708809f7256a0ca76eeff248375cdd58df23fcb56d45fea9f99ba8d1458c7"
-        },
-        {
-          "path": "public/assets/art/characters/nurulain/neutral.webp",
-          "bytes": 232688,
-          "sha256": "b1e634033c7ea1fed53ac4daafe5836190ea766ac593eac292b5871ff1be4917"
+          "path": "art/portraits/sheets/nurulain-1.avif",
+          "bytes": 188437,
+          "sha256": "6c9af37ef4df69afbc94374f5727ed5b974fb72b5211c2fbb59cbb2edd739b2d"
         }
       ]
     }
@@ -520,18 +475,18 @@
       "references": [
         {
           "path": "public/assets/art/cg/cg-zoo-distance.webp",
-          "bytes": 207010,
-          "sha256": "140a85d6e93c14770b14c670101d3c55ab54f1331115286ffb763bdd9055ed81"
+          "bytes": 279498,
+          "sha256": "a7f45ce3e277a6fc7f2b73b1abc1d68af04d666720644f80ea501abda2c6fbf1"
         },
         {
           "path": "public/assets/art/characters/aleem-casual/neutral.webp",
-          "bytes": 339134,
-          "sha256": "49ff7d51b3d6df029eacab54ea7096f013eda4891653d2656c45b5bc3fdfa2aa"
+          "bytes": 70508,
+          "sha256": "184ecb0df100d6d513aa3291a23f5ebf4fcdbe038ad2cd3e06dd550d21b557e1"
         },
         {
           "path": "public/assets/art/characters/syafiqa/neutral.webp",
-          "bytes": 304460,
-          "sha256": "cb5b4669ab8e44b07eb58224a1e3964d505b4e887cc2a375cc5579de80395000"
+          "bytes": 84820,
+          "sha256": "1e351766acd1583baa9bdaa3c3640f1f3be788cb837c8d33ad2545e6505faa27"
         }
       ]
     }

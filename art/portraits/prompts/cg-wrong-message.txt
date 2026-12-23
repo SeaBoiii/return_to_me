@@ -4,7 +4,7 @@ Repaint a scene from a visual novel. The first attached picture is the old versi
 
 The next picture is the finished character sheet. Copy the faces, hair, glasses and clothes from them exactly. Where the old picture differs, the sheets are right.
 
-Night. Young Aleem sits alone on the edge of his bed, his face lit cold blue by a small old silver keypad phone, eyes wide with hurt. Warm light from the open door on the left.
+Night. Young Aleem, short, round and chubby as on his sheet, with full cheeks, a soft chin, a round tummy and plump arms, never slim, sits alone on the edge of his bed, his face lit cold blue by a small old silver keypad phone, eyes wide with hurt. Warm light from the open door on the left.
 
 Style: a key frame from a beautiful modern animated feature film. Hand-painted, with confident dark-brown linework on the people, rich painterly backgrounds with real depth, natural, believable skin tones that are never orange, glossy hair painted in locks, lively eyes, and cinematic light that tells the mood: strong direction, soft bounce, air and glow.
 

@@ -92,12 +92,22 @@ def validate_inventory(inventory):
             raise ValueError(f"Reuse must preserve the original image: {scene['id']}")
 
 
-def repainted(asset_id):
-    """The newer painting of a portrait scene, with the words it was painted from, or None."""
+def generation(asset_id):
+    """The picture a portrait is made from, the words it was painted from, and the pictures that were attached."""
     painting = ROOT / "art/portraits/scenes" / f"{asset_id}-portrait.avif"
-    if not painting.is_file():
-        return None
-    return painting, ROOT / "art/portraits/prompts" / f"{asset_id}-portrait.txt"
+    if painting.is_file():
+        words = ROOT / "art/portraits/prompts" / f"{asset_id}-portrait.txt"
+        if not words.read_text(encoding="utf-8").strip():
+            raise ValueError(f"Missing prompt: {asset_id}")
+        sheets = read_json(ROOT / "art/portraits/scenes.json")[f"{asset_id}-portrait"]["sheets"]
+        return painting, words, [f"art/portraits/sheets/{sheet}" for sheet in sheets]
+    record_path = BATCH / "records" / f"{asset_id}.json"
+    record = read_json(record_path)
+    if record["asset_id"] != asset_id or record["tool"] != "image_gen.imagegen" or not record["selected"]:
+        raise ValueError(f"Invalid generation provenance: {asset_id}")
+    if len(record["referenced_image_paths"]) != len(record["reference_roles"]) or not record["prompt"].strip():
+        raise ValueError(f"Incomplete prompt/reference record: {asset_id}")
+    return resolve_asset(record["source_path"]), record_path, record["referenced_image_paths"]
 
 
 def rebaseline():
@@ -177,14 +187,7 @@ export const mobileArtOverrides = createMobileArtOverrides();
 def build_manifest(inventory):
     portraits = []
     for asset_id in inventory["portrait_ids"]:
-        record_path = BATCH / "records" / f"{asset_id}.json"
-        record = read_json(record_path)
-        if record["asset_id"] != asset_id or record["tool"] != "image_gen.imagegen" or not record["selected"]:
-            raise ValueError(f"Invalid generation provenance: {asset_id}")
-        if len(record["referenced_image_paths"]) != len(record["reference_roles"]) or not record["prompt"].strip():
-            raise ValueError(f"Incomplete prompt/reference record: {asset_id}")
-        newer = repainted(asset_id)
-        source = newer[0] if newer else resolve_asset(record["source_path"])
+        source, record_path, references = generation(asset_id)
         output = ROOT / "public/assets/art/portrait" / f"{asset_id}.webp"
         with Image.open(source) as opened:
             normalize_portrait(opened)
@@ -195,8 +198,8 @@ def build_manifest(inventory):
         if not 0 < output.stat().st_size < MAX_BYTES:
             raise ValueError(f"Portrait exceeds offline asset ceiling: {asset_id}")
         portraits.append({"id": asset_id, "source": file_record(source), "source_dimensions": source_size,
-                          "output": file_record(output), "generation_record": file_record(newer[1] if newer else record_path),
-                          "references": [file_record(resolve_asset(p)) for p in record["referenced_image_paths"]]})
+                          "output": file_record(output), "generation_record": file_record(record_path),
+                          "references": [file_record(resolve_asset(p)) for p in references]})
     rejected = []
     for record_path in sorted((BATCH / "records").glob("*-rejected.json")):
         record = read_json(record_path)
@@ -218,9 +221,7 @@ def process(inventory):
     validate_inventory(inventory)
     check_originals()
     for asset_id in inventory["portrait_ids"]:
-        record = read_json(BATCH / "records" / f"{asset_id}.json")
-        newer = repainted(asset_id)
-        with Image.open(newer[0] if newer else resolve_asset(record["source_path"])) as opened:
+        with Image.open(generation(asset_id)[0]) as opened:
             image = normalize_portrait(opened)
         output = ROOT / "public/assets/art/portrait" / f"{asset_id}.webp"
         output.parent.mkdir(parents=True, exist_ok=True)
@@ -276,7 +277,7 @@ def qa(inventory):
             sheet.save(target, quality=93)
             files.append(file_record(target))
     portraits = [s for s in inventory["scenes"] if s["id"] in inventory["portrait_ids"]]
-    for page in range(3):
+    for page in range(math.ceil(len(portraits) / 4)):
         sheet = Image.new("RGB", (1280, 435), "#e8e0d5")
         draw = ImageDraw.Draw(sheet)
         for i, scene in enumerate(portraits[page * 4:(page + 1) * 4]):
@@ -290,7 +291,7 @@ def qa(inventory):
         target = folder / f"portraits-{page + 1}.jpg"
         sheet.save(target, quality=94)
         files.append(file_record(target))
-    write_json(folder / "contact-sheets.json", {"scene_count": 79, "portrait_count": 12, "files": files})
+    write_json(folder / "contact-sheets.json", {"scene_count": 79, "portrait_count": len(portraits), "files": files})
 
 
 def main():
@@ -309,7 +310,7 @@ def main():
         qa(inventory)
     if command == "check":
         subprocess.run([sys.executable, "-B", str(ROOT / "scripts/test-mobile-art.py")], check=True)
-    print(f"Mobile art {command}: 12 portraits, 79 reviewed scenes, {manifest['total_portrait_bytes']:,} new bytes; all 220 original files unchanged")
+    print(f"Mobile art {command}: {manifest['portrait_count']} portraits, 79 reviewed scenes, {manifest['total_portrait_bytes']:,} portrait bytes; every other file as in the baseline")
 
 
 if __name__ == "__main__":

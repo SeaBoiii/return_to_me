@@ -232,53 +232,6 @@
       "nurulain-1.avif"
     ]
   },
-  "cg-server-night-portrait": {
-    "old": "art/portraits/scenes/cg-server-night.avif",
-    "sheets": [
-      "aleem-home-1.avif"
-    ]
-  },
-  "cg-shared-earpiece-portrait": {
-    "old": "art/portraits/scenes/cg-shared-earpiece.avif",
-    "sheets": [
-      "aleem-jc-1.avif",
-      "syafiqa-1.avif"
-    ]
-  },
-  "cg-umrah-jabal-nur-portrait": {
-    "old": "art/portraits/scenes/cg-umrah-jabal-nur.avif",
-    "sheets": [
-      "aleem-umrah-1.avif",
-      "nadiah-umrah-1.avif"
-    ]
-  },
-  "cg-umrah-jabal-rahmah-portrait": {
-    "old": "art/portraits/scenes/cg-umrah-jabal-rahmah.avif",
-    "sheets": [
-      "aleem-umrah-1.avif",
-      "nadiah-umrah-1.avif"
-    ]
-  },
-  "bg-dawn-window-portrait": {
-    "old": "public/assets/art/backgrounds/bg-dawn-window.webp",
-    "sheets": []
-  },
-  "bg-bus-stop-portrait": {
-    "old": "public/assets/art/backgrounds/bg-bus-stop.webp",
-    "sheets": []
-  },
-  "bg-alya-bedroom-2010-portrait": {
-    "old": "public/assets/art/backgrounds/bg-alya-bedroom-2010.webp",
-    "sheets": []
-  },
-  "bg-uni-dorm-portrait": {
-    "old": "public/assets/art/backgrounds/bg-uni-dorm.webp",
-    "sheets": []
-  },
-  "bg-office-pantry-portrait": {
-    "old": "public/assets/art/backgrounds/bg-office-pantry.webp",
-    "sheets": []
-  },
   "title-landscape": {
     "old": null,
     "sheets": [
