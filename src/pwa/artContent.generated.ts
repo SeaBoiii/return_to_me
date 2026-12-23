@@ -287,13 +287,13 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/cg/cg-close-friends-reveal.webp",
-    "sha256": "0b9336b87ceffef1bbf5d739043c655f2d5716dae6b12beb7d48edf03f94a3ad",
-    "bytes": 100050
+    "sha256": "f0417fc085665b31309c5618edc374e1dfdf091f13ae48472ab3804e04ae1680",
+    "bytes": 116388
   },
   {
     "url": "assets/art/cg/cg-faris-wingman.webp",
-    "sha256": "95aaa26fba08f52858b998477e30df33a6a2197c4e65bf9af03afbafe06417c9",
-    "bytes": 150618
+    "sha256": "16f45e8885b1ee753eea294705265dc5461e73c85b41e96f5948b37ad25f11c8",
+    "bytes": 277458
   },
   {
     "url": "assets/art/cg/cg-first-confession.webp",
@@ -302,8 +302,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/cg/cg-graduation-promise.webp",
-    "sha256": "fa0176adcf7ea2337393306a472b0d6db751493f6512134fc34c736046afb8b9",
-    "bytes": 300380
+    "sha256": "1fe1795623c40ddf0ffea885fdc7d1ff9dd9d74db0e1364ae1645d7281d173cb",
+    "bytes": 301142
   },
   {
     "url": "assets/art/cg/cg-hana-breakup.webp",
@@ -327,8 +327,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/cg/cg-o-level-exam.webp",
-    "sha256": "1fdaf1fe53e84bd4d9b20449c72f5a703707bc6657b6b7e36cb3e4ee61ea7972",
-    "bytes": 113398
+    "sha256": "4c68b7d8a79a0dbb230616e92694547f987979d930d95d6c7322c51de25ee970",
+    "bytes": 146370
   },
   {
     "url": "assets/art/cg/cg-parents-meeting.webp",
@@ -342,23 +342,23 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/cg/cg-relationship-montage.webp",
-    "sha256": "71391b5412eacd9f153f0bf196b8ea08ff514deab62d5a77b1621290631d2ce2",
-    "bytes": 141912
+    "sha256": "4722d05c15e5d6dae250e13fc43ed2e01f46cb80dad3837ae46d4d82e563069d",
+    "bytes": 224870
   },
   {
     "url": "assets/art/cg/cg-results.webp",
-    "sha256": "b851018234a0ad8704b96c579c38ed91f0f16244b25a8c759934ca1662f78948",
-    "bytes": 90712
+    "sha256": "3fb6b4a1e93fefb9cf5d44232ab0baec18eff16bfbdaef2f21e6efc2274831e2",
+    "bytes": 133426
   },
   {
     "url": "assets/art/cg/cg-server-night.webp",
-    "sha256": "431304c2127ea77c375aaaee4d4485bd47166bfad8f80ebfe21551d101929e3d",
-    "bytes": 115016
+    "sha256": "e3fd0586498848782636f5562a456a7230e9508fd3e3065d792b68305ba75109",
+    "bytes": 151292
   },
   {
     "url": "assets/art/cg/cg-shared-earpiece.webp",
-    "sha256": "feed576e0b1b133807cf3d10c10170da9f3209722b1cea21a2b1a828854df610",
-    "bytes": 161914
+    "sha256": "0d900d92aa16f9743f98881fd6c418d483049ed70c4654c905e878871a65b100",
+    "bytes": 203004
   },
   {
     "url": "assets/art/cg/cg-syafiqa-sighting.webp",
@@ -367,8 +367,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/cg/cg-umrah-jabal-nur.webp",
-    "sha256": "39959c76b0bbbdd34d7c0f98f85a6e734c9b525ba38d5fcdc6cbadac3d98c8e2",
-    "bytes": 274108
+    "sha256": "51ba911f3601e3e4523d7e1f59f798d3705c725c97536a8fddacffd00d2310cd",
+    "bytes": 286920
   },
   {
     "url": "assets/art/cg/cg-umrah-jabal-rahmah.webp",
@@ -387,8 +387,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/cg/cg-wrong-message.webp",
-    "sha256": "f35e28fce58c0ecc026f7d464752b8ca2ef26c0c69142c31b0739fb94eadbaad",
-    "bytes": 106050
+    "sha256": "7b1ee63036037369e19c1430d884efb2514a5b979a8bc9a0f12e79e3a009fab0",
+    "bytes": 92050
   },
   {
     "url": "assets/art/cg/cg-zoo-distance.webp",
@@ -1102,13 +1102,13 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/portrait/cg-close-friends-reveal.webp",
-    "sha256": "c4f7ffd566bfbc3133a1a65ede5833331b1dee18ea20863d9a26a470b44463ce",
-    "bytes": 101614
+    "sha256": "3041fd70e9c976b3f4f51c3a333a7bcea00ed8a63fe494c92ea7ad9eddd40747",
+    "bytes": 125134
   },
   {
     "url": "assets/art/portrait/cg-faris-wingman.webp",
-    "sha256": "288e6034b6de3c77ec8463e37dfd30d32ec111a44c49dcff9c0ad2241cb1e07a",
-    "bytes": 208148
+    "sha256": "39e120f18298440fc7b726121d6c2199876f7e0088fe55cd2102ca586edfe58c",
+    "bytes": 242036
   },
   {
     "url": "assets/art/portrait/cg-first-confession.webp",
@@ -1142,8 +1142,8 @@ export const generatedArtFiles = [
   },
   {
     "url": "assets/art/portrait/cg-relationship-montage.webp",
-    "sha256": "3aad924e675be44e8b2d53aea07a391af070f497a9065a94247356c204ad0101",
-    "bytes": 158910
+    "sha256": "c969af28b1c6e65e53737627ac78ff1bb502e060db99d033fda0c1da5c55e782",
+    "bytes": 189126
   },
   {
     "url": "assets/art/portrait/cg-syafiqa-sighting.webp",
@@ -1211,8 +1211,8 @@ export const generatedArtPacks = [
       "assets/art/characters/alya/smile.webp",
       "assets/art/portrait/cg-first-confession.webp"
     ],
-    "expectedBytes": 3068138,
-    "revision": "0a7f6cf62c1dd0f5246e699a5e93703a16e24b6ba1b58e842850e39caf101035"
+    "expectedBytes": 3054900,
+    "revision": "1992eccad63102d39d096a1c01decc979c8253fb1614cd996fb7fa1b2d1ffb8e"
   },
   {
     "id": "art-chapter-2",
@@ -1268,8 +1268,8 @@ export const generatedArtPacks = [
       "assets/art/portrait/cg-faris-wingman.webp",
       "assets/art/portrait/cg-hana-breakup.webp"
     ],
-    "expectedBytes": 4597646,
-    "revision": "a294b49c2cdfc45b5f72e77d351aa2ae748acdf33c90ea6af9a8f7311d27dc5f"
+    "expectedBytes": 4870336,
+    "revision": "70a63ed4e21ba18bf218f424b069999f12907d98f929bad15885fc3ae8ac9fd9"
   },
   {
     "id": "art-chapter-3",
@@ -1301,8 +1301,8 @@ export const generatedArtPacks = [
       "assets/art/characters/syafiqa/smile.webp",
       "assets/art/portrait/cg-syafiqa-sighting.webp"
     ],
-    "expectedBytes": 2879658,
-    "revision": "38c6fa09240e4ba826c3bae0f02e2021de529205e9b2ba38dce33e7c6ce2c88a"
+    "expectedBytes": 2920748,
+    "revision": "155a96bba9cfce774d6e25c46e49d9f4c331cc455bc56404d7d4fded68003ca3"
   },
   {
     "id": "art-chapter-4",
@@ -1390,8 +1390,8 @@ export const generatedArtPacks = [
       "assets/art/portrait/cg-raya-first-sight.webp",
       "assets/art/portrait/cg-relationship-montage.webp"
     ],
-    "expectedBytes": 2867626,
-    "revision": "4d9195e3ee12e1ce8b2bf265241f2abeb034dac84421bf1157a606fb46a91d7f"
+    "expectedBytes": 3020658,
+    "revision": "b80ba0e05d7bb69c6ae94c5f4947852ff6e983e50365fcdd37a6bb5cc77fe30f"
   },
   {
     "id": "art-chapter-6",
@@ -1490,8 +1490,8 @@ export const generatedArtPacks = [
       "assets/art/characters/yusuf/neutral.webp",
       "assets/art/characters/yusuf/warm.webp"
     ],
-    "expectedBytes": 2756744,
-    "revision": "687de88d34f1a8605367a276f39aac571702d07cc6f97e21b3b70fac0b0109ad"
+    "expectedBytes": 2769556,
+    "revision": "6e6bad48f5db6d22384330704a9af1bcd2f5b6a58409de3dd9d6b0a790bbe7fd"
   },
   {
     "id": "art-chapter-10",

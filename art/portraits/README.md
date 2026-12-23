@@ -40,6 +40,8 @@ AVIF with full-resolution colour (`quality=88, subsampling="4:4:4"`), because We
 halves the colour and leaves a pink or green line around hair.
 
 Look at every picture before using it: hands, glasses, the right face, no writing.
+One was corrected by hand: in `scenes/cg-o-level-exam.avif` the white shirt and the paper had
+come out pink, so their colour was set to match the shirt in `cg-results`.
 Students are dressed loosely and simply, and nobody is posed to be looked at.
 
 ## Into the game

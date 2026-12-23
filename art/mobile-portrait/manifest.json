@@ -10,13 +10,13 @@
   "reviewed_scene_count": 79,
   "inventory": {
     "path": "art/mobile-portrait/inventory.json",
-    "bytes": 56329,
-    "sha256": "489510d85b98740e4cdf74bd8f85652c7ba2c49c40a01f84e7a300948ecbb65d"
+    "bytes": 56338,
+    "sha256": "91273de8f832e71543d794dd1b3152fe5acc0edce53b300f9e2834d54716015f"
   },
   "original_baseline": {
     "path": "art/mobile-portrait/original-art-baseline.json",
     "bytes": 36314,
-    "sha256": "4944c4656c17e709a9e8bbd9b6677d2ea11ccbad44af5aa24419181ac5c21ecc"
+    "sha256": "6e5a778debd7b3b8773b23b93f511aca5025d145447e40b776c1a7a5dc58eef3"
   },
   "canonical_snapshot": {
     "path": "art/mobile-portrait/canonical-scenes.json",
@@ -25,11 +25,11 @@
   },
   "mobile_module": {
     "path": "src/story/mobileArt.ts",
-    "bytes": 32615,
-    "sha256": "3392599ad97d38b88d12ae3c549312e52fcda837644a4b6d022d02ef90788e49"
+    "bytes": 32624,
+    "sha256": "9b3065f4d18957c2349954312b2e4b1a585fa1e2b6abff14567a6d7312766b50"
   },
   "portrait_count": 12,
-  "total_portrait_bytes": 2128966,
+  "total_portrait_bytes": 2216590,
   "portraits": [
     {
       "id": "cg-first-confession",
@@ -68,9 +68,9 @@
     {
       "id": "cg-faris-wingman",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-faris-wingman-master.png",
-        "bytes": 2381133,
-        "sha256": "4b53f2a20ec4ca4281ceb02034dc4da28830af67e8449a461dfd12e4f96e256b"
+        "path": "art/portraits/scenes/cg-faris-wingman-portrait.avif",
+        "bytes": 418331,
+        "sha256": "278c3e7365425e3fcad90c7bd00f79a23268aa69f88be6397b29bc9fc3bdb718"
       },
       "source_dimensions": [
         1122,
@@ -78,34 +78,29 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-faris-wingman.webp",
-        "bytes": 208148,
-        "sha256": "288e6034b6de3c77ec8463e37dfd30d32ec111a44c49dcff9c0ad2241cb1e07a"
+        "bytes": 242036,
+        "sha256": "39e120f18298440fc7b726121d6c2199876f7e0088fe55cd2102ca586edfe58c"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-faris-wingman.json",
-        "bytes": 3027,
-        "sha256": "7685c75f0463e2fe28e39d420c8b832715326bad539032d1d54a858f30ea55e6"
+        "path": "art/portraits/prompts/cg-faris-wingman-portrait.txt",
+        "bytes": 1878,
+        "sha256": "0d2770b2fc86e8efc2d7d370cff01102712dc69a30cdb4c6e3f33524fc03074c"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-faris-wingman.webp",
-          "bytes": 150618,
-          "sha256": "95aaa26fba08f52858b998477e30df33a6a2197c4e65bf9af03afbafe06417c9"
+          "path": "art/portraits/sheets/faris-1.avif",
+          "bytes": 200050,
+          "sha256": "c611118ca81e26f87dc9aecb684bc12adb74afae57770c37540f41eeed8b56d6"
         },
         {
-          "path": "public/assets/art/characters/aleem-sec/neutral.webp",
-          "bytes": 73312,
-          "sha256": "ffab9b2bea349a48edd89f3263255a4c1763795a12271774c389bc8757e3519a"
+          "path": "art/portraits/sheets/aleem-sec-1.avif",
+          "bytes": 183712,
+          "sha256": "ade1694002d620c9f84cb9ad8d29c16b899710240f0baef3179a31b28a33e2f7"
         },
         {
-          "path": "public/assets/art/characters/hana/neutral.webp",
-          "bytes": 72138,
-          "sha256": "4e783c2b75192b50b34966145f7e1a2cd1e106b52a34e034c8c4e7ba5eb43ece"
-        },
-        {
-          "path": "public/assets/art/characters/faris/neutral.webp",
-          "bytes": 78902,
-          "sha256": "6125e8aaab01744c829f34908831e6c51d3effbe7c2b528c331bf6913cb57656"
+          "path": "art/portraits/sheets/hana-1.avif",
+          "bytes": 193019,
+          "sha256": "1c1cdeff2c104e686123b77e109fe1a1b30043e89eaade383e74a94d1446258f"
         }
       ]
     },
@@ -248,9 +243,9 @@
     {
       "id": "cg-relationship-montage",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-relationship-montage-master.png",
-        "bytes": 2201845,
-        "sha256": "7e593294798c55a584ec6a2fba764c9c7fe0123a6d0603a86053b9e7d2237146"
+        "path": "art/portraits/scenes/cg-relationship-montage-portrait.avif",
+        "bytes": 331279,
+        "sha256": "f9d0420508227110aa52d1c287a34b19a733b6954184365403594c4843f120dd"
       },
       "source_dimensions": [
         1122,
@@ -258,38 +253,33 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-relationship-montage.webp",
-        "bytes": 158910,
-        "sha256": "3aad924e675be44e8b2d53aea07a391af070f497a9065a94247356c204ad0101"
+        "bytes": 189126,
+        "sha256": "c969af28b1c6e65e53737627ac78ff1bb502e060db99d033fda0c1da5c55e782"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-relationship-montage.json",
-        "bytes": 3191,
-        "sha256": "e26214ee577dc6c4cf2efe209aaff298068070299610cc0cfa0f47a5cb362999"
+        "path": "art/portraits/prompts/cg-relationship-montage-portrait.txt",
+        "bytes": 1569,
+        "sha256": "ed4e8f7303a54234f91039bb49334075469a4ab7f863604e2f468303854e9f30"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-relationship-montage.webp",
-          "bytes": 141912,
-          "sha256": "71391b5412eacd9f153f0bf196b8ea08ff514deab62d5a77b1621290631d2ce2"
+          "path": "art/portraits/sheets/aleem-ns-1.avif",
+          "bytes": 162887,
+          "sha256": "cfecd5c51cd3c536ebd9773a6e6d8119466fc897c6a644ec535d83c52ea56acf"
         },
         {
-          "path": "public/assets/art/characters/aleem-ns/neutral.webp",
-          "bytes": 63672,
-          "sha256": "0bb335da736fbdaa6354fee13ced5f9d0200182d73cba742e0738626977a52a9"
-        },
-        {
-          "path": "public/assets/art/characters/nadiah/neutral.webp",
-          "bytes": 85492,
-          "sha256": "fa9ed8e6617b132936397afb491781e326e8240c9ccde014e6a48192f2617104"
+          "path": "art/portraits/sheets/nadiah-1.avif",
+          "bytes": 239934,
+          "sha256": "67576c6f879b36730d1eef7507c77b8900c6333065ab9928d4e2c161c9919763"
         }
       ]
     },
     {
       "id": "cg-close-friends-reveal",
       "source": {
-        "path": "art/mobile-portrait/sources/cg-close-friends-reveal-master.png",
-        "bytes": 1879133,
-        "sha256": "cccfb7ade588d25dc36382b6a59d198eeb6398bac425073a65eccb594bec7e54"
+        "path": "art/portraits/scenes/cg-close-friends-reveal-portrait.avif",
+        "bytes": 237503,
+        "sha256": "e8799faa9f1cf83589eed697c43a9416d8ab57165a0052e0c61fd37b02acd469"
       },
       "source_dimensions": [
         1122,
@@ -297,29 +287,19 @@
       ],
       "output": {
         "path": "public/assets/art/portrait/cg-close-friends-reveal.webp",
-        "bytes": 101614,
-        "sha256": "c4f7ffd566bfbc3133a1a65ede5833331b1dee18ea20863d9a26a470b44463ce"
+        "bytes": 125134,
+        "sha256": "3041fd70e9c976b3f4f51c3a333a7bcea00ed8a63fe494c92ea7ad9eddd40747"
       },
       "generation_record": {
-        "path": "art/mobile-portrait/records/cg-close-friends-reveal.json",
-        "bytes": 3202,
-        "sha256": "833a40cc790499f75fe5f586c7ea4ce982d7ef4de2fe09ec6ee742cf1ef7bd50"
+        "path": "art/portraits/prompts/cg-close-friends-reveal-portrait.txt",
+        "bytes": 1545,
+        "sha256": "ab439475cab4098e878a04b01e61a09d74e59012c9c3d58fb760121d5208a7fc"
       },
       "references": [
         {
-          "path": "public/assets/art/cg/cg-close-friends-reveal.webp",
-          "bytes": 100050,
-          "sha256": "0b9336b87ceffef1bbf5d739043c655f2d5716dae6b12beb7d48edf03f94a3ad"
-        },
-        {
-          "path": "public/assets/art/characters/aleem-ns/neutral.webp",
-          "bytes": 63672,
-          "sha256": "0bb335da736fbdaa6354fee13ced5f9d0200182d73cba742e0738626977a52a9"
-        },
-        {
-          "path": "public/assets/art/characters/nadiah/neutral.webp",
-          "bytes": 85492,
-          "sha256": "fa9ed8e6617b132936397afb491781e326e8240c9ccde014e6a48192f2617104"
+          "path": "art/portraits/sheets/aleem-ns-1.avif",
+          "bytes": 162887,
+          "sha256": "cfecd5c51cd3c536ebd9773a6e6d8119466fc897c6a644ec535d83c52ea56acf"
         }
       ]
     },

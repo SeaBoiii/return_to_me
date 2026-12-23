@@ -228,20 +228,20 @@
     "bytes": 255358
   },
   "public/assets/art/cg/cg-close-friends-reveal.webp": {
-    "sha256": "0b9336b87ceffef1bbf5d739043c655f2d5716dae6b12beb7d48edf03f94a3ad",
-    "bytes": 100050
+    "sha256": "f0417fc085665b31309c5618edc374e1dfdf091f13ae48472ab3804e04ae1680",
+    "bytes": 116388
   },
   "public/assets/art/cg/cg-faris-wingman.webp": {
-    "sha256": "95aaa26fba08f52858b998477e30df33a6a2197c4e65bf9af03afbafe06417c9",
-    "bytes": 150618
+    "sha256": "16f45e8885b1ee753eea294705265dc5461e73c85b41e96f5948b37ad25f11c8",
+    "bytes": 277458
   },
   "public/assets/art/cg/cg-first-confession.webp": {
     "sha256": "1c406a76136558ef879d7779f7756f1ef55e6a40ea2bdc8c0fb49b0d633ca394",
     "bytes": 183196
   },
   "public/assets/art/cg/cg-graduation-promise.webp": {
-    "sha256": "fa0176adcf7ea2337393306a472b0d6db751493f6512134fc34c736046afb8b9",
-    "bytes": 300380
+    "sha256": "1fe1795623c40ddf0ffea885fdc7d1ff9dd9d74db0e1364ae1645d7281d173cb",
+    "bytes": 301142
   },
   "public/assets/art/cg/cg-hana-breakup.webp": {
     "sha256": "aac5671fe456796c83d0f39089b300f97c6d89f66a3ef62defa6fa5db50df5fa",
@@ -260,8 +260,8 @@
     "bytes": 223652
   },
   "public/assets/art/cg/cg-o-level-exam.webp": {
-    "sha256": "1fdaf1fe53e84bd4d9b20449c72f5a703707bc6657b6b7e36cb3e4ee61ea7972",
-    "bytes": 113398
+    "sha256": "4c68b7d8a79a0dbb230616e92694547f987979d930d95d6c7322c51de25ee970",
+    "bytes": 146370
   },
   "public/assets/art/cg/cg-parents-meeting.webp": {
     "sha256": "fa2befb3c72159a9a10af8ae2d70a35fc07744f71e63c8f8ce617c9794235e50",
@@ -272,28 +272,28 @@
     "bytes": 229116
   },
   "public/assets/art/cg/cg-relationship-montage.webp": {
-    "sha256": "71391b5412eacd9f153f0bf196b8ea08ff514deab62d5a77b1621290631d2ce2",
-    "bytes": 141912
+    "sha256": "4722d05c15e5d6dae250e13fc43ed2e01f46cb80dad3837ae46d4d82e563069d",
+    "bytes": 224870
   },
   "public/assets/art/cg/cg-results.webp": {
-    "sha256": "b851018234a0ad8704b96c579c38ed91f0f16244b25a8c759934ca1662f78948",
-    "bytes": 90712
+    "sha256": "3fb6b4a1e93fefb9cf5d44232ab0baec18eff16bfbdaef2f21e6efc2274831e2",
+    "bytes": 133426
   },
   "public/assets/art/cg/cg-server-night.webp": {
-    "sha256": "431304c2127ea77c375aaaee4d4485bd47166bfad8f80ebfe21551d101929e3d",
-    "bytes": 115016
+    "sha256": "e3fd0586498848782636f5562a456a7230e9508fd3e3065d792b68305ba75109",
+    "bytes": 151292
   },
   "public/assets/art/cg/cg-shared-earpiece.webp": {
-    "sha256": "feed576e0b1b133807cf3d10c10170da9f3209722b1cea21a2b1a828854df610",
-    "bytes": 161914
+    "sha256": "0d900d92aa16f9743f98881fd6c418d483049ed70c4654c905e878871a65b100",
+    "bytes": 203004
   },
   "public/assets/art/cg/cg-syafiqa-sighting.webp": {
     "sha256": "622d09c711d019800d6631fb6836b593dce8e3899b8d91caf304c1a87de817b5",
     "bytes": 253920
   },
   "public/assets/art/cg/cg-umrah-jabal-nur.webp": {
-    "sha256": "39959c76b0bbbdd34d7c0f98f85a6e734c9b525ba38d5fcdc6cbadac3d98c8e2",
-    "bytes": 274108
+    "sha256": "51ba911f3601e3e4523d7e1f59f798d3705c725c97536a8fddacffd00d2310cd",
+    "bytes": 286920
   },
   "public/assets/art/cg/cg-umrah-jabal-rahmah.webp": {
     "sha256": "0855c334a66c658c7fa9d2523173757c04a5afbf9edb9564108a1a0277bd9475",
@@ -308,8 +308,8 @@
     "bytes": 181292
   },
   "public/assets/art/cg/cg-wrong-message.webp": {
-    "sha256": "f35e28fce58c0ecc026f7d464752b8ca2ef26c0c69142c31b0739fb94eadbaad",
-    "bytes": 106050
+    "sha256": "7b1ee63036037369e19c1430d884efb2514a5b979a8bc9a0f12e79e3a009fab0",
+    "bytes": 92050
   },
   "public/assets/art/cg/cg-zoo-distance.webp": {
     "sha256": "a7f45ce3e277a6fc7f2b73b1abc1d68af04d666720644f80ea501abda2c6fbf1",
